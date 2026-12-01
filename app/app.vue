@@ -11,7 +11,7 @@ provide('navigation', navigation)
 
 // The mobile menu shows the whole tree, with every section collapsed except the one
 // containing the current page. It is only built when opened, after navigation has settled.
-// (The desktop sidebar is WikiSidebar, below.)
+// (The desktop sidebar is WikiSidebar, in layouts/default.vue.)
 const route = useRoute()
 const sidebarNavigation = computed(() => withOpenState(navigation.value ?? [], route.path))
 
@@ -46,19 +46,10 @@ useSeoMeta({
     </UHeader>
 
     <UMain>
-      <!-- The sidebar sits here rather than in the page, so it survives page changes and keeps
-           its scroll position and opened groups. The page fills the centre column. -->
-      <UContainer>
-        <UPage>
-          <template #left>
-            <UPageAside>
-              <WikiSidebar />
-            </UPageAside>
-          </template>
-
-          <NuxtPage />
-        </UPage>
-      </UContainer>
+      <!-- Pages use layouts/default.vue (with the sidebar) unless they pick another layout. -->
+      <NuxtLayout>
+        <NuxtPage />
+      </NuxtLayout>
     </UMain>
 
     <UFooter>

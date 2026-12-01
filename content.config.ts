@@ -1,10 +1,25 @@
 import { defineContentConfig, defineCollection, z } from "@nuxt/content";
 
+// One point on the map. x and y are in-game tile coordinates, which are also
+// pixels on the map image (see content/contribute/map-markers.md).
+const mapMarker = z.object({
+  // Picks the icon and the filter group, e.g. "moongate" or "dungeon".
+  type: z.string(),
+  name: z.string(),
+  x: z.number(),
+  y: z.number(),
+  // Optional popup page: the name of a file in content/map/, without ".md".
+  content: z.string().optional(),
+  // Short extra line shown under the name, e.g. "entrance".
+  note: z.string().optional(),
+});
+
 export default defineContentConfig({
   collections: {
     content: defineCollection({
       type: "page",
-      source: "**",
+      // content/map/ holds the map's markers and popup pages, which are not wiki pages.
+      source: { include: "**", exclude: ["map/**"] },
       schema: z.object({
         // 'needs-review' = imported from the legacy (2007) wiki and possibly out of date.
         // Remove the field (or set to 'current') once a page has been verified.
@@ -14,6 +29,22 @@ export default defineContentConfig({
         // Menu order, lower first.
         sidebar_position: z.number().optional(),
       }),
+    }),
+
+    // The markers for each map, one JSON file per facet (content/map/felucca.json).
+    mapMarkers: defineCollection({
+      type: "data",
+      source: "map/*.json",
+      schema: z.object({
+        facet: z.string(),
+        markers: z.array(mapMarker),
+      }),
+    }),
+
+    // Small pages shown in a marker's popup (content/map/bucs-moongate.md).
+    mapNotes: defineCollection({
+      type: "page",
+      source: "map/**/*.md",
     }),
   },
 });

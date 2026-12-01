@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import type { ContentNavigationItem } from '@nuxt/content'
 
-// The desktop sidebar. It lives in app.vue, outside the pages, so it is not rebuilt on every
+// The desktop sidebar. It lives in the default layout, outside the pages, so it is not rebuilt on every
 // page change: its scroll position and the groups the reader opened stay as they were.
 
 const navigation = inject<Ref<ContentNavigationItem[] | null>>('navigation')

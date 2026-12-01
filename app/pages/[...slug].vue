@@ -37,7 +37,7 @@ useSeoMeta({
 </script>
 
 <template>
-  <!-- The sidebar is in app.vue. This grid splits the remaining 8 columns so the text and the
+  <!-- The sidebar is in layouts/default.vue. This grid splits the remaining 8 columns so the text and the
        "On this page" list keep the same widths as a single 10-column page with a sidebar. -->
   <UPage
     v-if="page"
