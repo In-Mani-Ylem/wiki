@@ -46,6 +46,15 @@ function flattenNav(items: ContentNavigationItem[]): ContentNavigationItem[] {
   })
 }
 
+/** Whether a page appears anywhere in the menu (some pages, like the home page, are hidden). */
+export function isInNavigation(items: ContentNavigationItem[], currentPath: string): boolean {
+  const path = normalizePath(currentPath)
+  return items.some(item =>
+    (item.page !== false && normalizePath(item.path) === path)
+    || (!!item.children && isInNavigation(item.children, path)),
+  )
+}
+
 /**
  * Mark which navigation groups should start open: only the ones that contain
  * the current page. Nuxt UI's own check compares paths exactly, so it fails

@@ -10,8 +10,8 @@ const { data: files } = useLazyAsyncData('search', () => queryCollectionSearchSe
 provide('navigation', navigation)
 
 // The mobile menu shows the whole tree, with every section collapsed except the one
-// containing the current page. (The desktop sidebar does the same in pages/[...slug].vue,
-// from the page's own route, because this app-level route lags behind during navigation.)
+// containing the current page. It is only built when opened, after navigation has settled.
+// (The desktop sidebar is WikiSidebar, below.)
 const route = useRoute()
 const sidebarNavigation = computed(() => withOpenState(navigation.value ?? [], route.path))
 
@@ -46,7 +46,19 @@ useSeoMeta({
     </UHeader>
 
     <UMain>
-      <NuxtPage />
+      <!-- The sidebar sits here rather than in the page, so it survives page changes and keeps
+           its scroll position and opened groups. The page fills the centre column. -->
+      <UContainer>
+        <UPage>
+          <template #left>
+            <UPageAside>
+              <WikiSidebar />
+            </UPageAside>
+          </template>
+
+          <NuxtPage />
+        </UPage>
+      </UContainer>
     </UMain>
 
     <UFooter>

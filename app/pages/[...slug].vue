@@ -6,10 +6,6 @@ import { mapContentNavigation } from '@nuxt/ui/utils/content'
 const route = useRoute()
 const navigation = inject<Ref<ContentNavigationItem[] | null>>('navigation')
 
-// Open state has to come from this page's own route: the app-level route still points at
-// the previous page while this one is being created, which opened the wrong group.
-const sidebarNavigation = computed(() => withOpenState(navigation?.value ?? [], route.path))
-
 const { data: page } = await useAsyncData('page-' + route.path, () => {
   return queryCollection('content').path(route.path).first()
 })
@@ -30,6 +26,10 @@ const breadcrumb = computed(() =>
   ).map(({ icon, sidebar_position, ...link }) => link),
 )
 
+// The "On this page" list only appears when there is more than one heading to jump to.
+const tocLinks = computed(() => page.value?.body?.toc?.links ?? [])
+const hasToc = computed(() => tocLinks.value.length > 1)
+
 useSeoMeta({
   title: page.value.title,
   description: page.value.description,
@@ -37,60 +37,54 @@ useSeoMeta({
 </script>
 
 <template>
-  <UContainer v-if="page">
-    <UPage>
-      <template #left>
-        <UPageAside>
-          <UContentNavigation
-            :navigation="sidebarNavigation"
-            highlight
-          />
-        </UPageAside>
-      </template>
-
-      <!-- No description here: Nuxt Content auto-generates one from the first paragraph,
-           which would show the same text twice. It is still used for SEO meta tags above. -->
-      <UPageHeader :title="page.title">
-        <template
-          v-if="breadcrumb.length > 1"
-          #headline
-        >
-          <UBreadcrumb :items="breadcrumb" />
-        </template>
-      </UPageHeader>
-
-      <UPageBody>
-        <div
-          v-if="page.status === 'needs-review'"
-          class="mb-6 flex flex-wrap items-center gap-x-2 gap-y-1 rounded-md border border-warning/30 bg-warning/10 px-3 py-2 text-sm text-warning"
-        >
-          <UIcon
-            name="i-lucide-triangle-alert"
-            class="size-4 shrink-0"
-          />
-          <span>Imported from the legacy wiki (2007), may be out of date.</span>
-          <ULink
-            v-if="page.source"
-            :to="page.source"
-            target="_blank"
-            class="font-medium underline underline-offset-2"
-          >
-            View original
-          </ULink>
-        </div>
-
-        <ContentRenderer :value="page" />
-
-        <USeparator v-if="surround?.some(Boolean)" />
-        <UContentSurround :surround="surround ?? []" />
-      </UPageBody>
-
+  <!-- The sidebar is in app.vue. This grid splits the remaining 8 columns so the text and the
+       "On this page" list keep the same widths as a single 10-column page with a sidebar. -->
+  <UPage
+    v-if="page"
+    :ui="{ root: 'lg:grid-cols-8', center: hasToc ? 'lg:col-span-6' : 'lg:col-span-8' }"
+  >
+    <!-- No description here: Nuxt Content auto-generates one from the first paragraph,
+         which would show the same text twice. It is still used for SEO meta tags above. -->
+    <UPageHeader :title="page.title">
       <template
-        v-if="(page.body?.toc?.links?.length ?? 0) > 1"
-        #right
+        v-if="breadcrumb.length > 1"
+        #headline
       >
-        <UContentToc :links="page.body.toc.links" />
+        <UBreadcrumb :items="breadcrumb" />
       </template>
-    </UPage>
-  </UContainer>
+    </UPageHeader>
+
+    <UPageBody>
+      <div
+        v-if="page.status === 'needs-review'"
+        class="mb-6 flex flex-wrap items-center gap-x-2 gap-y-1 rounded-md border border-warning/30 bg-warning/10 px-3 py-2 text-sm text-warning"
+      >
+        <UIcon
+          name="i-lucide-triangle-alert"
+          class="size-4 shrink-0"
+        />
+        <span>Imported from the legacy wiki (2007), may be out of date.</span>
+        <ULink
+          v-if="page.source"
+          :to="page.source"
+          target="_blank"
+          class="font-medium underline underline-offset-2"
+        >
+          View original
+        </ULink>
+      </div>
+
+      <ContentRenderer :value="page" />
+
+      <USeparator v-if="surround?.some(Boolean)" />
+      <UContentSurround :surround="surround ?? []" />
+    </UPageBody>
+
+    <template
+      v-if="hasToc"
+      #right
+    >
+      <UContentToc :links="tocLinks" />
+    </template>
+  </UPage>
 </template>
