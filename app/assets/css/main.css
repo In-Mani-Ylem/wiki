@@ -29,25 +29,173 @@
   box-shadow: 0 0 0 2px #fff, 0 1px 4px rgb(0 0 0 / 0.5);
 }
 
-.map-popup .leaflet-popup-content-wrapper,
-.map-popup .leaflet-popup-tip {
-  background: var(--ui-bg);
-  color: var(--ui-text);
-  box-shadow: 0 4px 16px rgb(0 0 0 / 0.35);
+/* Map popups are drawn as things from the game world: a parchment scroll for markers with a
+   popup page (.map-scroll), a stone plaque for the rest (.map-stone). They look the same in
+   light and dark mode, so the site's text colours are set to ink here. */
+.map-popup {
+  margin-bottom: 6px;
+  --ui-text: #3d2814;
+  --ui-text-highlighted: #2b1a0a;
+  --ui-text-toned: #4a3219;
+  --ui-text-muted: #5e4429;
+  --ui-text-dimmed: #7a5d3d;
+  --ui-border: rgb(94 68 41 / 0.35);
+  --ui-border-muted: rgb(94 68 41 / 0.2);
+  --ui-border-accented: rgb(94 68 41 / 0.5);
+  --ui-bg-muted: rgb(94 68 41 / 0.08);
+  --ui-bg-elevated: rgb(94 68 41 / 0.12);
+  --ui-primary: #8a2e10;
 }
+/* Leaflet's own box and pointer are hidden; the scroll or stone inside is the popup. */
 .map-popup .leaflet-popup-content-wrapper {
-  border: 1px solid var(--ui-border);
-  border-radius: var(--ui-radius);
+  padding: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  color: var(--ui-text);
+  /* Follows the outline of the scroll or stone. */
+  filter: drop-shadow(0 4px 6px rgb(0 0 0 / 0.45));
+}
+.map-popup .leaflet-popup-tip-container {
+  display: none;
 }
 .map-popup .leaflet-popup-content {
-  margin: 12px 14px;
+  margin: 0;
   font-size: 0.875rem;
   line-height: 1.5;
+}
+.map-popup .map-popup-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding-inline: 0.25rem;
+  border-radius: 2px;
+  cursor: pointer;
+}
+.map-popup .map-popup-button:focus-visible {
+  outline: 2px solid currentColor;
+}
+
+/* The scroll: public/images/parchment-bg.png (246×290; the map sets --map-scroll-image to it,
+   so the site's base path is included). Its rods stay at their own height and the paper
+   between them stretches to fit. The sizes below are measured from that image: the top rod is
+   its first 29 rows (the wood itself rows 5–21), the bottom rod its last 30 (the wood rows 7–23
+   of those), and the paper starts 16px in from each side. The rods hold the name and the
+   coordinates, each one 17px line on the wood between the rod's end caps. */
+.map-scroll {
+  border-image: var(--map-scroll-image) 29 16 30 16 fill / 29px 16px 30px 16px stretch;
+  image-rendering: pixelated;
+}
+.map-scroll :is(.map-popup-head, .map-popup-foot) {
+  margin-inline: 17px;
+  font-size: 0.75rem;
+  line-height: 17px;
+  color: var(--ui-text-highlighted);
+  text-shadow: 0 0 3px rgb(255 238 200 / 0.75);
+}
+.map-scroll :is(.map-popup-head, .map-popup-foot) > * {
+  height: 17px;
+}
+.map-scroll .map-popup-head {
+  height: 29px;
+  padding-top: 5px;
+  /* Clear of the close button, and the same on the left so the name stays centred. */
+  padding-inline: 20px;
+}
+.map-scroll .map-popup-foot {
+  height: 30px;
+  padding-top: 7px;
+  padding-inline: 4px;
+}
+.map-scroll .map-popup-button:hover {
+  background: rgb(255 238 200 / 0.45);
+}
+.map-scroll .map-scroll-paper {
+  /* The paper's edge plus some margin. */
+  padding: 6px 26px;
   max-height: 50vh;
   overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--ui-text-dimmed) transparent;
+  image-rendering: auto;
 }
-.map-popup a.leaflet-popup-close-button {
-  color: var(--ui-text-muted);
+
+/* The stone: public/images/stone-bg.png (154×60, set as --map-stone-image like the scroll),
+   drawn at twice its size. Its gems would smear if it stretched, so it is always 308×120. The
+   sizes below are measured from it at that size: the gold panel's inside is 26–66px from the
+   top and 26–282px from the left, with angled ends, and the darker band under it runs to
+   about 114px. The panel holds the name (and note); the band the coordinates. */
+.map-stone {
+  width: 308px;
+  height: 120px;
+  /* Padding, not a margin on the name: a margin would slide the whole stone down. */
+  padding-top: 26px;
+  background: var(--map-stone-image) 0 0 / 308px 120px no-repeat;
+  image-rendering: pixelated;
+}
+.map-stone .map-popup-head {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 40px;
+  margin-inline: 36px;
+  color: #1e140c;
+  text-shadow: 0 1px 0 rgb(255 255 255 / 0.3);
+}
+/* Long names and notes are drawn smaller to fit (fitStoneText in InteractiveMap.vue); these
+   are the sizes they start from. */
+.map-stone .map-popup-name {
+  font-size: 1rem;
+  line-height: 20px;
+}
+.map-stone .map-popup-note {
+  font-size: 0.75rem;
+  line-height: 15px;
+  color: #3b2c20;
+}
+/* A note too long for one line even at the smallest size: two lines, with the name's line
+   tightened so all three still fit the panel. */
+.map-stone .map-popup-note-wraps .map-popup-name {
+  line-height: 16px;
+}
+.map-stone .map-popup-note-wraps .map-popup-note {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  white-space: normal;
+  line-height: 12px;
+}
+.map-stone .map-popup-foot {
+  height: 24px;
+  margin: 12px 24px 0;
+  font-size: 0.8125rem;
+  color: #f1e5c6;
+  text-shadow: 0 1px 1px rgb(0 0 0 / 0.8);
+}
+.map-stone .map-popup-button:hover {
+  background: rgb(255 255 255 / 0.12);
+}
+
+/* Leaflet's close button: on the right end of the scroll's top rod, or in the stone's top
+   right corner. */
+.leaflet-container .map-popup a.leaflet-popup-close-button {
+  top: 5px;
+  right: 18px;
+  width: 16px;
+  height: 17px;
+  font-size: 16px;
+  line-height: 17px;
+  color: var(--ui-text-highlighted);
+}
+.leaflet-container .map-popup:has(.map-stone) a.leaflet-popup-close-button {
+  top: 3px;
+  right: 20px;
+  width: 18px;
+  height: 18px;
+  line-height: 18px;
+  color: #f1e5c6;
+  text-shadow: 0 1px 1px rgb(0 0 0 / 0.8);
 }
 
 /* Leaflet gives every paragraph in a popup a large margin; the popup sets its own spacing. */

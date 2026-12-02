@@ -55,6 +55,71 @@ const activeNote = computed(() => {
   const content = activeMarker.value?.content
   return content ? props.notes[mapNotePath(content)] : undefined
 })
+// Only markers with a popup page get the scroll; names alone (and spots) go on the stone.
+const onStone = computed(() => !activeNote.value)
+
+// On the stone, a name or note too long for the gold panel is drawn smaller until it fits,
+// down to FIT_MIN_PX (past that it ends in "…").
+const FIT_MIN_PX = 10
+const headEl = useTemplateRef<HTMLElement>('headEl')
+const nameSize = ref<number>()
+const noteSize = ref<number>()
+const noteWraps = ref(false)
+// A spot's name field is as wide as its text, so the pencil sits right after it.
+const spotInputWidth = ref<number>()
+let measurer: CanvasRenderingContext2D | null | undefined
+let fitRun = 0
+
+/**
+ * The font size that makes `text` fit in `room` pixels (undefined if it fits as it is), and
+ * how wide the text is at that size.
+ */
+function fitText(text: string, el: Element, room: number) {
+  measurer ??= document.createElement('canvas').getContext('2d')
+  if (!measurer) return { size: undefined, width: room }
+  const style = getComputedStyle(el)
+  const base = parseFloat(style.fontSize)
+  measurer.font = `${style.fontStyle} ${style.fontWeight} ${base}px ${style.fontFamily}`
+  const width = measurer.measureText(text).width
+  if (width <= room) return { size: undefined, width, fits: true }
+  const size = Math.max(FIT_MIN_PX, Math.floor((base * room / width) * 4) / 4)
+  const scaled = width * size / base
+  return { size, width: Math.min(room, scaled), fits: scaled <= room }
+}
+
+async function fitStoneText() {
+  const run = ++fitRun
+  nameSize.value = noteSize.value = spotInputWidth.value = undefined
+  noteWraps.value = false
+  if (!active.value || !onStone.value) return
+  // Measure once the stone has its normal sizes and the site's font has loaded.
+  await nextTick()
+  await document.fonts?.ready
+  const head = headEl.value
+  if (!head || run !== fitRun) return
+  const room = head.clientWidth - 1
+  const name = head.querySelector('.map-popup-name')
+  const note = head.querySelector('.map-popup-note')
+  if (name && activeMarker.value) {
+    nameSize.value = fitText(activeMarker.value.name, name, room).size
+  }
+  else if (name) {
+    // Measured on the field itself, which has the bold font. The pencil icon shares the line:
+    // 0.85em, plus the 4px gap.
+    const field = name.querySelector('input') ?? name
+    const pencil = parseFloat(getComputedStyle(name).fontSize) * 0.85 + 4
+    const fit = fitText(spotName.value || 'Map location', field, room - pencil)
+    nameSize.value = fit.size
+    spotInputWidth.value = Math.ceil(fit.width) + 2
+  }
+  if (note && activeMarker.value?.note) {
+    const fit = fitText(activeMarker.value.note, note, room)
+    noteSize.value = fit.size
+    // A note too long for one line even at the smallest size goes onto two.
+    noteWraps.value = !fit.fits
+  }
+}
+watch([active, spotName], fitStoneText)
 const activeTile = computed(() => {
   const t = active.value
   if (!t) return null
@@ -229,7 +294,9 @@ onMounted(async () => {
   })
   map.on('mouseout', () => (cursor.value = null))
 
-  popup = L.popup({ className: 'map-popup', maxWidth: 306, minWidth: 238, autoPanPadding: [24, 24] })
+  // Widths of the whole scroll, rods included (the paper is 32px narrower). The stone has its
+  // own fixed width, which falls between them.
+  popup = L.popup({ className: 'map-popup', maxWidth: 340, minWidth: 280, autoPanPadding: [24, 24] })
   popup.setContent(popupEl.value)
   L.DomEvent.disableScrollPropagation(popupEl.value)
   popup.on('add', () => {
@@ -304,7 +371,11 @@ onBeforeUnmount(() => {
     <div
       ref="mapEl"
       class="size-full"
-      :style="{ background: facet.background }"
+      :style="{
+        'background': facet.background,
+        '--map-scroll-image': `url(${asset('images/parchment-bg.png')})`,
+        '--map-stone-image': `url(${asset('images/stone-bg.png')})`,
+      }"
     />
 
     <div
@@ -314,64 +385,101 @@ onBeforeUnmount(() => {
       {{ cursor.x }}, {{ cursor.y }}
     </div>
 
-    <!-- Popup contents. Leaflet moves this element into its popup; Vue keeps updating it there. -->
+    <!-- Popup contents: a parchment scroll for markers with a popup page, a stone plaque for
+         the rest (styles in assets/css/main.css). Both have the name at the top (the scroll's top
+         rod, the stone's gold panel) and the coordinates at the bottom. Leaflet moves this
+         element into its popup; Vue keeps updating it there. -->
     <div class="hidden">
-      <div ref="popupEl">
+      <div
+        ref="popupEl"
+        :class="onStone ? 'map-stone' : 'map-scroll'"
+      >
         <template v-if="active">
-          <template v-if="activeMarker">
-            <!-- Padded on both sides to stay clear of the close button and stay centred. -->
-            <p class="px-4 text-center font-semibold text-highlighted">
+          <!-- The name. Padded on both sides to stay clear of the close button and stay centred. -->
+          <div
+            ref="headEl"
+            class="map-popup-head"
+            :class="{ 'map-popup-note-wraps': noteWraps }"
+          >
+            <p
+              v-if="activeMarker"
+              class="map-popup-name truncate text-center font-semibold"
+              :style="nameSize ? { fontSize: `${nameSize}px` } : undefined"
+              :title="activeMarker.name"
+            >
               {{ activeMarker.name }}
             </p>
-            <p
-              v-if="activeMarker.note"
-              class="text-xs text-muted"
+
+            <!-- A spot: its name can be typed in, and goes into the copied link. A plain text
+                 field: no box or focus ring, just the cursor. The placeholder clears while typing
+                 so it doesn't have to be deleted first. -->
+            <label
+              v-else
+              class="map-popup-name flex cursor-text items-center justify-center gap-1"
+              :style="nameSize ? { fontSize: `${nameSize}px` } : undefined"
             >
-              {{ activeMarker.note }}
-            </p>
-
-            <ContentRenderer
-              v-if="activeNote"
-              :value="activeNote"
-              :components="{ img: MapPopupImg }"
-              class="map-popup-content mt-2"
-            />
-          </template>
-
-          <!-- A spot: its name can be typed in, and goes into the copied link. -->
-          <div
-            v-else
-            class="pr-4"
-          >
-            <!-- A plain text field: no box or focus ring, just the cursor. The placeholder
-                 clears while typing so it doesn't have to be deleted first. -->
-            <label class="flex cursor-text items-center gap-1.5">
               <input
                 v-model="spotName"
                 type="text"
                 placeholder="Map location"
                 aria-label="Name this location"
                 :maxlength="NAME_MAX"
-                class="min-w-0 flex-1 bg-transparent font-semibold text-highlighted outline-none placeholder:text-highlighted focus:placeholder:text-transparent"
+                :size="Math.max(spotName.length, 12)"
+                :style="spotInputWidth ? { width: `${spotInputWidth}px` } : undefined"
+                class="max-w-full min-w-0 bg-transparent text-center font-semibold outline-none placeholder:text-highlighted focus:placeholder:text-transparent"
                 @keydown.enter="copy(shareLink(), 'Link copied')"
               >
               <UIcon
                 name="i-lucide-pencil"
-                class="size-3.5 shrink-0 text-muted"
+                class="size-[0.85em] shrink-0"
               />
             </label>
+
+            <!-- On the stone, the note goes under the name. -->
+            <p
+              v-if="onStone && activeMarker?.note"
+              class="map-popup-note truncate text-center italic"
+              :style="noteSize ? { fontSize: `${noteSize}px` } : undefined"
+              :title="activeMarker.note"
+            >
+              {{ activeMarker.note }}
+            </p>
           </div>
 
-          <div class="mt-2 flex flex-wrap items-center gap-x-1 border-t border-default pt-2 text-xs text-muted">
-            <span class="mr-auto font-mono">{{ activeTile?.x }}, {{ activeTile?.y }}</span>
-            <UButton
-              size="xs"
-              variant="ghost"
-              color="neutral"
-              icon="i-lucide-link"
-              label="Copy link"
-              @click="copy(shareLink(), 'Link copied')"
+          <!-- The scroll's paper: the note and the popup page. -->
+          <div
+            v-if="!onStone"
+            class="map-scroll-paper"
+          >
+            <p
+              v-if="activeMarker?.note"
+              class="text-center text-xs text-muted italic"
+            >
+              {{ activeMarker.note }}
+            </p>
+            <ContentRenderer
+              v-if="activeNote"
+              :value="activeNote"
+              :components="{ img: MapPopupImg }"
+              class="map-popup-content"
+              :class="{ 'mt-1.5': activeMarker?.note }"
             />
+          </div>
+
+          <!-- Where it is, and a link to it. -->
+          <div class="map-popup-foot flex items-center gap-1">
+            <span class="mr-auto font-mono">{{ activeTile?.x }}, {{ activeTile?.y }}</span>
+            <button
+              type="button"
+              class="map-popup-button"
+              @click="copy(shareLink(), 'Link copied')"
+            >
+              <UIcon
+                name="i-lucide-link"
+                class="size-3"
+              />
+              Copy link
+            </button>
           </div>
         </template>
       </div>
