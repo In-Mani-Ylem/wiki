@@ -1,0 +1,21 @@
+{
+  "source": "uomaps.com shops.json (v0.2.11), Felucca entries, 2026-12-01",
+  "markers": [
+    {"type": "cavalry-guild", "name": "Cavalry Guild", "x": 1580, "y": 1556},
+
+    {"type": "fishermens-guild", "name": "The Fisherman's Warf", "x": 3012, "y": 779},
+    {"type": "fishermens-guild", "name": "The Fisherman's Guild", "x": 2958, "y": 813},
+
+    {"type": "merchants-guild", "name": "The Merchant's Guild", "x": 1471, "y": 1594},
+
+    {"type": "miners-guild", "name": "The Miner's Guild", "x": 1418, "y": 1577},
+
+    {"type": "rangers-guild", "name": "Ranger's Guild", "x": 557, "y": 2145},
+
+    {"type": "sorcerers-guild", "name": "The Sorcerer's Guild", "x": 4681, "y": 1411},
+
+    {"type": "warriors-guild", "name": "The Warrior's Guild", "x": 1336, "y": 1730},
+    {"type": "warriors-guild", "name": "Serpent's Warriors", "x": 3026, "y": 3353},
+    {"type": "warriors-guild", "name": "The Warrior's Guild", "x": 3051, "y": 3394}
+  ]
+}

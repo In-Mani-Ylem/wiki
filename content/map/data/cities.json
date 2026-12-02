@@ -1,0 +1,21 @@
+{
+  "source": "uomaps.com towns.json, v0.2.11, Felucca, 2026-12-01",
+  "markers": [
+    {"type": "city", "name": "Britain", "x": 1474, "y": 1654},
+    {"type": "city", "name": "Moonglow", "x": 4437, "y": 1096},
+    {"type": "city", "name": "Ocllo", "x": 3653, "y": 2562},
+    {"type": "city", "name": "New Magincia", "x": 3705, "y": 2164},
+    {"type": "city", "name": "Serpent's Hold", "x": 3030, "y": 3384},
+    {"type": "city", "name": "Jhelom", "x": 1395, "y": 3791},
+    {"type": "city", "name": "Skara Brae", "x": 605, "y": 2145},
+    {"type": "city", "name": "Trinsic", "x": 1910, "y": 2720},
+    {"type": "city", "name": "Yew", "x": 534, "y": 994},
+    {"type": "city", "name": "Cove", "x": 2244, "y": 1216},
+    {"type": "city", "name": "Minoc", "x": 2465, "y": 439},
+    {"type": "city", "name": "Vesper", "x": 2897, "y": 727},
+    {"type": "city", "name": "Delucia", "x": 5225, "y": 3977},
+    {"type": "city", "name": "Papua", "x": 5777, "y": 3207},
+    {"type": "city", "name": "NuJel'm", "x": 3687, "y": 1206},
+    {"type": "city", "name": "Buccaneer's Den", "x": 2718, "y": 2168}
+  ]
+}

@@ -1,7 +1,7 @@
 import { defineContentConfig, defineCollection, z } from "@nuxt/content";
 
 // One point on the map. x and y are in-game tile coordinates, which are also
-// pixels on the map image (see content/contribute/map-markers.md).
+// pixels on the map image. Marker types and filter groups are in app/utils/map.ts.
 const mapMarker = z.object({
   // Picks the icon and the filter group, e.g. "moongate" or "dungeon".
   type: z.string(),
@@ -31,12 +31,12 @@ export default defineContentConfig({
       }),
     }),
 
-    // The markers for each map, one JSON file per facet (content/map/felucca.json).
+    // Map markers. Every JSON file in content/map/data/ (and its folders) adds its markers
+    // list to the map. There is one file per filter category: cities.json, npcs/vendors.json, ...
     mapMarkers: defineCollection({
       type: "data",
-      source: "map/*.json",
+      source: "map/data/**/*.json",
       schema: z.object({
-        facet: z.string(),
         markers: z.array(mapMarker),
       }),
     }),

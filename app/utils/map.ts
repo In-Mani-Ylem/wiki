@@ -1,4 +1,4 @@
-/** One point on the map, as written in content/map/<facet>.json. */
+/** One point on the map, as written in the markers list of a JSON file in content/map/data/. */
 export interface MapMarker {
   type: string
   name: string
@@ -28,27 +28,202 @@ export const FELUCCA: MapFacet = {
   background: '#003952',
 }
 
-/** Size of marker icons on screen, in pixels. Icons are centred on their coordinate. */
-export const MARKER_ICON_SIZE = 28
+/**
+ * Size of marker icons on screen, in pixels: the size of the images in public/images/icons/,
+ * so they show pixel for pixel. Icons are centred on their coordinate.
+ */
+export const MARKER_ICON_SIZE = 31
 
 /**
- * Icon for each marker type: a file in public/map/icons/. Types not listed here use the
- * placeholder. Square images work best, at least MARKER_ICON_SIZE pixels (twice that for
- * sharp icons on high-resolution screens).
+ * Marker types drawn differently from the rest: `scale` makes the icon that many times
+ * bigger (whole numbers keep the pixel art sharp), `onTop` draws it above every other icon.
  */
+export const MARKER_TYPE_STYLE: Record<string, { scale?: number, onTop?: boolean }> = {
+  city: { scale: 2, onTop: true },
+}
+
+/** Folder in public/ that holds the marker icons. */
+export const MARKER_ICON_DIR = 'images/icons/'
+
+/** Icon for each marker type: a file in MARKER_ICON_DIR. Types not listed here use DEFAULT_ICON. */
 export const MARKER_ICONS: Record<string, string> = {
-  // moongate: 'moongate.png',
+  'city': 'TOWN.png',
+  'moongate': 'MOONGATE.png',
+  'dungeon': 'DUNGEON.png',
+  'landmark': 'LANDMARK.png',
+  'notable-location': 'GUILD.png',
+  'player-home': 'HOUSE.png',
+  // NPCs: Vendors
+  'tinker': 'TINKER.png',
+  'carpenter': 'CARPENTER.png',
+  'armorer': 'ARMS.png',
+  'blacksmith': 'BLACKSMITH.png',
+  'musical-instrument': 'BARD.png',
+  'healer': 'HEALER.png',
+  'butcher': 'BUTCHER.png',
+  'provisioner': 'PROVISIONER.png',
+  'reagents': 'REAGENTS.png',
+  'baker': 'BAKER.png',
+  'beekeeper': 'BEEKEEPER.png',
+  'bowyer': 'BOWYER.png',
+  'farmer': 'MARKET.png',
+  'fletcher': 'FLETCHER.png',
+  'jeweler': 'JEWELER.png',
+  'mage': 'MAGE.png',
+  'painter': 'PAINTER.png',
+  'shipwright': 'SHIPWRIGHT.png',
+  'tailor': 'TAILOR.png',
+  'tanner': 'TANNER.png',
+  'real-estate': 'MARKET.png',
+  // NPCs: Services
+  'bank': 'BANK.png',
+  'inn-keeper': 'INN.png',
+  'tavern': 'TAVERN.png',
+  'stable': 'STABLE.png',
+  'library': 'LIBRARY.png',
+  'theater': 'THEATER.png',
+  // NPCs: Guilds
+  'warriors-guild': 'WARRIORSGUILD.png',
+  'rangers-guild': 'ARCHERSGUILD.png',
+  'fishermens-guild': 'FISHERMANSGUILD.png',
+  'sorcerers-guild': 'SORCERERSGUILD.png',
+  'miners-guild': 'MINERSGUILD.png',
+  'merchants-guild': 'MERCHANTSGUILD.png',
+  'cavalry-guild': 'CAVALRYGUILD.png',
 }
-export const PLACEHOLDER_ICON = 'placeholder.svg'
 
-/** Names for the filter list. Types not listed here are shown capitalised ("shrine" → "Shrine"). */
-export const MARKER_TYPE_LABELS: Record<string, string> = {
-  moongate: 'Moongates',
-  dungeon: 'Dungeons',
+/** Icon for marker types not in MARKER_ICONS, such as a new type before it has its own. */
+export const DEFAULT_ICON = 'POINTOFINTEREST.png'
+
+/** The marker types shown when someone first opens the map; the rest start unticked. */
+export const DEFAULT_SHOWN_TYPES = ['city', 'moongate', 'dungeon']
+
+/** The file in public/ to show for a marker type. */
+export function markerIcon(type: string): string {
+  return MARKER_ICON_DIR + (MARKER_ICONS[type] ?? DEFAULT_ICON)
 }
 
-export function markerTypeLabel(type: string): string {
-  return MARKER_TYPE_LABELS[type] ?? type.charAt(0).toUpperCase() + type.slice(1)
+export interface MarkerCategory {
+  /** Shown in the filter list. */
+  label: string
+  /** Marker types directly in this category: the `type` used in the JSON file, and its name. */
+  types?: Record<string, string>
+  /** Categories inside this one (NPCs → Vendors, Services), each with its own checkbox. */
+  groups?: MarkerCategory[]
+}
+
+/**
+ * The filter list. The map page sorts each level alphabetically, so the order here does not
+ * matter. A category with several types or groups gets a checkbox for
+ * the whole category and can be opened to pick from what is inside. Types used in the JSON
+ * files but not listed here get a category of their own, shown capitalised ("shrine" → "Shrine").
+ */
+export const MARKER_CATEGORIES: MarkerCategory[] = [
+  { label: 'Cities', types: { city: 'City' } },
+  { label: 'Moongates', types: { moongate: 'Moongate' } },
+  { label: 'Dungeons', types: { dungeon: 'Dungeon' } },
+  { label: 'IMY Landmarks', types: { landmark: 'IMY Landmark' } },
+  { label: 'Player Homes', types: { 'player-home': 'Player Home' } },
+  {
+    label: 'NPCs',
+    groups: [
+      {
+        label: 'Vendors',
+        types: {
+          'tinker': 'Tinker',
+          'carpenter': 'Carpenter',
+          'armorer': 'Armorer',
+          'weapons': 'Weapons',
+          'blacksmith': 'Blacksmith',
+          'mayor': 'Mayor',
+          'musical-instrument': 'Musical Instrument',
+          'healer': 'Healer',
+          'butcher': 'Butcher',
+          'provisioner': 'Provisioner',
+          'reagents': 'Reagents',
+          'baker': 'Baker',
+          'beekeeper': 'Beekeeper',
+          'bowyer': 'Bowyer',
+          'farmer': 'Farmer',
+          'fletcher': 'Fletcher',
+          'jeweler': 'Jeweler',
+          'mage': 'Mage',
+          'painter': 'Painter',
+          'shipwright': 'Shipwright',
+          'tailor': 'Tailor',
+          'tanner': 'Tanner',
+          'real-estate': 'Real Estate/Housing',
+        },
+      },
+      {
+        label: 'Services',
+        types: {
+          'bank': 'Bank',
+          'inn-keeper': 'Inn',
+          'tavern': 'Tavern',
+          'stable': 'Stable',
+          'library': 'Library',
+          'theater': 'Theater',
+        },
+      },
+      {
+        label: 'Guilds',
+        types: {
+          'warriors-guild': 'Warriors',
+          'rangers-guild': 'Rangers',
+          'fishermens-guild': 'Fishermen',
+          'sorcerers-guild': 'Sorcerers',
+          'miners-guild': 'Miners',
+          'merchants-guild': 'Merchants',
+          'cavalry-guild': 'Cavalry',
+        },
+      },
+    ],
+  },
+  { label: 'Notable Locations', types: { 'notable-location': 'Notable Location' } },
+]
+
+function capitalise(type: string): string {
+  return type.charAt(0).toUpperCase() + type.slice(1).replace(/-/g, ' ')
+}
+
+/** One checkbox in the map's filter list, with the boxes nested under it. */
+export interface MapFilterNode {
+  id: string
+  label: string
+  /** How many markers it covers. */
+  count: number
+  /** Every marker type it turns on and off. */
+  types: string[]
+  children: MapFilterNode[]
+}
+
+/** Every marker type in a category, including those in its groups. */
+export function categoryTypes(category: MarkerCategory): string[] {
+  return [...Object.keys(category.types ?? {}), ...(category.groups ?? []).flatMap(categoryTypes)]
+}
+
+/** The configured categories, plus one for each type in the markers that is not in any. */
+export function markerCategories(markers: MapMarker[]): MarkerCategory[] {
+  const known = new Set(MARKER_CATEGORIES.flatMap(categoryTypes))
+  const extra = [...new Set(markers.map(m => m.type))].filter(t => !known.has(t))
+  return [...MARKER_CATEGORIES, ...extra.map(t => ({ label: capitalise(t), types: { [t]: capitalise(t) } }))]
+}
+
+/** The innermost category that lists a type. */
+function categoryOf(type: string, categories = MARKER_CATEGORIES): MarkerCategory | undefined {
+  for (const category of categories) {
+    if (category.types && type in category.types) return category
+    const inner = categoryOf(type, category.groups ?? [])
+    if (inner) return inner
+  }
+}
+
+/** What kind of place a marker is, for search results: "Moongates", "Vendors · Tinker". */
+export function markerKindLabel(type: string): string {
+  const category = categoryOf(type)
+  if (!category?.types) return capitalise(type)
+  return Object.keys(category.types).length > 1 ? `${category.label} · ${category.types[type]}` : category.label
 }
 
 /**
@@ -58,6 +233,11 @@ export function markerTypeLabel(type: string): string {
 export function mapNotePath(content: string): string {
   const name = content.trim().replace(/^[\\/]+/, '').replace(/^map[\\/]/, '').replace(/\.md$/, '')
   return `/map/${name}`
+}
+
+/** The marker a link to (x, y) means: one within 2 tiles of it. */
+export function markerNear(markers: MapMarker[], x: number, y: number): MapMarker | undefined {
+  return markers.find(m => Math.abs(m.x - x) <= 2 && Math.abs(m.y - y) <= 2)
 }
 
 /** Whole-tile coordinates, as the game shows them. */

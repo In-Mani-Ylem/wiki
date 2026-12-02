@@ -10,5 +10,14 @@ export default defineAppConfig({
         link: 'py-2',
       },
     },
+    prose: {
+      img: {
+        variants: {
+          // Nuxt UI stretches markdown images without a width to fill the page (w-full).
+          // Show them at their own size instead, shrinking only when they don't fit.
+          width: { false: 'w-auto max-w-full h-auto' },
+        },
+      },
+    },
   },
 })

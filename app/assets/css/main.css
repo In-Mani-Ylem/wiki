@@ -14,6 +14,19 @@
 
 .map-marker {
   filter: drop-shadow(0 1px 2px rgb(0 0 0 / 0.5));
+  /* Icons drawn bigger than their image (MARKER_TYPE_STYLE) stay crisp. */
+  image-rendering: pixelated;
+}
+
+/* The pin for a spot someone shared a link to. */
+.map-shared-pin span {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 9999px;
+  background: rgb(239 68 68 / 0.35);
+  border: 3px solid #ef4444;
+  box-shadow: 0 0 0 2px #fff, 0 1px 4px rgb(0 0 0 / 0.5);
 }
 
 .map-popup .leaflet-popup-content-wrapper,
@@ -47,6 +60,10 @@
   margin-block: 0.5rem;
   line-height: 1.5;
 }
+.map-popup .map-popup-content img {
+  display: block;
+  margin-inline: auto;
+}
 .map-popup .map-popup-content li {
   margin-block: 0.125rem;
 }
@@ -57,16 +74,28 @@
   margin-bottom: 0;
 }
 
-.leaflet-bar a,
-.leaflet-bar a:hover {
+/* Leaflet's own stylesheet loads after this one, so these rules are prefixed with
+   .leaflet-container to outrank its white defaults. */
+.leaflet-container .leaflet-tooltip {
+  background: var(--ui-bg);
+  color: var(--ui-text-highlighted);
+  border-color: var(--ui-border);
+  font-weight: 600;
+}
+.leaflet-container .leaflet-tooltip-top::before {
+  border-top-color: var(--ui-bg);
+}
+
+.leaflet-container .leaflet-bar a {
   background: var(--ui-bg);
   color: var(--ui-text);
   border-color: var(--ui-border);
 }
-.leaflet-bar a:hover {
+.leaflet-container .leaflet-bar a:hover,
+.leaflet-container .leaflet-bar a:focus-visible {
   background: var(--ui-bg-elevated);
 }
-.leaflet-bar a.leaflet-disabled {
+.leaflet-container .leaflet-bar a.leaflet-disabled {
   background: var(--ui-bg-muted);
   color: var(--ui-text-dimmed);
 }

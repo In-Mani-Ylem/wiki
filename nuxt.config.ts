@@ -10,6 +10,8 @@ export default defineNuxtConfig({
     // don't slow the site down (see "Adding images" in the README).
     // The file type is kept, so the extension always matches the contents.
     quality: 80,
+    // Lets map popups (components/MapPopupImg.vue) show images unchanged.
+    none: {},
     densities: [1],
     ipx: {
       modifiers: {
