@@ -79,6 +79,26 @@ useSeoMeta({
           </ULink>
         </div>
 
+        <!-- Creature pages have a special header with the creature's image and stats. -->
+        <template v-if="page.creature">
+          <ULink
+            to="/bestiary"
+            class="mb-6 inline-flex items-center gap-1 text-sm text-muted hover:text-primary"
+          >
+            <UIcon
+              name="i-lucide-arrow-left"
+              class="size-4"
+            />
+            Bestiary
+          </ULink>
+          <CreatureInfo
+            :creature="page.creature"
+            :name="page.title"
+            :path="page.path"
+            class="mb-8"
+          />
+        </template>
+
         <ContentRenderer :value="page" />
 
         <USeparator v-if="surround?.some(Boolean)" />
