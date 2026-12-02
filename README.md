@@ -218,6 +218,77 @@ Keep both `::` lines. They mark the start and end of the video block. The
 title is shown on the card and read out for visually impaired readers. The
 sentence under it is the caption. Readers can also open the video on YouTube.
 
+### Bestiary pages
+
+The [Bestiary](https://github.com/In-Mani-Ylem/wiki/tree/main/content/bestiary)
+has one page per creature, for example
+[`content/bestiary/daemon.md`](https://github.com/In-Mani-Ylem/wiki/blob/main/content/bestiary/daemon.md). Creature
+pages don't appear in the menu. Readers find them through the searchable grid
+on the Bestiary page.
+
+Each creature page has two parts.
+
+**1. The `---` block at the top: the creature's facts**
+
+This block holds the picture, type, gold, loot, carving and taming. The site
+turns it into the panel at the top of the page. The values started out as the
+standard pre-AoS values from ServUO. A small note on the page says so, until
+someone checks them for this server.
+
+This made-up example shows every line the block can have:
+
+```yaml
+---
+title: Example Creature
+navigation: false        # keeps the page out of the menu, leave it as is
+creature:
+  data_source: servuo    # servuo = standard values, edited = checked for In Mani Ylem
+  type: Monster          # Monster, Animal or Sea creature
+  tags:                  # extra labels, also used by the Bestiary filter
+  - Humanoid
+  bodies:                # the creature's game graphic numbers, don't change these
+  - 9
+  image: /images/bestiary-example-creature.png
+  appearances:           # other looks, shown as small pictures
+  - /images/bestiary-example-creature-2.png
+  taming:
+    min_skill: 71.1      # Animal Taming needed; 0 or below means anyone can
+  gold:
+    min: 380
+    max: 650
+  drops:                 # the Loot table
+  - item: Magic item
+    count: 9             # "Up to": the most you can get
+    chance: 38.8         # chance of getting at least one, in %; 100 = always
+  carried:               # items it always carries ("Carries" on the page)
+  - item: Club
+    sometimes: true      # only some of the time
+  carving:
+  - item: Meat
+    amount: 1
+  treasure_map_level: 4
+---
+```
+
+Real pages only have the lines that apply. A creature with no carving or that
+can't be tamed simply leaves those lines out.
+
+**Correcting the facts.** If you know the real value on In Mani Ylem, change
+the number and set `data_source: edited`. This hides the "standard values"
+note and marks the page as checked, so your numbers are kept from then on. Be
+careful with indentation and dashes: the `---` block is strict, and a broken
+one stops the site from building. If you're unsure, put the correction in the
+Notes instead.
+
+**2. Everything below the `---` block: Notes**
+
+Below the block is a normal page that starts with `## Notes`. Write anything
+useful about the creature here: where it spawns, how to fight or tame it, what
+it really drops, how it differs from other servers. Use the same formatting as
+any other page (see the
+[Formatting Guide](https://github.com/In-Mani-Ylem/wiki/blob/main/content/contribute/formatting-guide.md)),
+and replace the "No notes yet" line when you add the first note.
+
 ### Not comfortable editing?
 
 You can still help. [Open an issue](https://github.com/In-Mani-Ylem/wiki/issues/new)
