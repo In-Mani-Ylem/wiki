@@ -1,4 +1,6 @@
 <script setup lang="ts">
+import { joinURL } from 'ufo'
+
 // One level of the map's filter checkboxes (pages/map.vue). A category with more inside
 // (NPCs → Vendors → Tinker) can be opened, and shows the next level as another MapFilterList.
 defineProps<{ nodes: MapFilterNode[] }>()
@@ -21,10 +23,29 @@ function state(node: MapFilterNode): boolean | 'indeterminate' {
 function toggle(id: string) {
   open.value = open.value.includes(id) ? open.value.filter(o => o !== id) : [...open.value, id]
 }
+
+// The boxes are the game's gem checkboxes (public/images/checkbox-*.png, 29×29), drawn by the
+// .map-checkbox styles in assets/css/main.css. The images are passed in here so the site's
+// base path is included.
+const { app } = useRuntimeConfig()
+const checkboxImages = {
+  '--map-checkbox-on': `url(${joinURL(app.baseURL, 'images/checkbox-checked.png')})`,
+  '--map-checkbox-off': `url(${joinURL(app.baseURL, 'images/checkbox-unchecked.png')})`,
+}
+const checkboxUi = {
+  root: 'items-center',
+  container: 'h-[29px]',
+  base: 'map-checkbox relative size-[29px] overflow-visible rounded-none ring-0',
+  // The image shows the tick, so Nuxt UI's own is not needed.
+  indicator: 'hidden',
+}
 </script>
 
 <template>
-  <ul class="space-y-1.5">
+  <ul
+    class="space-y-0.5"
+    :style="checkboxImages"
+  >
     <li
       v-for="node in nodes"
       :key="node.id"
@@ -33,6 +54,7 @@ function toggle(id: string) {
         <UCheckbox
           :model-value="state(node)"
           :label="`${node.label} (${node.count})`"
+          :ui="checkboxUi"
           @update:model-value="value => setShown(node.types, value === true)"
         />
         <UButton
@@ -51,7 +73,7 @@ function toggle(id: string) {
         v-model:shown="shown"
         v-model:open="open"
         :nodes="node.children"
-        class="mt-1.5 ml-6"
+        class="mt-0.5 ml-6"
       />
     </li>
   </ul>

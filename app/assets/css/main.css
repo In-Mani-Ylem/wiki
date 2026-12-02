@@ -18,6 +18,23 @@
   image-rendering: pixelated;
 }
 
+/* The map's filter checkboxes (components/MapFilterList.vue): gem images for ticked and
+   unticked. There is no image for a category with only some of its types shown, so that is the
+   unticked gem with a white dash across it, in the style of the tick. */
+.map-checkbox {
+  background: var(--map-checkbox-off) center / 29px 29px no-repeat;
+}
+.map-checkbox[data-state='checked'] {
+  background-image: var(--map-checkbox-on);
+}
+.map-checkbox[data-state='indeterminate']::after {
+  content: '';
+  position: absolute;
+  inset: 13px 10px;
+  background: #fff;
+  box-shadow: 0 0 0 1px #0b1a3a;
+}
+
 /* The pin for a spot someone shared a link to. */
 .map-shared-pin span {
   display: block;
