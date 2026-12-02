@@ -12,7 +12,7 @@ type Creature = {
   gold?: { min: number, max: number }
   drops?: { item: string, count: number, chance: number }[]
   carried?: { item: string, amount?: string, sometimes?: boolean }[]
-  carving?: { item: string, amount: number }[]
+  carving?: { item: string, amount?: number }[]
   treasure_map_level?: number
 }
 
@@ -21,7 +21,7 @@ const props = defineProps<{ creature: Creature, name: string, path: string }>()
 
 const editUrl = computed(() => `https://github.com/In-Mani-Ylem/wiki/edit/main/content${props.path}.md`)
 
-const fmtChance = (c: number) => (c >= 100 ? 'Always' : `${c < 1 ? c : Math.round(c)}%`)
+const fmtChance = (c: number) => (c >= 100 ? 'Always' : c < 0.1 ? '<0.1%' : `${c < 1 ? c : Math.round(c)}%`)
 const hasLoot = computed(() =>
   !!(props.creature.gold || props.creature.drops?.length || props.creature.carried?.length || props.creature.treasure_map_level),
 )
@@ -184,7 +184,10 @@ const hasLoot = computed(() =>
           :key="c.item"
           class="rounded-md border border-default bg-elevated/60 px-3 py-1.5"
         >
-          <span class="font-semibold tabular-nums">{{ c.amount }}</span> {{ c.item }}
+          <span
+            v-if="c.amount"
+            class="font-semibold tabular-nums"
+          >{{ c.amount }}&nbsp;</span>{{ c.item }}
         </li>
       </ul>
     </section>

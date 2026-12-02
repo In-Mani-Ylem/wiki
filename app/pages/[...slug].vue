@@ -96,8 +96,11 @@ useSeoMeta({
 
       <ContentRenderer :value="page" />
 
-      <USeparator v-if="surround?.some(Boolean)" />
-      <UContentSurround :surround="surround ?? []" />
+      <!-- No previous/next links in the bestiary: its pages aren't a reading order. -->
+      <template v-if="!page.path.startsWith('/bestiary')">
+        <USeparator v-if="surround?.some(Boolean)" />
+        <UContentSurround :surround="surround ?? []" />
+      </template>
     </UPageBody>
 
     <template

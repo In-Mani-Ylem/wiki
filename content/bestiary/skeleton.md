@@ -5,7 +5,7 @@
 title: Skeleton
 navigation: false
 creature:
-  data_source: servuo
+  data_source: edited
   type: Monster
   bodies:
   - 50
@@ -32,6 +32,8 @@ creature:
   - item: Bone helm
     sometimes: true
   servuo_class: Skeleton
+  carving:
+  - item: Bones
 ---
 
 ## Notes

@@ -5,7 +5,7 @@
 title: Bone Knight
 navigation: false
 creature:
-  data_source: servuo
+  data_source: edited
   type: Monster
   bodies:
   - 57
@@ -36,6 +36,8 @@ creature:
   - item: Scimitar
   - item: Wooden shield
   servuo_class: BoneKnight
+  carving:
+  - item: Bones
 ---
 
 ## Notes

@@ -5,7 +5,7 @@
 title: Lizardman
 navigation: false
 creature:
-  data_source: servuo
+  data_source: edited
   type: Monster
   bodies:
   - 35
@@ -32,6 +32,8 @@ creature:
     amount: 12
   treasure_map_level: 1
   servuo_class: Lizardman
+  carried:
+  - item: Short spear or war mace
 ---
 
 ## Notes
