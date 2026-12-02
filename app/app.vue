@@ -52,7 +52,8 @@ useSeoMeta({
       </NuxtLayout>
     </UMain>
 
-    <UFooter>
+    <!-- Full-width pages (the map) fill the screen below the header, so they have no footer. -->
+    <UFooter v-if="route.meta.layout !== 'full-width'">
       <template #left>
         <p class="text-sm text-muted">
           In Mani Ylem – an Ultima Online shard

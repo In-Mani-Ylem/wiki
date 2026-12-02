@@ -117,6 +117,11 @@ onMounted(() => {
 // Panel width (w-72) plus its gap from the edge; the map keeps that strip clear when it can.
 const coveredLeft = computed(() => (isWide.value && panelVisible.value ? 300 : 0))
 
+// The map fills the screen below the header, so the page itself never scrolls: otherwise a
+// scroll that reaches it (the wheel at the end of the panel's list, the space bar, a phone's
+// browser bar hiding) slides the map up under the header.
+useHead({ htmlAttrs: { class: 'overflow-hidden' } })
+
 useSeoMeta({
   title: () => data.value?.title ?? 'Map',
   description: () => data.value?.description,
@@ -161,7 +166,7 @@ useSeoMeta({
 
       <div
         id="map-panel"
-        class="min-h-0 flex-col gap-4 overflow-y-auto border-t border-default p-3"
+        class="min-h-0 flex-col gap-4 overflow-y-auto overscroll-contain border-t border-default p-3"
         :class="panelBodyClass"
       >
         <p class="text-sm text-muted">
