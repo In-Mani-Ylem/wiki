@@ -3,4 +3,5 @@ title: "Taste Identification"
 sidebar_position: 44
 ---
 
-_Nothing here yet. Add what you know about Taste Identification._
+- Gives a chance to not consume reagents when using Alchemy.  (Does not affect Alchemy success chances or rate of skillgain.)
+  - Initial anecdotal reports estimate a savings of around 20% of your reagents.

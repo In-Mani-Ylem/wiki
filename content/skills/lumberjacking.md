@@ -43,8 +43,8 @@ Lumberjacking (AKA Jacking) allows you collect various types of wood from trees 
 | Oak | 50.0 | Any Forest|
 | Jungle | 60.0 | Found in Magincia, Jhelom, or the Lost Lands |
 | Cypress | 60.0 | Found near swamps |
-| Walnut | 70.0? | Any Forest|
-| Yew | 70.0? | Large trees found around... Yew |
+| Walnut | 75.0 or 80.0? | Most Forests (they will be rare in some areas, e.g. most of Moonglow Island lacks them) |
+| Yew | 75.0 or 80.0? | Large trees found around... Yew |
 | Reaper | 80.0? | Chopped off living Reaper mobs using any magical axe, they also drop a small amount of logs on death. |
 | Silver | 90.0? | Rare hand placed trees in various locations, try to find them all! Requires a silver axe to gather their wood |
 

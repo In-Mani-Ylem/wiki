@@ -13,3 +13,5 @@ source: "https://web.archive.org/web/20071205084241/http://www.inmaniylem.com/in
 -   Fished up treasure chests are sometimes locked, and sometimes trapped. Heads up!
 -   Less crap fished up. unfinished barrels? left arms? why?
 -   The time at which the water respawns after being fished out has increased to a few hours. Because of this, macroing the same spot over and over really slows down. It will gain much quicker if you walk (or sail) around fishing different spots.
+
+- Killing Sea Serpents will give scales: these can be turned into Fisher Guildmaster NPCs for a bounty that depends on how many serpents plague the seas. They decay so they can't be hoarded; you have to turn them in within 24 hours.

@@ -1,0 +1,210 @@
+<script setup lang="ts">
+// The generated part of a bestiary page: sprite, loot and carving.
+// Data comes from the page's `creature` front matter (see content.config.ts).
+type Creature = {
+  data_source?: 'servuo' | 'edited'
+  type: string
+  tags?: string[]
+  bodies: number[]
+  image: string
+  appearances?: string[]
+  taming?: { min_skill: number }
+  gold?: { min: number, max: number }
+  drops?: { item: string, count: number, chance: number }[]
+  carried?: { item: string, amount?: string, sometimes?: boolean }[]
+  carving?: { item: string, amount: number }[]
+  treasure_map_level?: number
+}
+
+// `path` is the page's content path (/bestiary/daemon), for the edit link.
+const props = defineProps<{ creature: Creature, name: string, path: string }>()
+
+const editUrl = computed(() => `https://github.com/In-Mani-Ylem/wiki/edit/main/content${props.path}.md`)
+
+const fmtChance = (c: number) => (c >= 100 ? 'Always' : `${c < 1 ? c : Math.round(c)}%`)
+const hasLoot = computed(() =>
+  !!(props.creature.gold || props.creature.drops?.length || props.creature.carried?.length || props.creature.treasure_map_level),
+)
+</script>
+
+<template>
+  <div class="space-y-8">
+    <div class="flex flex-col gap-4 sm:flex-row sm:items-start">
+      <div class="flex min-h-48 shrink-0 items-center justify-center rounded-lg border border-default bg-elevated/60 p-4 sm:w-56">
+        <SpriteImg
+          :src="creature.image"
+          :alt="`Sprite of ${name}`"
+          :box="208"
+          :max-scale="5"
+        />
+      </div>
+
+      <div class="space-y-3 text-sm">
+        <div class="flex flex-wrap items-center gap-2">
+          <UBadge
+            v-for="label in [creature.type, ...(creature.tags ?? [])]"
+            :key="label"
+            :label="label"
+            color="primary"
+            variant="subtle"
+          />
+          <UBadge
+            v-if="creature.treasure_map_level"
+            :label="`Treasure map level ${creature.treasure_map_level}`"
+            color="neutral"
+            variant="subtle"
+            icon="i-lucide-map"
+          />
+        </div>
+        <p
+          v-if="creature.gold"
+          class="flex items-center gap-2"
+        >
+          <UIcon
+            name="i-lucide-coins"
+            class="size-4 text-primary"
+          />
+          <span><span class="font-semibold">{{ creature.gold.min }}–{{ creature.gold.max }}</span> gold</span>
+        </p>
+        <p
+          v-if="creature.taming"
+          class="flex items-center gap-2"
+        >
+          <UIcon
+            name="i-lucide-paw-print"
+            class="size-4 text-primary"
+          />
+          <span v-if="creature.taming.min_skill > 0">
+            Tameable at <span class="font-semibold">{{ creature.taming.min_skill }}</span>&nbsp;<ULink
+              to="/skills/animal-taming"
+              class="underline underline-offset-2 hover:text-primary"
+            >Animal Taming</ULink>
+          </span>
+          <span v-else>
+            Tameable with any
+            <ULink
+              to="/skills/animal-taming"
+              class="underline underline-offset-2 hover:text-primary"
+            >Animal Taming</ULink> skill
+          </span>
+        </p>
+        <div
+          v-if="creature.appearances?.length"
+          class="space-y-1"
+        >
+          <p class="text-muted">
+            Other looks
+          </p>
+          <div class="flex flex-wrap gap-2">
+            <div
+              v-for="src in creature.appearances"
+              :key="src"
+              class="flex size-20 items-center justify-center rounded-md border border-default bg-elevated/60 p-1"
+            >
+              <SpriteImg
+                :src="src"
+                :alt="`Another look of ${name}`"
+                :box="72"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section v-if="hasLoot">
+      <h2 class="mb-3 text-lg font-bold text-highlighted">
+        Loot
+      </h2>
+      <table
+        v-if="creature.drops?.length"
+        class="w-full text-sm"
+      >
+        <thead>
+          <tr class="border-b border-default text-left text-muted">
+            <th class="py-2 font-medium">
+              Item
+            </th>
+            <th class="py-2 text-right font-medium">
+              Up to
+            </th>
+            <th class="py-2 text-right font-medium">
+              Chance
+            </th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr
+            v-for="d in creature.drops"
+            :key="d.item"
+            class="border-b border-default/60"
+          >
+            <td class="py-2">
+              {{ d.item }}
+            </td>
+            <td class="py-2 text-right tabular-nums">
+              {{ d.count }}
+            </td>
+            <td class="py-2 text-right tabular-nums">
+              {{ fmtChance(d.chance) }}
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div
+        v-if="creature.carried?.length"
+        class="mt-4 text-sm"
+      >
+        <p class="mb-1 text-muted">
+          Carries
+        </p>
+        <ul class="list-disc space-y-1 pl-5">
+          <li
+            v-for="c in creature.carried"
+            :key="c.item"
+          >
+            {{ c.item }}<span v-if="c.amount"> ({{ c.amount }})</span>
+            <span
+              v-if="c.sometimes"
+              class="text-muted"
+            > · sometimes</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section v-if="creature.carving?.length">
+      <h2 class="mb-3 text-lg font-bold text-highlighted">
+        Carving
+      </h2>
+      <ul class="flex flex-wrap gap-2 text-sm">
+        <li
+          v-for="c in creature.carving"
+          :key="c.item"
+          class="rounded-md border border-default bg-elevated/60 px-3 py-1.5"
+        >
+          <span class="font-semibold tabular-nums">{{ c.amount }}</span> {{ c.item }}
+        </li>
+      </ul>
+    </section>
+
+    <p
+      v-if="creature.data_source !== 'edited'"
+      class="flex items-start gap-2 text-xs text-muted"
+    >
+      <UIcon
+        name="i-lucide-info"
+        class="mt-0.5 size-3.5 shrink-0"
+      />
+      <span>
+        Loot and carving are standard pre-AoS values taken from ServUO, and may differ on In Mani Ylem. If you know better,
+        <ULink
+          :to="editUrl"
+          target="_blank"
+          class="underline underline-offset-2 hover:text-primary"
+        >edit the page</ULink>.
+      </span>
+    </p>
+  </div>
+</template>
