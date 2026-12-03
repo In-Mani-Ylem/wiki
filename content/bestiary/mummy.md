@@ -5,7 +5,7 @@
 title: Mummy
 navigation: false
 creature:
-  data_source: servuo
+  data_source: edited
   type: Monster
   bodies:
   - 154
@@ -34,7 +34,8 @@ creature:
   treasure_map_level: 1
   servuo_class: Mummy
   carving:
-  - item: 10 Bones
+  - item: Bones
+    amount: 10
 ---
 
 ## Notes

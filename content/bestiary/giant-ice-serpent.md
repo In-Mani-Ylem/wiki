@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 89
-  image: /images/bestiary-giant-ice-serpent.png
+  image: /images/bestiary/giant-ice-serpent.png
   gold:
     min: 30
     max: 75
