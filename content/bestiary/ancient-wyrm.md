@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 46
-  image: /images/bestiary-ancient-wyrm.png
+  image: /images/bestiary/ancient-wyrm.png
   gold:
     min: 1206
     max: 1950

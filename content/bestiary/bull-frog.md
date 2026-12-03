@@ -9,7 +9,7 @@ creature:
   type: Animal
   bodies:
   - 81
-  image: /images/bestiary-bull-frog.png
+  image: /images/bestiary/bull-frog.png
   taming:
     min_skill: 23.1
   tags:

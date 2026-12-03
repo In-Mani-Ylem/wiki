@@ -10,13 +10,13 @@ creature:
   bodies:
   - 49
   - 180
-  image: /images/bestiary-white-wyrm.png
+  image: /images/bestiary/white-wyrm.png
   taming:
     min_skill: 96.3
   tags:
   - Tameable
   appearances:
-  - /images/bestiary-white-wyrm-180.png
+  - /images/bestiary/white-wyrm-180.png
   gold:
     min: 864
     max: 1450

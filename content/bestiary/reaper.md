@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 47
-  image: /images/bestiary-reaper.png
+  image: /images/bestiary/reaper.png
   gold:
     min: 60
     max: 150

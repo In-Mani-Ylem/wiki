@@ -9,7 +9,7 @@ creature:
   type: Animal
   bodies:
   - 234
-  image: /images/bestiary-great-hart.png
+  image: /images/bestiary/great-hart.png
   taming:
     min_skill: 59.1
   tags:

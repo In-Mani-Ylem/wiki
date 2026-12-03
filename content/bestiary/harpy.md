@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 30
-  image: /images/bestiary-harpy.png
+  image: /images/bestiary/harpy.png
   tags:
   - Humanoid
   gold:

@@ -1,6 +1,7 @@
 # Wiki images
 
-Put wiki images in this folder (no sub-folders).
+Put wiki images in this folder. Bestiary pictures go in `bestiary/`, named
+after the creature's page (`bestiary/daemon.png`).
 
 - Use `.png`, `.jpg` or `.webp`, under about 5 MB. Images wider than 1400
   pixels are shrunk automatically when the site is built.

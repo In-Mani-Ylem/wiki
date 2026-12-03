@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 40
-  image: /images/bestiary-balron.png
+  image: /images/bestiary/balron.png
   gold:
     min: 1064
     max: 1650

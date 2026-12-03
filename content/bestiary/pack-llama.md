@@ -9,7 +9,7 @@ creature:
   type: Animal
   bodies:
   - 292
-  image: /images/bestiary-pack-llama.png
+  image: /images/bestiary/pack-llama.png
   taming:
     min_skill: 29.1
   tags:

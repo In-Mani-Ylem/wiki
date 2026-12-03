@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 13
-  image: /images/bestiary-air-elemental.png
+  image: /images/bestiary/air-elemental.png
   gold:
     min: 90
     max: 225

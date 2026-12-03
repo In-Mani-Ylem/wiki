@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 75
-  image: /images/bestiary-cyclopean-warrior.png
+  image: /images/bestiary/cyclopean-warrior.png
   tags:
   - Humanoid
   gold:

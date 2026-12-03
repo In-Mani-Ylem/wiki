@@ -9,7 +9,7 @@ creature:
   type: Animal
   bodies:
   - 213
-  image: /images/bestiary-polar-bear.png
+  image: /images/bestiary/polar-bear.png
   taming:
     min_skill: 35.1
   tags:

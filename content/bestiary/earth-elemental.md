@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 14
-  image: /images/bestiary-earth-elemental.png
+  image: /images/bestiary/earth-elemental.png
   gold:
     min: 90
     max: 225

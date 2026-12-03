@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 131
-  image: /images/bestiary-efreet.png
+  image: /images/bestiary/efreet.png
   gold:
     min: 320
     max: 500

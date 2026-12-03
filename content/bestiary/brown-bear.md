@@ -9,7 +9,7 @@ creature:
   type: Animal
   bodies:
   - 167
-  image: /images/bestiary-brown-bear.png
+  image: /images/bestiary/brown-bear.png
   taming:
     min_skill: 41.1
   tags:

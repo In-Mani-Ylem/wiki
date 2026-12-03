@@ -9,7 +9,7 @@ creature:
   type: Animal
   bodies:
   - 6
-  image: /images/bestiary-tropical-bird.png
+  image: /images/bestiary/tropical-bird.png
   taming:
     min_skill: -6.9
   tags:

@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 113
-  image: /images/bestiary-verite-elemental.png
+  image: /images/bestiary/verite-elemental.png
   gold:
     min: 260
     max: 350

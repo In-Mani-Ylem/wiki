@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 135
-  image: /images/bestiary-arctic-ogre-lord.png
+  image: /images/bestiary/arctic-ogre-lord.png
   tags:
   - Humanoid
   gold:

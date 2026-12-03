@@ -151,8 +151,9 @@ and one line in the page that shows it.
   Please still keep the file **under about 5 MB**, so it uploads quickly and
   doesn't bloat the project.
 - Name it in **lowercase with dashes, no spaces**, starting with the section
-  it belongs to, for example `dungeons-despise-level-1.png`. Everything goes
-  directly in `public/images`. There are no sub-folders.
+  it belongs to, for example `dungeons-despise-level-1.png`. Page images go
+  directly in `public/images`. The sub-folders there hold the Bestiary
+  pictures (`bestiary/`) and the map's icons (`icons/`, `npcs/`).
 - Crop out anything private: account names, other players' chat, IP addresses.
 - Only upload images you took or made yourself, or have permission to use.
 
@@ -248,9 +249,9 @@ creature:
   - Humanoid
   bodies:                # the creature's game graphic numbers, don't change these
   - 9
-  image: /images/bestiary-example-creature.png
+  image: /images/bestiary/example-creature.png   # file in public/images/bestiary/
   appearances:           # other looks, shown as small pictures
-  - /images/bestiary-example-creature-2.png
+  - /images/bestiary/example-creature-2.png
   taming:
     min_skill: 71.1      # Animal Taming needed; 0 or below means anyone can
   gold:

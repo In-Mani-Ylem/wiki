@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 778
-  image: /images/bestiary-gazer-larva.png
+  image: /images/bestiary/gazer-larva.png
   gold:
     min: 1
     max: 25

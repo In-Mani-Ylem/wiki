@@ -9,7 +9,7 @@ creature:
   type: Animal
   bodies:
   - 127
-  image: /images/bestiary-predator-hellcat.png
+  image: /images/bestiary/predator-hellcat.png
   taming:
     min_skill: 90
   tags:

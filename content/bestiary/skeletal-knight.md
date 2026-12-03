@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 147
-  image: /images/bestiary-skeletal-knight.png
+  image: /images/bestiary/skeletal-knight.png
   gold:
     min: 90
     max: 225

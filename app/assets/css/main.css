@@ -1,6 +1,20 @@
 @import "tailwindcss";
 @import "@nuxt/ui";
 
+/* Avatar, the game's own font, used for the site name in the header. Use it with
+   the font-avatar class or var(--font-avatar). It comes in one weight only, so that face is
+   used for every weight: bold text keeps the letters as drawn instead of a smeared fake bold. */
+@font-face {
+  font-family: 'Avatar';
+  src: url('../fonts/avatar.ttf') format('truetype');
+  font-weight: 100 900;
+  font-display: swap;
+}
+@theme {
+  /* Characters the font lacks (such as ·) come from the site font. */
+  --font-avatar: 'Avatar', var(--font-sans);
+}
+
 /* Interactive map (components/InteractiveMap.vue). Leaflet builds its own elements,
    so they are styled here to follow the site's colours and light/dark mode. */
 .leaflet-container {

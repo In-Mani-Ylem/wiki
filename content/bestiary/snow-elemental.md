@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 163
-  image: /images/bestiary-snow-elemental.png
+  image: /images/bestiary/snow-elemental.png
   gold:
     min: 260
     max: 350

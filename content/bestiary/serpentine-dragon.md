@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 103
-  image: /images/bestiary-serpentine-dragon.png
+  image: /images/bestiary/serpentine-dragon.png
   taming:
     min_skill: 108
   tags:

@@ -10,7 +10,7 @@ creature:
   bodies:
   - 64
   - 65
-  image: /images/bestiary-snow-leopard.png
+  image: /images/bestiary/snow-leopard.png
   taming:
     min_skill: 53.1
   tags:

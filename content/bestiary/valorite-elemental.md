@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 112
-  image: /images/bestiary-valorite-elemental.png
+  image: /images/bestiary/valorite-elemental.png
   gold:
     min: 402
     max: 650

@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 24
-  image: /images/bestiary-lich.png
+  image: /images/bestiary/lich.png
   gold:
     min: 260
     max: 350

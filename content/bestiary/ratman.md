@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 42
-  image: /images/bestiary-ratman.png
+  image: /images/bestiary/ratman.png
   tags:
   - Humanoid
   gold:

@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 70
-  image: /images/bestiary-terathan-warrior.png
+  image: /images/bestiary/terathan-warrior.png
   gold:
     min: 60
     max: 150

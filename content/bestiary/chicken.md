@@ -9,7 +9,7 @@ creature:
   type: Animal
   bodies:
   - 208
-  image: /images/bestiary-chicken.png
+  image: /images/bestiary/chicken.png
   taming:
     min_skill: -0.9
   tags:

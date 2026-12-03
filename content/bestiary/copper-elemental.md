@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 109
-  image: /images/bestiary-copper-elemental.png
+  image: /images/bestiary/copper-elemental.png
   gold:
     min: 60
     max: 150

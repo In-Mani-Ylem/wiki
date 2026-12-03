@@ -10,11 +10,11 @@ creature:
   bodies:
   - 35
   - 36
-  image: /images/bestiary-lizardman.png
+  image: /images/bestiary/lizardman.png
   tags:
   - Humanoid
   appearances:
-  - /images/bestiary-lizardman-36.png
+  - /images/bestiary/lizardman-36.png
   gold:
     min: 30
     max: 75

@@ -9,7 +9,7 @@ creature:
   type: Animal
   bodies:
   - 52
-  image: /images/bestiary-snake.png
+  image: /images/bestiary/snake.png
   taming:
     min_skill: 59.1
   tags:

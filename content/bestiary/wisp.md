@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 58
-  image: /images/bestiary-wisp.png
+  image: /images/bestiary/wisp.png
   gold:
     min: 320
     max: 500

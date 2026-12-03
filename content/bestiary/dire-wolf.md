@@ -9,7 +9,7 @@ creature:
   type: Animal
   bodies:
   - 23
-  image: /images/bestiary-dire-wolf.png
+  image: /images/bestiary/dire-wolf.png
   taming:
     min_skill: 83.1
   tags:

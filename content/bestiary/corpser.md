@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 8
-  image: /images/bestiary-corpser.png
+  image: /images/bestiary/corpser.png
   gold:
     min: 30
     max: 75

@@ -9,7 +9,7 @@ creature:
   type: Animal
   bodies:
   - 205
-  image: /images/bestiary-rabbit.png
+  image: /images/bestiary/rabbit.png
   taming:
     min_skill: -18.9
   tags:

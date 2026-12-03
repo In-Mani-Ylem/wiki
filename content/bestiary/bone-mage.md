@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 148
-  image: /images/bestiary-bone-mage.png
+  image: /images/bestiary/bone-mage.png
   gold:
     min: 60
     max: 150

@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 161
-  image: /images/bestiary-ice-elemental.png
+  image: /images/bestiary/ice-elemental.png
   gold:
     min: 120
     max: 300

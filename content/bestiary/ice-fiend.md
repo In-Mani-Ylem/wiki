@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 43
-  image: /images/bestiary-ice-fiend.png
+  image: /images/bestiary/ice-fiend.png
   gold:
     min: 462
     max: 800

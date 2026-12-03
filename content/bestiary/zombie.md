@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 3
-  image: /images/bestiary-zombie.png
+  image: /images/bestiary/zombie.png
   gold:
     min: 30
     max: 75

@@ -10,13 +10,13 @@ creature:
   bodies:
   - 25
   - 27
-  image: /images/bestiary-grey-wolf.png
+  image: /images/bestiary/grey-wolf.png
   taming:
     min_skill: 53.1
   tags:
   - Tameable
   appearances:
-  - /images/bestiary-grey-wolf-27.png
+  - /images/bestiary/grey-wolf-27.png
   carving:
   - item: Meat
     amount: 1

@@ -9,7 +9,7 @@ creature:
   type: Animal
   bodies:
   - 88
-  image: /images/bestiary-mountain-goat.png
+  image: /images/bestiary/mountain-goat.png
   taming:
     min_skill: -0.9
   tags:

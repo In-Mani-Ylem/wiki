@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 48
-  image: /images/bestiary-scorpion.png
+  image: /images/bestiary/scorpion.png
   taming:
     min_skill: 47.1
   tags:

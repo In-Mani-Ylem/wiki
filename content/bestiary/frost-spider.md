@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 20
-  image: /images/bestiary-frost-spider.png
+  image: /images/bestiary/frost-spider.png
   taming:
     min_skill: 74.7
   tags:

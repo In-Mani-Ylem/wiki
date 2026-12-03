@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 574
-  image: /images/bestiary-blade-spirit.png
+  image: /images/bestiary/blade-spirit.png
   servuo_class: BladeSpirits
 ---
 

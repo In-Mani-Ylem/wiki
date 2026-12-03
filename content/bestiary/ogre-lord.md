@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 83
-  image: /images/bestiary-ogre-lord.png
+  image: /images/bestiary/ogre-lord.png
   tags:
   - Humanoid
   gold:

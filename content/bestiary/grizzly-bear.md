@@ -9,7 +9,7 @@ creature:
   type: Animal
   bodies:
   - 212
-  image: /images/bestiary-grizzly-bear.png
+  image: /images/bestiary/grizzly-bear.png
   taming:
     min_skill: 59.1
   tags:

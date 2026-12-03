@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 111
-  image: /images/bestiary-shadow-iron-elemental.png
+  image: /images/bestiary/shadow-iron-elemental.png
   gold:
     min: 60
     max: 150

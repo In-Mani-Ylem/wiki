@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 85
-  image: /images/bestiary-ophidian-mage.png
+  image: /images/bestiary/ophidian-mage.png
   gold:
     min: 60
     max: 150

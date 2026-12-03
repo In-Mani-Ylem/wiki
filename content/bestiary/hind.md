@@ -9,7 +9,7 @@ creature:
   type: Animal
   bodies:
   - 237
-  image: /images/bestiary-hind.png
+  image: /images/bestiary/hind.png
   taming:
     min_skill: 23.1
   tags:

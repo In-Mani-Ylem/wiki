@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 142
-  image: /images/bestiary-ratman-archer.png
+  image: /images/bestiary/ratman-archer.png
   tags:
   - Humanoid
   gold:

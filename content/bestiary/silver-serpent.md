@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 92
-  image: /images/bestiary-silver-serpent.png
+  image: /images/bestiary/silver-serpent.png
   gold:
     min: 60
     max: 150

@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 215
-  image: /images/bestiary-giant-rat.png
+  image: /images/bestiary/giant-rat.png
   taming:
     min_skill: 29.1
   tags:

@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 28
-  image: /images/bestiary-giant-spider.png
+  image: /images/bestiary/giant-spider.png
   taming:
     min_skill: 59.1
   tags:

@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 152
-  image: /images/bestiary-terathan-avenger.png
+  image: /images/bestiary/terathan-avenger.png
   gold:
     min: 520
     max: 700

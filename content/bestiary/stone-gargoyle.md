@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 67
-  image: /images/bestiary-stone-gargoyle.png
+  image: /images/bestiary/stone-gargoyle.png
   gold:
     min: 120
     max: 300

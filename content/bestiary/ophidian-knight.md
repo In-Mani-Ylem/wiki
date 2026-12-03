@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 86
-  image: /images/bestiary-ophidian-knight.png
+  image: /images/bestiary/ophidian-knight.png
   gold:
     min: 520
     max: 700

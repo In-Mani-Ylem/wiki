@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 87
-  image: /images/bestiary-ophidian-matriarch.png
+  image: /images/bestiary/ophidian-matriarch.png
   gold:
     min: 380
     max: 650

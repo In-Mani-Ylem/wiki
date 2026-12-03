@@ -9,7 +9,7 @@ creature:
   type: Animal
   bodies:
   - 218
-  image: /images/bestiary-frenzied-ostard.png
+  image: /images/bestiary/frenzied-ostard.png
   taming:
     min_skill: 77.1
   tags:

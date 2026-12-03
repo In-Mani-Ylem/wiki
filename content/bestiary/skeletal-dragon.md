@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 104
-  image: /images/bestiary-skeletal-dragon.png
+  image: /images/bestiary/skeletal-dragon.png
   gold:
     min: 1608
     max: 2600

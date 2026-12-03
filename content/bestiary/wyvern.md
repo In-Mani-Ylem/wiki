@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 62
-  image: /images/bestiary-wyvern.png
+  image: /images/bestiary/wyvern.png
   gold:
     min: 90
     max: 225

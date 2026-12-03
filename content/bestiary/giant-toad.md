@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 80
-  image: /images/bestiary-giant-toad.png
+  image: /images/bestiary/giant-toad.png
   taming:
     min_skill: 77.1
   tags:

@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 18
-  image: /images/bestiary-ettin.png
+  image: /images/bestiary/ettin.png
   tags:
   - Humanoid
   gold:

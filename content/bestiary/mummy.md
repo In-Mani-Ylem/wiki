@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 154
-  image: /images/bestiary-mummy.png
+  image: /images/bestiary/mummy.png
   gold:
     min: 260
     max: 350

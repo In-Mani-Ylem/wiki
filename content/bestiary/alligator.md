@@ -9,7 +9,7 @@ creature:
   type: Animal
   bodies:
   - 202
-  image: /images/bestiary-alligator.png
+  image: /images/bestiary/alligator.png
   taming:
     min_skill: 47.1
   tags:

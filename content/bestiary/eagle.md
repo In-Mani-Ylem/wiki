@@ -9,7 +9,7 @@ creature:
   type: Animal
   bodies:
   - 5
-  image: /images/bestiary-eagle.png
+  image: /images/bestiary/eagle.png
   taming:
     min_skill: 17.1
   tags:
