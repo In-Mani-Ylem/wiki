@@ -33,6 +33,8 @@ creature:
     amount: '10'
   treasure_map_level: 1
   servuo_class: Mummy
+  carving:
+  - item: 10 Bones
 ---
 
 ## Notes
