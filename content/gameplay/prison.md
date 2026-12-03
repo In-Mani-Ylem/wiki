@@ -7,6 +7,7 @@ source: "https://web.archive.org/web/20071205084241/http://www.inmaniylem.com/in
 
 There are 3 primary ways to get imprisoned:
 - When you are killed by town guards while flagged as a criminal, there's up to a 5% chance you'll be imprisoned. This chance is increased when you have low karma, and decreased with high karma.
+    - The chance is much higher if you are a murderer (red), and the sentence will be more severe
 - If you use the "I'm stuck" option in the help menu, you will be imprisoned. (Note: This is to avoid abusing the "stuck" help option for travel)
 - If you're caught macroing in town afk or macroing resource generation, you may also be imprisoned.
 
