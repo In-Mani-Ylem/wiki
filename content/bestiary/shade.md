@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 26
-  image: /images/bestiary-shade.png
+  image: /images/bestiary/shade.png
   gold:
     min: 30
     max: 75

@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 66
-  image: /images/bestiary-swamp-tentacle.png
+  image: /images/bestiary/swamp-tentacle.png
   gold:
     min: 60
     max: 150

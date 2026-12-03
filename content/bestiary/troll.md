@@ -10,9 +10,9 @@ creature:
   bodies:
   - 53
   - 54
-  image: /images/bestiary-troll.png
+  image: /images/bestiary/troll.png
   appearances:
-  - /images/bestiary-troll-54.png
+  - /images/bestiary/troll-54.png
   gold:
     min: 60
     max: 150

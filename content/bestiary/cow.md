@@ -10,13 +10,13 @@ creature:
   bodies:
   - 216
   - 231
-  image: /images/bestiary-cow.png
+  image: /images/bestiary/cow.png
   taming:
     min_skill: 11.1
   tags:
   - Tameable
   appearances:
-  - /images/bestiary-cow-231.png
+  - /images/bestiary/cow-231.png
   carving:
   - item: Meat
     amount: 8

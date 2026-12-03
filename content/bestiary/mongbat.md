@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 39
-  image: /images/bestiary-mongbat.png
+  image: /images/bestiary/mongbat.png
   taming:
     min_skill: -18.9
   tags:

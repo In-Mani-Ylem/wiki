@@ -9,7 +9,7 @@ creature:
   type: Sea creature
   bodies:
   - 150
-  image: /images/bestiary-sea-serpent.png
+  image: /images/bestiary/sea-serpent.png
   gold:
     min: 30
     max: 75

@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 106
-  image: /images/bestiary-shadow-wyrm.png
+  image: /images/bestiary/shadow-wyrm.png
   taming:
     min_skill: 105
   tags:

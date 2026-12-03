@@ -10,13 +10,13 @@ creature:
   bodies:
   - 12
   - 59
-  image: /images/bestiary-dragon.png
+  image: /images/bestiary/dragon.png
   taming:
     min_skill: 93.9
   tags:
   - Tameable
   appearances:
-  - /images/bestiary-dragon-59.png
+  - /images/bestiary/dragon-59.png
   gold:
     min: 804
     max: 1300

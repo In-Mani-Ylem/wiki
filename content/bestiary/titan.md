@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 76
-  image: /images/bestiary-titan.png
+  image: /images/bestiary/titan.png
   tags:
   - Humanoid
   gold:

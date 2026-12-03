@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 16
-  image: /images/bestiary-water-elemental.png
+  image: /images/bestiary/water-elemental.png
   gold:
     min: 90
     max: 225

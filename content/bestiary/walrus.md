@@ -9,7 +9,7 @@ creature:
   type: Animal
   bodies:
   - 221
-  image: /images/bestiary-walrus.png
+  image: /images/bestiary/walrus.png
   taming:
     min_skill: 35.1
   tags:

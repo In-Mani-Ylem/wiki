@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 9
-  image: /images/bestiary-daemon.png
+  image: /images/bestiary/daemon.png
   gold:
     min: 380
     max: 650

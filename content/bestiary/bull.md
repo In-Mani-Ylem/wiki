@@ -10,13 +10,13 @@ creature:
   bodies:
   - 232
   - 233
-  image: /images/bestiary-bull.png
+  image: /images/bestiary/bull.png
   taming:
     min_skill: 71.1
   tags:
   - Tameable
   appearances:
-  - /images/bestiary-bull-233.png
+  - /images/bestiary/bull-233.png
   carving:
   - item: Meat
     amount: 10

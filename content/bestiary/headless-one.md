@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 31
-  image: /images/bestiary-headless-one.png
+  image: /images/bestiary/headless-one.png
   gold:
     min: 1
     max: 25

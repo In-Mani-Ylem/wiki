@@ -9,7 +9,7 @@ creature:
   type: Animal
   bodies:
   - 52
-  image: /images/bestiary-lava-snake.png
+  image: /images/bestiary/lava-snake.png
   gold:
     min: 1
     max: 25

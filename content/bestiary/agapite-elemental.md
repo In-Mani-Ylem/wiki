@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 107
-  image: /images/bestiary-agapite-elemental.png
+  image: /images/bestiary/agapite-elemental.png
   gold:
     min: 60
     max: 150

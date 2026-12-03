@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 158
-  image: /images/bestiary-acid-elemental.png
+  image: /images/bestiary/acid-elemental.png
   gold:
     min: 260
     max: 350

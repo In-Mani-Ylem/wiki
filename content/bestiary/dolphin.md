@@ -9,7 +9,7 @@ creature:
   type: Sea creature
   bodies:
   - 151
-  image: /images/bestiary-dolphin.png
+  image: /images/bestiary/dolphin.png
   carving:
   - item: Meat
     amount: 1

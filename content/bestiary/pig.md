@@ -9,7 +9,7 @@ creature:
   type: Animal
   bodies:
   - 203
-  image: /images/bestiary-pig.png
+  image: /images/bestiary/pig.png
   taming:
     min_skill: 11.1
   tags:

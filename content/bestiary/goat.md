@@ -9,7 +9,7 @@ creature:
   type: Animal
   bodies:
   - 209
-  image: /images/bestiary-goat.png
+  image: /images/bestiary/goat.png
   taming:
     min_skill: 11.1
   tags:

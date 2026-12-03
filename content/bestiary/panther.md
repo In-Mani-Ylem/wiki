@@ -9,7 +9,7 @@ creature:
   type: Animal
   bodies:
   - 214
-  image: /images/bestiary-panther.png
+  image: /images/bestiary/panther.png
   taming:
     min_skill: 53.1
   tags:

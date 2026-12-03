@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 153
-  image: /images/bestiary-bogle.png
+  image: /images/bestiary/bogle.png
   gold:
     min: 30
     max: 75

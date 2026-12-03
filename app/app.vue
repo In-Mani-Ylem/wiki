@@ -1,4 +1,6 @@
 <script setup lang="ts">
+import { joinURL } from 'ufo'
+
 const { data: navigation } = await useAsyncData('navigation', async () => {
   const items = await queryCollectionNavigation('content', ['sidebar_position'])
   return sortBySidebarPosition(items ?? [])
@@ -8,6 +10,9 @@ const { data: files } = useLazyAsyncData('search', () => queryCollectionSearchSe
 })
 
 provide('navigation', navigation)
+
+const { app } = useRuntimeConfig()
+const headerIcon = joinURL(app.baseURL, 'images/create-food-spell.png')
 
 // The mobile menu shows the whole tree, with every section collapsed except the one
 // containing the current page. It is only built when opened, after navigation has settled.
@@ -31,7 +36,20 @@ useSeoMeta({
     <UHeader
       title="In Mani Ylem"
       to="/"
+      :ui="{ title: 'items-center gap-2 font-avatar text-2xl sm:text-3xl' }"
     >
+      <!-- The header keeps its own height (--ui-header-height); the title and icon fit inside it. -->
+      <template #title>
+        In Mani Ylem
+        <img
+          :src="headerIcon"
+          alt=""
+          width="70"
+          height="70"
+          class="size-9 rounded-sm sm:size-11"
+        >
+      </template>
+
       <template #right>
         <UContentSearchButton />
         <UColorModeButton />

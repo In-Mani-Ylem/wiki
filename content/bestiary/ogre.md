@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 1
-  image: /images/bestiary-ogre.png
+  image: /images/bestiary/ogre.png
   tags:
   - Humanoid
   gold:

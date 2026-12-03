@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 11
-  image: /images/bestiary-dread-spider.png
+  image: /images/bestiary/dread-spider.png
   taming:
     min_skill: 96
   tags:

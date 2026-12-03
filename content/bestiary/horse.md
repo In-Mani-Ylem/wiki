@@ -12,15 +12,15 @@ creature:
   - 204
   - 226
   - 228
-  image: /images/bestiary-horse.png
+  image: /images/bestiary/horse.png
   taming:
     min_skill: 29.1
   tags:
   - Tameable
   appearances:
-  - /images/bestiary-horse-204.png
-  - /images/bestiary-horse-226.png
-  - /images/bestiary-horse-228.png
+  - /images/bestiary/horse-204.png
+  - /images/bestiary/horse-226.png
+  - /images/bestiary/horse-228.png
   carving:
   - item: Meat
     amount: 3

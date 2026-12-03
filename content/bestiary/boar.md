@@ -9,7 +9,7 @@ creature:
   type: Animal
   bodies:
   - 290
-  image: /images/bestiary-boar.png
+  image: /images/bestiary/boar.png
   taming:
     min_skill: 29.1
   tags:

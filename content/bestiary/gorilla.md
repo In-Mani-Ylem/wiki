@@ -9,7 +9,7 @@ creature:
   type: Animal
   bodies:
   - 29
-  image: /images/bestiary-gorilla.png
+  image: /images/bestiary/gorilla.png
   taming:
     min_skill: -18.9
   tags:

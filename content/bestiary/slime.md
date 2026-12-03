@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 51
-  image: /images/bestiary-slime.png
+  image: /images/bestiary/slime.png
   taming:
     min_skill: 23.1
   tags:

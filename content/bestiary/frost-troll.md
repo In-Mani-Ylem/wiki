@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 55
-  image: /images/bestiary-frost-troll.png
+  image: /images/bestiary/frost-troll.png
   gold:
     min: 60
     max: 150

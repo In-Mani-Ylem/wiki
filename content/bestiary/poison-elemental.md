@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 162
-  image: /images/bestiary-poison-elemental.png
+  image: /images/bestiary/poison-elemental.png
   gold:
     min: 662
     max: 1000

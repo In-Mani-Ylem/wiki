@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 159
-  image: /images/bestiary-blood-elemental.png
+  image: /images/bestiary/blood-elemental.png
   gold:
     min: 662
     max: 1000

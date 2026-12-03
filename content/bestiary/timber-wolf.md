@@ -9,7 +9,7 @@ creature:
   type: Animal
   bodies:
   - 225
-  image: /images/bestiary-timber-wolf.png
+  image: /images/bestiary/timber-wolf.png
   taming:
     min_skill: 23.1
   tags:

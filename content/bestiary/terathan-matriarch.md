@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 72
-  image: /images/bestiary-terathan-matriarch.png
+  image: /images/bestiary/terathan-matriarch.png
   gold:
     min: 380
     max: 650

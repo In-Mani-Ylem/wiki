@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 73
-  image: /images/bestiary-stone-harpy.png
+  image: /images/bestiary/stone-harpy.png
   gold:
     min: 120
     max: 300

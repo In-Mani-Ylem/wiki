@@ -1,4 +1,9 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
+import { joinURL } from 'ufo'
+
+// '/' locally; the Pages workflow sets NUXT_APP_BASE_URL=/wiki/ for the project site.
+const baseURL = process.env.NUXT_APP_BASE_URL || '/'
+
 export default defineNuxtConfig({
   modules: [
     '@nuxt/image',
@@ -23,8 +28,11 @@ export default defineNuxtConfig({
   devtools: { enabled: true },
   css: ['~/assets/css/main.css'],
   app: {
-    // '/' locally; the Pages workflow sets NUXT_APP_BASE_URL=/wiki/ for the project site.
-    baseURL: process.env.NUXT_APP_BASE_URL || '/',
+    baseURL,
+    head: {
+      // Without this, browsers ask for /favicon.ico at the root of the domain, outside the wiki.
+      link: [{ rel: 'icon', type: 'image/png', href: joinURL(baseURL, 'favicon.png') }],
+    },
   },
   compatibilityDate: '2026-11-29',
 })

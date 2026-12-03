@@ -9,7 +9,7 @@ creature:
   type: Animal
   bodies:
   - 291
-  image: /images/bestiary-pack-horse.png
+  image: /images/bestiary/pack-horse.png
   taming:
     min_skill: 29.1
   tags:

@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 17
-  image: /images/bestiary-orc.png
+  image: /images/bestiary/orc.png
   tags:
   - Humanoid
   gold:

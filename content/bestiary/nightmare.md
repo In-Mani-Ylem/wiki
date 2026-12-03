@@ -9,7 +9,7 @@ creature:
   type: Animal
   bodies:
   - 116
-  image: /images/bestiary-nightmare.png
+  image: /images/bestiary/nightmare.png
   taming:
     min_skill: 95.1
   tags:

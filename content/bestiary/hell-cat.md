@@ -9,7 +9,7 @@ creature:
   type: Animal
   bodies:
   - 201
-  image: /images/bestiary-hell-cat.png
+  image: /images/bestiary/hell-cat.png
   taming:
     min_skill: 71.1
   tags:

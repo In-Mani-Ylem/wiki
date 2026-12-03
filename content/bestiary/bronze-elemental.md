@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 108
-  image: /images/bestiary-bronze-elemental.png
+  image: /images/bestiary/bronze-elemental.png
   gold:
     min: 60
     max: 150

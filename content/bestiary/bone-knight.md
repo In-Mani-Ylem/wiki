@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 57
-  image: /images/bestiary-bone-knight.png
+  image: /images/bestiary/bone-knight.png
   gold:
     min: 90
     max: 225

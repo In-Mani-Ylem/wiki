@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 90
-  image: /images/bestiary-lava-serpent.png
+  image: /images/bestiary/lava-serpent.png
   gold:
     min: 60
     max: 150

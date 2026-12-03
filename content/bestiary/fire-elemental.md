@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 15
-  image: /images/bestiary-fire-elemental.png
+  image: /images/bestiary/fire-elemental.png
   gold:
     min: 90
     max: 225

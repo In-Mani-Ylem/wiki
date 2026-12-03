@@ -10,13 +10,13 @@ creature:
   bodies:
   - 60
   - 61
-  image: /images/bestiary-drake.png
+  image: /images/bestiary/drake.png
   taming:
     min_skill: 84.3
   tags:
   - Tameable
   appearances:
-  - /images/bestiary-drake-61.png
+  - /images/bestiary/drake-61.png
   gold:
     min: 260
     max: 350

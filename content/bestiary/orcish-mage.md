@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 140
-  image: /images/bestiary-orcish-mage.png
+  image: /images/bestiary/orcish-mage.png
   tags:
   - Humanoid
   gold:

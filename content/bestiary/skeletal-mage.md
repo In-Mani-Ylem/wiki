@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 148
-  image: /images/bestiary-skeletal-mage.png
+  image: /images/bestiary/skeletal-mage.png
   gold:
     min: 60
     max: 150

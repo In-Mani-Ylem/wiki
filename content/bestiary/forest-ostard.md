@@ -9,7 +9,7 @@ creature:
   type: Animal
   bodies:
   - 219
-  image: /images/bestiary-forest-ostard.png
+  image: /images/bestiary/forest-ostard.png
   taming:
     min_skill: 29.1
   tags:

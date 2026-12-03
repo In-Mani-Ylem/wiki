@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 71
-  image: /images/bestiary-terathan-drone.png
+  image: /images/bestiary/terathan-drone.png
   gold:
     min: 30
     max: 75

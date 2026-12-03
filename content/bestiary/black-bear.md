@@ -9,7 +9,7 @@ creature:
   type: Animal
   bodies:
   - 211
-  image: /images/bestiary-black-bear.png
+  image: /images/bestiary/black-bear.png
   taming:
     min_skill: 35.1
   tags:

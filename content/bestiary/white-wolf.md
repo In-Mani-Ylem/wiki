@@ -10,13 +10,13 @@ creature:
   bodies:
   - 34
   - 37
-  image: /images/bestiary-white-wolf.png
+  image: /images/bestiary/white-wolf.png
   taming:
     min_skill: 65.1
   tags:
   - Tameable
   appearances:
-  - /images/bestiary-white-wolf-37.png
+  - /images/bestiary/white-wolf-37.png
   carving:
   - item: Meat
     amount: 1

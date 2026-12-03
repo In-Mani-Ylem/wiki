@@ -10,9 +10,9 @@ creature:
   bodies:
   - 50
   - 56
-  image: /images/bestiary-skeleton.png
+  image: /images/bestiary/skeleton.png
   appearances:
-  - /images/bestiary-skeleton-56.png
+  - /images/bestiary/skeleton-56.png
   gold:
     min: 15?
     max: 65?

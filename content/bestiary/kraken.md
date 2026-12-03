@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 77
-  image: /images/bestiary-kraken.png
+  image: /images/bestiary/kraken.png
   gold:
     min: 260
     max: 350

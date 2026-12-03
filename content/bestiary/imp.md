@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 74
-  image: /images/bestiary-imp.png
+  image: /images/bestiary/imp.png
   taming:
     min_skill: 83.1
   tags:

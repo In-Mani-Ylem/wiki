@@ -9,7 +9,7 @@ creature:
   type: Animal
   bodies:
   - 98
-  image: /images/bestiary-hell-hound.png
+  image: /images/bestiary/hell-hound.png
   taming:
     min_skill: 85.5
   tags:

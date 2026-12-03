@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 157
-  image: /images/bestiary-giant-black-widow.png
+  image: /images/bestiary/giant-black-widow.png
   gold:
     min: 60
     max: 150

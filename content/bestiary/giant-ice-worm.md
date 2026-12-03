@@ -9,7 +9,7 @@ creature:
   type: Monster
   bodies:
   - 89
-  image: /images/bestiary-giant-ice-worm.png
+  image: /images/bestiary/giant-ice-worm.png
   taming:
     min_skill: 71.1
   tags:

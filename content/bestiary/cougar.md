@@ -9,7 +9,7 @@ creature:
   type: Animal
   bodies:
   - 63
-  image: /images/bestiary-cougar.png
+  image: /images/bestiary/cougar.png
   taming:
     min_skill: 41.1
   tags:
