@@ -16,12 +16,12 @@ Upon being imprisoned :
 -   You will be given a Pardon Deed (See "Being Released from Prison").
 -   If you used the Stuck option, your inventory will be put into your bank.
 -   A special 'Prisoner' title is granted to you which overrides any other title, and you're flagged Orange (Orange players are considered hostile and are freely attackable).
--   The character is given a 'prisoner collar' which cannot be removed by normal means.
+-   You are given a 'prisoner collar' which cannot be removed by normal means.
     - This collar provides a bonus of 30 skill points in mining, lumberjacking, and tinkering upon imprisonment. This bonus is lost when you log off or disconnect.
 -   You are given an orange 'prisoner robe' that is automatically equipped.
 -   Your imprisonment is announced globally for everyone to see, along with who sent you to prison. (e.g. a guard's name, or the help/stuck menu)
 -   The date of your imprisonment is automatically recorded.
--   Saying "i must consider my sins" will also show how long you have been incarcerated.
+-   Saying "i must consider my sins" will show how long you have been incarcerated.
 
 Once you are in Prison :
 -   Work on fulfilling your Pardon Deed (See "Being Released from Prison")
