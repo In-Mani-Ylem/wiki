@@ -14,12 +14,15 @@ creature:
   appearances:
   - /images/bestiary-skeleton-56.png
   gold:
-    min: 1
-    max: 25
+    min: 15?
+    max: 65?
   drops:
   - item: Instrument
     count: 1
     chance: 0
+  - item: Bone
+    count: 1
+    chance: 50%?
   carried:
   - item: Bone arms
     sometimes: true
@@ -33,7 +36,7 @@ creature:
     sometimes: true
   servuo_class: Skeleton
   carving:
-  - item: Bones
+  - item: 6 Bones
 ---
 
 ## Notes
