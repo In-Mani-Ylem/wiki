@@ -22,7 +22,7 @@ creature:
     chance: 0
   - item: Bone
     count: 1
-    chance: 50 (estimated)
+    chance: 50
   carried:
   - item: Bone arms
     sometimes: true
