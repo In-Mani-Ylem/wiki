@@ -22,7 +22,7 @@ creature:
     chance: 0.1
   servuo_class: Zombie
   carving:
-  - item: Bones
+  - item: 3 Bones
 ---
 
 ## Notes
