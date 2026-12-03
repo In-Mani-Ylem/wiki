@@ -44,6 +44,8 @@
     {"type": "library", "name": "Britain Public Library", "x": 1407, "y": 1596},
     {"type": "library", "name": "The First Library of Britain", "x": 1493, "y": 1718},
 
+    {"type": "mayor", "name": "Moonglow's Mayor", "x": 4443, "y": 1121, "content": "moonglow-mayor"},
+
     {"type": "stable", "name": "The Scholar's Inn Stablemaster", "x": 4395, "y": 1173},
     {"type": "stable", "name": "Beasts of Burden", "x": 572, "y": 2122},
     {"type": "stable", "name": "Stables", "x": 2523, "y": 372},

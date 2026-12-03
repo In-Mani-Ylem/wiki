@@ -110,8 +110,7 @@
     {"type": "jeweler", "name": "Strange Rocks", "x": 5656, "y": 3147},
     {"type": "jeweler", "name": "Jewel of the Isle", "x": 3776, "y": 1167},
 
-    {"type": "mage", "name": "Moonglow's Finest Alchemy", "x": 4453, "y": 1083},
-    {"type": "mage", "name": "The Lycaeum", "x": 4310, "y": 982},
+    {"type": "mage", "name": "The Lycaeum", "note": "6 inscriptionists", "x": 4310, "y": 982},
     {"type": "mage", "name": "Masters of Illusion", "x": 4623, "y": 1205},
     {"type": "mage", "name": "Encyclopedia Magicka", "x": 4623, "y": 1205},
     {"type": "mage", "name": "Mages' Menagerie", "x": 602, "y": 2181},
@@ -126,6 +125,7 @@
     {"type": "mage", "name": "Serpent's Spells", "x": 2997, "y": 3353},
     {"type": "mage", "name": "Hut of Magics", "x": 5290, "y": 3975},
     {"type": "mage", "name": "Tricks of the Trade", "x": 5726, "y": 3192},
+    {"type": "mage", "name": "Encyclopedia Magicka", "note": "3 vendors, runes/reagents", "x": 4546, "y": 862},
 
     {"type": "musical-instrument", "name": "The Mystical Lute", "x": 2419, "y": 553},
     {"type": "musical-instrument", "name": "The Bardic Guild", "x": 3664, "y": 2531},
@@ -155,6 +155,7 @@
     {"type": "provisioner", "name": "Adventure Outfitters", "x": 5733, "y": 3262},
     {"type": "provisioner", "name": "Pirate's Provisioner", "x": 2733, "y": 2251},
 
+    {"type": "reagents", "name": "Moonglow's Finest Alchemy", "x": 4453, "y": 1083},
     {"type": "reagents", "name": "Moonglow Reagent Shop", "x": 4413, "y": 1111},
     {"type": "reagents", "name": "Herbal Splendor", "x": 4409, "y": 1130},
     {"type": "reagents", "name": "The Magician's Friend", "x": 2992, "y": 835},

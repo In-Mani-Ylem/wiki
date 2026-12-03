@@ -3,7 +3,6 @@
   "coordinateNote": "Game tile coordinates (x, y). Fractional values are as uomaps shows them; round if you want whole tiles.",
   "markers": [
     {"type": "dungeon", "name": "Shame Dungeon", "x": 513, "y": 1561},
-    {"type": "dungeon", "name": "Sanctuary Dungeon", "x": 782, "y": 1650},
     {"type": "dungeon", "name": "Destard Dungeon", "x": 1175.11, "y": 2637.28},
     {"type": "dungeon", "name": "Hythloth Dungeon", "x": 4720.36, "y": 3817.13},
     {"type": "dungeon", "name": "Fire Dungeon", "x": 2924, "y": 3406, "note": "entrance"},

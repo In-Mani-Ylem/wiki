@@ -50,6 +50,7 @@ export const MARKER_ICONS: Record<string, string> = {
   'city': 'TOWN.png',
   'moongate': 'MOONGATE.png',
   'dungeon': 'DUNGEON.png',
+  'graveyard': 'GRAVEYARD.png',
   'landmark': 'LANDMARK.png',
   'notable-location': 'GUILD.png',
   'player-home': 'HOUSE.png',
@@ -122,6 +123,7 @@ export const MARKER_CATEGORIES: MarkerCategory[] = [
   { label: 'Cities', types: { city: 'City' } },
   { label: 'Moongates', types: { moongate: 'Moongate' } },
   { label: 'Dungeons', types: { dungeon: 'Dungeon' } },
+  { label: 'Graveyards', types: { graveyard: 'Graveyard' } },
   { label: 'IMY Landmarks', types: { landmark: 'IMY Landmark' } },
   { label: 'Player Homes', types: { 'player-home': 'Player Home' } },
   {
