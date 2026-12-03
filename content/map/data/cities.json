@@ -4,7 +4,7 @@
     {"type": "city", "name": "Britain", "x": 1474, "y": 1654},
     {"type": "city", "name": "Moonglow", "x": 4437, "y": 1096, "content": "moonglow-city"},
     {"type": "city", "name": "Ocllo", "x": 3653, "y": 2562},
-    {"type": "city", "name": "New Magincia", "x": 3705, "y": 2164},
+    {"type": "city", "name": "Magincia", "x": 3705, "y": 2164, "content": "magincia-city"},
     {"type": "city", "name": "Serpent's Hold", "x": 3030, "y": 3384},
     {"type": "city", "name": "Jhelom", "x": 1395, "y": 3791},
     {"type": "city", "name": "Skara Brae", "x": 605, "y": 2145},

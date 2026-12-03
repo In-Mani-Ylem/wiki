@@ -26,6 +26,8 @@
     {"type": "baker", "name": "Good Eats", "x": 1448, "y": 1611},
     {"type": "baker", "name": "Plenty O' Dough", "x": 2973, "y": 3353},
     {"type": "baker", "name": "Nature's Best Baked Goods", "x": 5746, "y": 3192},
+    {"type": "baker", "name": "The Bread Basket", "x": 3683, "y": 2173},
+    {"type": "baker", "name": "Baker's Dozen", "x": 3755, "y": 2228},
 
     {"type": "beekeeper", "name": "The Busy Bees", "x": 2953, "y": 705},
 
@@ -98,9 +100,11 @@
     {"type": "healer", "name": "Healer", "x": 5185, "y": 3984},
     {"type": "healer", "name": "The Healing Hand", "x": 5732, "y": 3220},
     {"type": "healer", "name": "Healer of Buccaneer's Den", "x": 2707, "y": 2140},
+    {"type": "healer", "name": "Healer of Magincia", "x": 3688, "y": 2229},
 
     {"type": "real-estate", "name": "Real Estate Office", "x": 4478, "y": 1126},
     {"type": "real-estate", "name": "Real Estate Office", "x": 1849, "y": 2827},
+    {"type": "real-estate", "name": "Merchants' Guild", "note": "Has a real estate vendor", "x": 3712, "y": 2243},
 
     {"type": "jeweler", "name": "The Shimmering Jewel", "x": 2873, "y": 719},
     {"type": "jeweler", "name": "The Pearl of Jhelom", "x": 1442, "y": 3981},
@@ -109,6 +113,7 @@
     {"type": "jeweler", "name": "A Girl's Best Friend", "x": 1651, "y": 1640},
     {"type": "jeweler", "name": "Strange Rocks", "x": 5656, "y": 3147},
     {"type": "jeweler", "name": "Jewel of the Isle", "x": 3776, "y": 1167},
+    {"type": "jeweler", "name": "The Family Jewels", "x": 3662, "y": 2187},
 
     {"type": "mage", "name": "The Lycaeum", "note": "6 inscriptionists", "x": 4310, "y": 982},
     {"type": "mage", "name": "Masters of Illusion", "x": 4623, "y": 1205},
@@ -126,6 +131,7 @@
     {"type": "mage", "name": "Hut of Magics", "x": 5290, "y": 3975},
     {"type": "mage", "name": "Tricks of the Trade", "x": 5726, "y": 3192},
     {"type": "mage", "name": "Encyclopedia Magicka", "note": "3 vendors, runes/reagents", "x": 4546, "y": 862},
+    {"type": "mage", "name": "Magincia's Magica", "note": "3 vendors, runes/reagents", "x": 3701, "y": 2219},
 
     {"type": "musical-instrument", "name": "The Mystical Lute", "x": 2419, "y": 553},
     {"type": "musical-instrument", "name": "The Bardic Guild", "x": 3664, "y": 2531},
@@ -189,6 +195,7 @@
     {"type": "tailor", "name": "Delucia Tailor", "x": 5228, "y": 4017},
     {"type": "tailor", "name": "Papua Tailor", "x": 5750, "y": 3270},
     {"type": "tailor", "name": "Tailor of the Isle", "x": 3770, "y": 1258},
+    {"type": "tailor", "name": "Stichin' Time", "x": 3770, "y": 1258},
 
     {"type": "tanner", "name": "The Tanned Hide", "x": 513, "y": 991},
     {"type": "tanner", "name": "The Stretched Hide", "x": 2519, "y": 524},
@@ -201,6 +208,7 @@
     {"type": "tinker", "name": "Gears and Gadgets", "x": 2458, "y": 453},
     {"type": "tinker", "name": "The Gadget's Corner", "x": 2897, "y": 790},
     {"type": "tinker", "name": "Gadgets and Things", "x": 1400, "y": 3806},
+    {"type": "tinker", "name": "The Tic-Toc Shop", "x": 3718, "y": 2127},
     {"type": "tinker", "name": "Tinker's Guild", "x": 1846, "y": 2677},
     {"type": "tinker", "name": "Tinker's Guild", "x": 1423, "y": 1654},
     {"type": "tinker", "name": "Tinker's Paradise", "x": 5723, "y": 3242}

@@ -5,9 +5,12 @@
 
     {"type": "fishermens-guild", "name": "The Fisherman's Warf", "x": 3012, "y": 779},
     {"type": "fishermens-guild", "name": "The Fisherman's Guild", "x": 2958, "y": 813},
+    {"type": "fishermens-guild", "name": "Fisherman's Guild & Supplies", "x": 3683, "y": 2259},
 
     {"type": "merchants-guild", "name": "The Merchant's Guild", "x": 1471, "y": 1594},
 
+
+    {"type": "miners-guild", "name": "Magincia Miner's Guild", "x": 3667, "y": 2138},
     {"type": "miners-guild", "name": "The Miner's Guild", "x": 1418, "y": 1577},
 
     {"type": "rangers-guild", "name": "Ranger's Guild", "x": 557, "y": 2145},

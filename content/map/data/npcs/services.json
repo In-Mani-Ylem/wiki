@@ -13,7 +13,7 @@
     {"type": "bank", "name": "Bank of Britannia: Trinsic Branch", "x": 1812, "y": 2828},
     {"type": "bank", "name": "The First Bank of Britain", "x": 1429, "y": 1686},
     {"type": "bank", "name": "East Britain Bank", "x": 1648, "y": 1603},
-    {"type": "bank", "name": "Bank of Magincia", "x": 3785, "y": 2247},
+    {"type": "bank", "name": "Bank of Magincia", "x": 3732, "y": 2150},
     {"type": "bank", "name": "Ye Olde Eleventh Bank", "x": 5265, "y": 3978},
     {"type": "bank", "name": "Ye Olde Loan and Savings", "x": 5664, "y": 3127},
     {"type": "bank", "name": "A Place Fer Yer Stuff", "x": 2731, "y": 2187},
@@ -37,6 +37,7 @@
     {"type": "inn-keeper", "name": "The Just Inn", "x": 5767, "y": 3161},
     {"type": "inn-keeper", "name": "The Peg Leg Inn", "x": 2718, "y": 2088},
     {"type": "inn-keeper", "name": "Restful Slumber", "x": 3739, "y": 1315},
+    {"type": "inn-keeper", "name": "The Stag and Lion", "x": 3699, "y": 2158},
 
     {"type": "library", "name": "Ocllo Public Library", "x": 3611, "y": 2475},
     {"type": "library", "name": "Jhelom Library", "x": 1382, "y": 3774},
@@ -45,8 +46,8 @@
     {"type": "library", "name": "The First Library of Britain", "x": 1493, "y": 1718},
 
     {"type": "mayor", "name": "Moonglow's Mayor", "x": 4443, "y": 1121, "content": "moonglow-mayor"},
+    {"type": "mayor", "name": "Magincia's Mayor", "x": 3795, "y": 2259, "content": "magincia-mayor"},
 
-    {"type": "stable", "name": "The Scholar's Inn Stablemaster", "x": 4395, "y": 1173},
     {"type": "stable", "name": "Beasts of Burden", "x": 572, "y": 2122},
     {"type": "stable", "name": "Stables", "x": 2523, "y": 372},
     {"type": "stable", "name": "Stables", "x": 2873, "y": 661},
@@ -75,6 +76,7 @@
     {"type": "tavern", "name": "The Pirate's Plunder", "x": 2678, "y": 2238},
     {"type": "tavern", "name": "Mystical Spirits", "x": 3769, "y": 1226},
     {"type": "tavern", "name": "The Silver Bow", "x": 3741, "y": 1259},
+    {"type": "tavern", "name": "Great Horns Tavern", "x": 3733, "y": 2223},
 
     {"type": "theater", "name": "First Academy of Music", "x": 3682, "y": 2476},
     {"type": "theater", "name": "Performing Arts Centre", "x": 1419, "y": 4010},
