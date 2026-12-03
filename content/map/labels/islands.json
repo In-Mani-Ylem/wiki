@@ -13,6 +13,12 @@
     {"name": "Barrier Isle", "x": 2116, "y": 2750},
     {"name": "Dragon Isle", "x": 1074, "y": 3149},
     {"name": "Fire Island", "x": 4622, "y": 3487},
-    {"name": "Skull Island", "x": 2959, "y": 2175}
+    {"name": "Skull Island", "x": 2959, "y": 2175},
+    {"name": "Dagger Isle", "x": 4025, "y": 362},
+    {"name": "Iver's Rounding", "x": 463, "y": 2053},
+    {"name": "Justice Island", "x": 1273, "y": 529},
+    {"name": "North Jhelom Island", "x": 1136, "y": 3483},
+    {"name": "Verity Isle", "x": 4497, "y": 1247}
+
   ]
 }

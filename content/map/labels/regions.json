@@ -6,6 +6,26 @@
     {"name": "Britain Crossroads", "x": 1011, "y": 1937},
     {"name": "Destard Swamps", "x": 1157, "y": 2870},
     {"name": "Hidden Valley", "x": 1674, "y": 2970},
-    {"name": "Rat Valley", "x": 1036, "y": 1392}
+    {"name": "Rat Valley", "x": 1036, "y": 1392},
+    {"name": "Fens of the Dead", "x": 1971, "y": 2319},
+    {"name": "Lost Lands Desert", "x": 5624, "y": 2800},
+    {"name": "Hoppers Bog", "x": 5993, "y": 3451},
+    {"name": "Minoc North Mines", "x": 2451, "y": 125},
+    {"name": "Cyclops Valley", "x": 5143, "y": 2477},
+    {"name": "City of the Dead", "x": 5219, "y": 3645},
+    {"name": "Eastern Kos Heb", "x": 5954, "y": 2363},
+    {"name": "Western Kos Heb", "x": 5382, "y": 2343},
+    {"name": "Lighthouse", "x": 5671, "y": 2391},
+    {"name": "Oasis", "x": 5543, "y": 2618},
+    {"name": "Sak Teb", "x": 5724, "y": 2923},
+    {"name": "Terra Sanctum", "x": 6028, "y": 2933},
+    {"name": "Wyvern Isle", "x": 5855, "y": 2469},
+    {"name": "Wyvern Point", "x": 5164, "y": 2606},
+    {"name": "Hedge Maze", "x": 1142, "y": 2228},
+    {"name": "Mountains of Avarice", "x": 2469, "y": 879},
+    {"name": "Rock Ridge", "x": 4652, "y": 3656},
+    {"name": "Royal Zoo", "x": 4511, "y": 1376},
+    {"name": "Windemere Woods", "x": 3219, "y": 502},
+    {"name": "Wisp Circle", "x": 608, "y": 1702}
   ]
 }
