@@ -70,6 +70,24 @@ export default defineContentConfig({
       }),
     }),
 
+    // Place names written on the map (islands, regions, seas), with no icon or popup. Every JSON
+    // file in content/map/labels/ adds its labels list. They appear once zoomed in to `zoom`
+    // (LABEL_MIN_ZOOM in app/utils/map.ts if not given).
+    mapLabels: defineCollection({
+      type: "data",
+      source: "map/labels/**/*.json",
+      schema: z.object({
+        labels: z.array(z.object({
+          name: z.string(),
+          // In-game tile coordinates of the middle of the name.
+          x: z.number(),
+          y: z.number(),
+          // Lowest zoom it shows at: lower for big areas, which can be named from further out.
+          zoom: z.number().optional(),
+        })),
+      }),
+    }),
+
     // Small pages shown in a marker's popup (content/map/bucs-moongate.md).
     mapNotes: defineCollection({
       type: "page",

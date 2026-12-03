@@ -35,6 +35,25 @@
   box-shadow: 0 0 0 1px #0b1a3a;
 }
 
+/* Place names on the map (content/map/labels/): centred on their point, light lettering with
+   a dark outline so it reads on both sea and land. */
+.map-label span {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  white-space: nowrap;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 13px;
+  font-style: italic;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  color: #f5ecd4;
+  text-shadow:
+    -1px -1px 0 #1b1309, 1px -1px 0 #1b1309, -1px 1px 0 #1b1309, 1px 1px 0 #1b1309,
+    0 0 4px rgb(0 0 0 / 0.8);
+  pointer-events: none;
+  user-select: none;
+}
+
 /* The pin for a spot someone shared a link to. */
 .map-shared-pin span {
   display: block;

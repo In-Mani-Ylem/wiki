@@ -1,0 +1,18 @@
+{
+  "labels": [
+    {"name": "Eiffel Island", "x": 1712, "y": 2000},
+    {"name": "Marble Island", "x": 1910, "y": 2093},
+    {"name": "Ocarina Isle", "x": 2067, "y": 1978},
+    {"name": "Horseshoe Island", "x": 2113, "y": 2129},
+    {"name": "Blanche Island", "x": 2189, "y": 1986},
+    {"name": "Bald Isle", "x": 2360, "y": 3459},
+    {"name": "Temple Island", "x": 2500, "y": 3589},
+    {"name": "Amoeba Island", "x": 2143, "y": 3941},
+    {"name": "Valor Island", "x": 2476, "y": 3937},
+    {"name": "Dot Island", "x": 1504, "y": 364},
+    {"name": "Barrier Isle", "x": 2116, "y": 2750},
+    {"name": "Dragon Isle", "x": 1074, "y": 3149},
+    {"name": "Fire Island", "x": 4622, "y": 3487},
+    {"name": "Skull Island", "x": 2959, "y": 2175}
+  ]
+}

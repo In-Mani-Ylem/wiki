@@ -10,6 +10,23 @@ export interface MapMarker {
   note?: string
 }
 
+/** A place name written on the map, from the labels list of a JSON file in content/map/labels/. */
+export interface MapLabel {
+  name: string
+  /** In-game tile coordinates of the middle of the name. */
+  x: number
+  y: number
+  /** Lowest zoom it shows at; LABEL_MIN_ZOOM if not given. */
+  zoom?: number
+}
+
+/**
+ * Zoom from which labels show, unless they set their own. 0 shows the map image pixel for pixel,
+ * each step down halves it; the whole map fits a laptop screen at about -2.5. At -1 an island
+ * of 100 tiles is 50 pixels across.
+ */
+export const LABEL_MIN_ZOOM = -1
+
 export interface MapFacet {
   name: string
   /** File in public/, without a leading slash. */

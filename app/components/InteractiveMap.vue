@@ -11,11 +11,13 @@ const props = withDefaults(defineProps<{
   /** Popup pages, by path (see mapNotePath). */
   notes: Record<string, MapNotesCollectionItem>
   hiddenTypes: string[]
+  /** Place names, each shown from its own zoom level up. */
+  labels?: MapLabel[]
   /** Where to start, from a shared link: opens the marker there, or the spot itself. */
   start?: { x: number, y: number, zoom?: number, name?: string } | null
   /** Pixels on the left covered by the floating panel, kept clear when fitting and panning. */
   coveredLeft?: number
-}>(), { start: null, coveredLeft: 0 })
+}>(), { labels: () => [], start: null, coveredLeft: 0 })
 
 type Target = { kind: 'marker', marker: MapMarker } | { kind: 'spot', x: number, y: number }
 
@@ -253,6 +255,35 @@ function buildMarkers() {
   syncLayers()
 }
 
+// Place names: text only, which the mouse passes through to the map and markers below.
+let labelLayers: { layer: Leaflet.Marker, zoom: number }[] = []
+
+function syncLabels() {
+  if (!map) return
+  for (const { layer, zoom: from } of labelLayers) {
+    const show = zoom.value >= from
+    if (show && !map.hasLayer(layer)) layer.addTo(map)
+    if (!show && map.hasLayer(layer)) layer.remove()
+  }
+}
+
+function buildLabels() {
+  for (const { layer } of labelLayers) layer.remove()
+  labelLayers = props.labels.map((label) => {
+    const text = document.createElement('span')
+    text.textContent = label.name
+    const layer = L.marker(toLatLng(label.x, label.y), {
+      icon: L.divIcon({ className: 'map-label', html: text, iconSize: undefined }),
+      interactive: false,
+      keyboard: false,
+      // Under the markers.
+      zIndexOffset: -1_000_000,
+    })
+    return { layer, zoom: label.zoom ?? LABEL_MIN_ZOOM }
+  })
+  syncLabels()
+}
+
 let resizeObserver: ResizeObserver | undefined
 
 onMounted(async () => {
@@ -333,6 +364,7 @@ onMounted(async () => {
   })
 
   buildMarkers()
+  buildLabels()
 
   const start = props.start
   if (start) {
@@ -353,6 +385,8 @@ onMounted(async () => {
 
 watch(() => props.hiddenTypes, syncLayers, { deep: true })
 watch(() => props.markers, () => map && buildMarkers())
+watch(() => props.labels, () => map && buildLabels())
+watch(zoom, syncLabels)
 
 onBeforeUnmount(() => {
   cancelClose()
