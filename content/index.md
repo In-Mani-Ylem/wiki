@@ -40,4 +40,12 @@ What each skill does on this shard and how to train it.
 How spells and the eight circles of magic work here.
 :::
 
+:::card{title="Bestiary" icon="i-lucide-rabbit" to="/bestiary"}
+Bestiary of every creature in Britannia.
+:::
+
+:::card{title="Map" icon="i-lucide-map" to="/map"}
+Interactive map of Felucca with moongates, dungeons and other points of interest.
+:::
+
 ::
