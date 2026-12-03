@@ -7,21 +7,25 @@ const facet = FELUCCA
 const route = useRoute()
 
 const { data } = await useAsyncData('map-felucca', async () => {
-  const [page, markerFiles, notes] = await Promise.all([
+  const [page, markerFiles, labelFiles, notes] = await Promise.all([
     queryCollection('content').path('/map').first(),
     queryCollection('mapMarkers').all(),
+    queryCollection('mapLabels').all(),
     queryCollection('mapNotes').all(),
   ])
   return {
     title: page?.title ?? 'Map',
     description: page?.description ?? '',
     markers: markerFiles.flatMap(file => file.markers ?? []) as MapMarker[],
+    labels: labelFiles.flatMap(file => file.labels ?? []) as MapLabel[],
     notes: Object.fromEntries(notes.map(note => [note.path, note])),
   }
 })
 
 const markers = computed(() => data.value?.markers ?? [])
 const notes = computed(() => data.value?.notes ?? {})
+// Place names, which appear once zoomed in (LABEL_MIN_ZOOM, app/utils/map.ts).
+const labels = computed(() => data.value?.labels ?? [])
 
 // Point out markers whose popup page is missing, in the dev server and build output.
 if (import.meta.server) {
@@ -137,6 +141,7 @@ useSeoMeta({
       :markers="markers"
       :notes="notes"
       :hidden-types="hiddenTypes"
+      :labels="labels"
       :start="start"
       :covered-left="coveredLeft"
     />
