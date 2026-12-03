@@ -5,7 +5,7 @@
 title: Troll
 navigation: false
 creature:
-  data_source: servuo
+  data_source: edited
   type: Monster
   bodies:
   - 53
@@ -28,6 +28,8 @@ creature:
     amount: 2
   treasure_map_level: 1
   servuo_class: Troll
+  carried:
+  - item: Axe
 ---
 
 ## Notes

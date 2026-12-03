@@ -5,7 +5,7 @@
 title: Ogre Lord
 navigation: false
 creature:
-  data_source: servuo
+  data_source: edited
   type: Monster
   bodies:
   - 83
@@ -23,7 +23,7 @@ creature:
     count: 2
     chance: 2
   carried:
-  - item: Club
+  - item: Ogre slaying club
   carving:
   - item: Meat
     amount: 2

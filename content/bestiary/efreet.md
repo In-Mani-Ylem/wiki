@@ -5,7 +5,7 @@
 title: Efreet
 navigation: false
 creature:
-  data_source: servuo
+  data_source: edited
   type: Monster
   bodies:
   - 131
@@ -23,17 +23,6 @@ creature:
   - item: Instrument
     count: 2
     chance: 1.4
-  carried:
-  - item: Daemon arms
-    sometimes: true
-  - item: Daemon chest
-    sometimes: true
-  - item: Daemon gloves
-    sometimes: true
-  - item: Daemon legs
-    sometimes: true
-  - item: Daemon helm
-    sometimes: true
   servuo_class: Efreet
 ---
 

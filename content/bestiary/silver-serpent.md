@@ -30,5 +30,6 @@ creature:
 ---
 
 ## Notes
+- Moves faster than most enemies do.
 
-_No notes yet. Know something about this creature? [Edit this page on GitHub](https://github.com/In-Mani-Ylem/wiki/edit/main/content/bestiary/silver-serpent.md) and add it here._
+_Know something else about this creature? [Edit this page on GitHub](https://github.com/In-Mani-Ylem/wiki/edit/main/content/bestiary/silver-serpent.md) and add it here._

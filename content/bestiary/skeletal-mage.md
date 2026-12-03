@@ -5,7 +5,7 @@
 title: Skeletal Mage
 navigation: false
 creature:
-  data_source: servuo
+  data_source: edited
   type: Monster
   bodies:
   - 148
@@ -31,6 +31,8 @@ creature:
   - item: Reagents
     amount: '3'
   servuo_class: SkeletalMage
+  carving:
+  - item: Bones
 ---
 
 ## Notes

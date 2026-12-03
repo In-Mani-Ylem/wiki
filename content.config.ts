@@ -53,7 +53,7 @@ export default defineContentConfig({
             amount: z.string().optional(),
             sometimes: z.boolean().optional(),
           })).optional(),
-          carving: z.array(z.object({ item: z.string(), amount: z.number() })).optional(),
+          carving: z.array(z.object({ item: z.string(), amount: z.number().optional() })).optional(),
           treasure_map_level: z.number().optional(),
           servuo_class: z.string().optional(),
         }).optional(),

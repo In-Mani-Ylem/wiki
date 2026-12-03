@@ -265,7 +265,8 @@ creature:
     sometimes: true      # only some of the time
   carving:
   - item: Meat
-    amount: 1
+    amount: 1            # leave out if you don't know how many
+  - item: Bones
   treasure_map_level: 4
 ---
 ```

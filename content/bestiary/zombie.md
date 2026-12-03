@@ -5,7 +5,7 @@
 title: Zombie
 navigation: false
 creature:
-  data_source: servuo
+  data_source: edited
   type: Monster
   bodies:
   - 3
@@ -21,6 +21,8 @@ creature:
     count: 1
     chance: 0.1
   servuo_class: Zombie
+  carving:
+  - item: Bones
 ---
 
 ## Notes
