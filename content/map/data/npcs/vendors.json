@@ -16,6 +16,7 @@
     {"type": "armorer", "name": "Heavy Metal Armorer", "x": 1440, "y": 1649},
     {"type": "armorer", "name": "Artistic Armour", "x": 1630, "y": 1695},
     {"type": "armorer", "name": "The Revenge Shoppe", "x": 5801, "y": 3298},
+    {"type": "armorer", "name": "Serpent's Arms", "x": 3011, "y": 3430},
 
     {"type": "baker", "name": "Mage's Bread", "x": 4387, "y": 1066},
     {"type": "baker", "name": "The Jolly Baker", "x": 553, "y": 991},
@@ -52,7 +53,6 @@
     {"type": "bowyer", "name": "Bloody Bowman", "x": 590, "y": 2205},
     {"type": "bowyer", "name": "Trinsic Fine Skins", "x": 1987, "y": 2865},
     {"type": "bowyer", "name": "Silver Serpent Bows", "x": 3048, "y": 3366},
-    {"type": "bowyer", "name": "Serpent's Arms", "x": 3011, "y": 3430},
     {"type": "bowyer", "name": "Nujel'm Bowyer", "x": 3548, "y": 1194},
 
     {"type": "butcher", "name": "The Fatted Calf", "x": 4392, "y": 1132},
