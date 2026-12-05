@@ -18,6 +18,7 @@
     {"type": "bank", "name": "Ye Olde Loan and Savings", "x": 5664, "y": 3127},
     {"type": "bank", "name": "A Place Fer Yer Stuff", "x": 2731, "y": 2187},
     {"type": "bank", "name": "Bank of Nujel'm", "x": 3764, "y": 1319},
+    {"type": "bank", "name": "Serpent Isle Bank", "x": 2880, "y": 3472},
 
     {"type": "inn-keeper", "name": "The Scholar's Inn", "x": 4394, "y": 1163},
     {"type": "inn-keeper", "name": "Empath Abbey Inn", "x": 608, "y": 818},
@@ -47,6 +48,7 @@
 
     {"type": "mayor", "name": "Moonglow's Mayor", "x": 4443, "y": 1121, "content": "moonglow-mayor"},
     {"type": "mayor", "name": "Magincia's Mayor", "x": 3795, "y": 2259, "content": "magincia-mayor"},
+    {"type": "mayor", "name": "Minoc's Mayor", "x": 2489, "y": 485, "content": "minoc-mayor"},
 
     {"type": "stable", "name": "Beasts of Burden", "x": 572, "y": 2122},
     {"type": "stable", "name": "Stables", "x": 2523, "y": 372},
@@ -59,6 +61,7 @@
     {"type": "stable", "name": "Serpent's Hold Stablery", "x": 3030, "y": 3470},
     {"type": "stable", "name": "Delucia Stable", "x": 5290, "y": 4004},
     {"type": "stable", "name": "Southside Stables", "x": 5668, "y": 3285},
+    {"type": "stable", "name": "Serpents Hold Stablery", "x": 2904, "y": 3516},
 
     {"type": "tavern", "name": "The Mage's Mug", "x": 4480, "y": 1062},
     {"type": "tavern", "name": "The Shattered Skull", "x": 556, "y": 2178},

@@ -67,6 +67,7 @@
     {"type": "butcher", "name": "The Cleaver", "x": 1454, "y": 1722},
     {"type": "butcher", "name": "The Southside Butchery", "x": 5694, "y": 3280},
     {"type": "butcher", "name": "Nujel'm Butcher", "x": 3556, "y": 1171},
+    {"type": "butcher", "name": "Serpent Hold Meats", "x": 2911, "y": 3486},
 
     {"type": "carpenter", "name": "The Mage's Seat", "x": 4413, "y": 1087},
     {"type": "carpenter", "name": "Bloody Thumb Woodworks", "x": 565, "y": 1011},
@@ -84,6 +85,8 @@
 
     {"type": "fletcher", "name": "The Ranger's Tool", "x": 2858, "y": 810},
     {"type": "fletcher", "name": "Quality Fletching", "x": 1469, "y": 1578},
+
+    {"type": "glassblower", "name": "Cove Glass Blower", "note": "Teaches Glassblowing (GM alchemy required)", "x": 2243, "y": 1205},
 
     {"type": "healer", "name": "Moonglow Healer", "x": 4386, "y": 1084},
     {"type": "healer", "name": "Healer of Yew", "x": 532, "y": 967},
@@ -105,6 +108,7 @@
     {"type": "real-estate", "name": "Real Estate Office", "x": 4478, "y": 1126},
     {"type": "real-estate", "name": "Real Estate Office", "x": 1849, "y": 2827},
     {"type": "real-estate", "name": "Merchants' Guild", "note": "Has a real estate vendor", "x": 3712, "y": 2243},
+    {"type": "real-estate", "name": "Real Estate Office", "x": 2424, "y": 527},
 
     {"type": "jeweler", "name": "The Shimmering Jewel", "x": 2873, "y": 719},
     {"type": "jeweler", "name": "The Pearl of Jhelom", "x": 1442, "y": 3981},
@@ -182,6 +186,8 @@
     {"type": "shipwright", "name": "Pier 39", "x": 5802, "y": 3268},
     {"type": "shipwright", "name": "Seaborne Ships", "x": 3702, "y": 1215},
 
+    {"type": "stonemason", "name": "Cove Stonemasonry", "note": "Teaches stonemasonry (GM carpentry required)", "x": 2228, "y": 1215},
+
     {"type": "tailor", "name": "Scholars Cut", "x": 4453, "y": 1063},
     {"type": "tailor", "name": "Shear Pleasure", "x": 647, "y": 2179},
     {"type": "tailor", "name": "A Stitch In Time", "x": 3664, "y": 2587},
@@ -196,6 +202,7 @@
     {"type": "tailor", "name": "Papua Tailor", "x": 5750, "y": 3270},
     {"type": "tailor", "name": "Tailor of the Isle", "x": 3770, "y": 1258},
     {"type": "tailor", "name": "Stichin' Time", "x": 3770, "y": 1258},
+    {"type": "tailor", "name": "Silver Serpent Tailors", "x": 2879, "y": 3503},
 
     {"type": "tanner", "name": "The Tanned Hide", "x": 513, "y": 991},
     {"type": "tanner", "name": "The Stretched Hide", "x": 2519, "y": 524},
@@ -211,6 +218,7 @@
     {"type": "tinker", "name": "The Tic-Toc Shop", "x": 3718, "y": 2127},
     {"type": "tinker", "name": "Tinker's Guild", "x": 1846, "y": 2677},
     {"type": "tinker", "name": "Tinker's Guild", "x": 1423, "y": 1654},
-    {"type": "tinker", "name": "Tinker's Paradise", "x": 5723, "y": 3242}
+    {"type": "tinker", "name": "Tinker's Paradise", "x": 5723, "y": 3242},
+    {"type": "tinker", "name": "Tinker of the Isle", "x": 2937, "y": 3507}
   ]
 }

@@ -197,6 +197,15 @@ function shareLink() {
   return new URL(router.resolve({ path: '/map', query }).href, window.location.origin).href
 }
 
+// Dev only: a spot as an entry for the markers list of a file in content/map/data/, in the
+// files' one-line style. The type is left for the editor to fill in.
+const isDev = import.meta.dev
+function markerJson() {
+  const t = active.value
+  if (t?.kind !== 'spot') return ''
+  return `{"type": "", "name": ${JSON.stringify(spotName.value.trim())}, "x": ${t.x}, "y": ${t.y}}`
+}
+
 async function copy(text: string, title: string) {
   try {
     await navigator.clipboard.writeText(text)
@@ -503,6 +512,15 @@ onBeforeUnmount(() => {
           <!-- Where it is, and a link to it. -->
           <div class="map-popup-foot flex items-center gap-1">
             <span class="mr-auto font-mono">{{ activeTile?.x }}, {{ activeTile?.y }}</span>
+            <button
+              v-if="isDev && active.kind === 'spot'"
+              type="button"
+              class="map-popup-button font-mono"
+              title="Copy as a map marker (dev only)"
+              @click="copy(markerJson(), 'Marker JSON copied')"
+            >
+              {}
+            </button>
             <button
               type="button"
               class="map-popup-button"
