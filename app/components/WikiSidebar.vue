@@ -45,6 +45,10 @@ onBeforeUnmount(unhook)
       :key="version"
       :navigation="items"
       highlight
-    />
+    >
+      <template #link-trailing="{ link, ui }">
+        <NavLinkTrailing :link="link" :ui="ui" />
+      </template>
+    </UContentNavigation>
   </div>
 </template>

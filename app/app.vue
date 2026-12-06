@@ -76,7 +76,11 @@ useSeoMeta({
         <UContentNavigation
           :navigation="sidebarNavigation"
           highlight
-        />
+        >
+          <template #link-trailing="{ link, ui }">
+            <NavLinkTrailing :link="link" :ui="ui" />
+          </template>
+        </UContentNavigation>
       </template>
     </UHeader>
 

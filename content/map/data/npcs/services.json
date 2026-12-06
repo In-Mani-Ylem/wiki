@@ -62,6 +62,7 @@
     {"type": "stable", "name": "Delucia Stable", "x": 5290, "y": 4004},
     {"type": "stable", "name": "Southside Stables", "x": 5668, "y": 3285},
     {"type": "stable", "name": "Serpents Hold Stablery", "x": 2904, "y": 3516},
+    {"type": "stable", "name": "Yew Stables", "x": 649, "y": 944},
 
     {"type": "tavern", "name": "The Mage's Mug", "x": 4480, "y": 1062},
     {"type": "tavern", "name": "The Shattered Skull", "x": 556, "y": 2178},

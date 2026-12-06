@@ -4,8 +4,6 @@
     {"type": "notable-location", "name": "Moonglow Zoo", "x": 4510, "y": 1375},
     { "type": "notable-location", "name": "Moonglow Observatory", "x": 4707, "y": 1118, "content": "moonglow-observatory"},
     {"type": "notable-location", "name": "Court of Truth", "x": 353, "y": 884},
-    {"type": "notable-location", "name": "Magistrate of Yew", "x": 476, "y": 846},
-    {"type": "notable-location", "name": "Banquet Hall", "x": 285, "y": 982},
     {"type": "notable-location", "name": "Duskwood Country Retreat", "x": 733, "y": 883},
     {"type": "notable-location", "name": "Skara Brae Town Hall", "x": 556, "y": 2210},
     {"type": "notable-location", "name": "The Golden Pick Axe", "x": 2500, "y": 427},
@@ -25,6 +23,7 @@
     {"type": "notable-location", "name": "Nujel'm Palace", "x": 3686, "y": 1276},
     {"type": "notable-location", "name": "Nujel'm Court", "x": 3721, "y": 1398},
     {"type": "notable-location", "name": "Debtor's Prison", "x": 3713, "y": 1380},
-    {"type": "notable-location", "name": "Lycaeum", "x": 4310, "y": 973}
+    {"type": "notable-location", "name": "Lycaeum", "x": 4310, "y": 973},
+    {"type": "notable-location", "name": "Prison", "x": 318, "y": 793}
   ]
 }

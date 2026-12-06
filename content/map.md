@@ -4,5 +4,5 @@
 # .md files in content/map/.
 title: "Map"
 description: "Interactive map of Felucca with moongates, dungeons and other points of interest."
-sidebar_position: 2.5
+sidebar_position: 0
 ---
