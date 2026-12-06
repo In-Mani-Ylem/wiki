@@ -1,0 +1,9 @@
+{
+  "markers": [
+    {"type": "enemy-camp", "name": "Yew Orc Fort", "x": 635, "y": 1485},
+    {"type": "enemy-camp", "name": "Cove Orc Fort", "x": 2176, "y": 1371},
+    {"type": "enemy-camp", "name": "Lizardman Fort", "x": 1176, "y": 2958},
+    {"type": "enemy-camp", "name": "Delucia Orc Fort", "x": 5211, "y": 3616},
+    {"type": "enemy-camp", "name": "Brigand Camp", "x": 854, "y": 1687}
+  ]
+}

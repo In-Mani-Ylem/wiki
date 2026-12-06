@@ -69,6 +69,7 @@ export const MARKER_ICONS: Record<string, string> = {
   'dungeon': 'DUNGEON.png',
   'graveyard': 'GRAVEYARD.png',
   'shrine': 'SHRINE.png',
+  'enemy-camp': 'MOB1NM.png',
   'landmark': 'LANDMARK.png',
   'notable-location': 'GUILD.png',
   'player-home': 'HOUSE.png',
@@ -145,6 +146,7 @@ export const MARKER_CATEGORIES: MarkerCategory[] = [
   { label: 'Dungeons', types: { dungeon: 'Dungeon' } },
   { label: 'Graveyards', types: { graveyard: 'Graveyard' } },
   { label: 'Shrines', types: { shrine: 'Shrine' } },
+  { label: 'Enemy Camps', types: { 'enemy-camp': 'Enemy Camp' } },
   { label: 'IMY Landmarks', types: { landmark: 'IMY Landmark' } },
   { label: 'Player Homes', types: { 'player-home': 'Player Home' } },
   {
