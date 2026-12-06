@@ -172,8 +172,8 @@
     {"type": "reagents", "name": "Ethereal Goods", "x": 1496, "y": 1658},
     {"type": "reagents", "name": "Britannian Herbs", "x": 3006, "y": 3353},
     {"type": "reagents", "name": "The Reagent Shop", "x": 5710, "y": 3200},
-    {"type": "reagents", "name": "Empath Abbey Reagents West", "note": "2nd floor for regs, inscriptionist below on 1st level", "x": 627, "y": 850},
-    {"type": "reagents", "name": "Empath Abbey Reagents East", "note": "2nd floor for regs, inscriptionist below on 1st level", "x": 642, "y": 850},
+    {"type": "reagents", "name": "Empath Abbey Reagents West", "note": "2nd floor for regs/mage. Scribe below on 1st level", "x": 627, "y": 850},
+    {"type": "reagents", "name": "Empath Abbey Reagents East", "note": "2nd floor for regs/alchemist. Scribe below on 1st level", "x": 642, "y": 850},
 
     {"type": "shipwright", "name": "Moonglow Yacht Club", "x": 4557, "y": 1478},
     {"type": "shipwright", "name": "Superior Ships", "x": 600, "y": 2275},
