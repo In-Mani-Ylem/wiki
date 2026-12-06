@@ -40,7 +40,7 @@ What each skill does on this shard and how to train it.
 How spells and the eight circles of magic work here.
 :::
 
-:::card{title="Bestiary" icon="i-lucide-rabbit" to="/bestiary"}
+:::card{title="Bestiary" icon="i-lucide-rabbit" to="/tools/bestiary"}
 Bestiary of every creature in Britannia.
 :::
 

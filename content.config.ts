@@ -28,7 +28,7 @@ export default defineContentConfig({
         source: z.string().optional(),
         // Menu order, lower first.
         sidebar_position: z.number().optional(),
-        // Bestiary pages (content/bestiary/*.md).
+        // Bestiary pages (content/tools/bestiary/*.md).
         creature: z.object({
           // 'servuo' = values exported from ServUO's defaults (shows a disclaimer).
           // Set to 'edited' once the values are corrected for In Mani Ylem; the

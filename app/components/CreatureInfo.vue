@@ -16,7 +16,7 @@ type Creature = {
   treasure_map_level?: number
 }
 
-// `path` is the page's content path (/bestiary/daemon), for the edit link.
+// `path` is the page's content path (/tools/bestiary/daemon), for the edit link.
 const props = defineProps<{ creature: Creature, name: string, path: string }>()
 
 const editUrl = computed(() => `https://github.com/In-Mani-Ylem/wiki/edit/main/content${props.path}.md`)
