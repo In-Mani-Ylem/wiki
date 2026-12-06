@@ -52,11 +52,14 @@ export const FELUCCA: MapFacet = {
 export const MARKER_ICON_SIZE = 31
 
 /**
- * Marker types drawn differently from the rest: `scale` makes the icon that many times
- * bigger (whole numbers keep the pixel art sharp), `onTop` draws it above every other icon.
+ * Marker types drawn differently from the rest: `size` is the [width, height] of an icon image
+ * that is not MARKER_ICON_SIZE square, so it still shows pixel for pixel; `scale` makes the icon
+ * that many times bigger (whole numbers keep the pixel art sharp); `onTop` draws it above every
+ * other icon.
  */
-export const MARKER_TYPE_STYLE: Record<string, { scale?: number, onTop?: boolean }> = {
+export const MARKER_TYPE_STYLE: Record<string, { size?: [number, number], scale?: number, onTop?: boolean }> = {
   city: { scale: 2, onTop: true },
+  landmark: { size: [44, 41] },
 }
 
 /** Folder in public/ that holds the marker icons. */
@@ -70,7 +73,7 @@ export const MARKER_ICONS: Record<string, string> = {
   'graveyard': 'GRAVEYARD.png',
   'shrine': 'SHRINE.png',
   'enemy-camp': 'MOB1NM.png',
-  'landmark': 'LANDMARK.png',
+  'landmark': 'ORDERSHIELD.png',
   'notable-location': 'GUILD.png',
   'player-home': 'HOUSE.png',
   // NPCs: Vendors

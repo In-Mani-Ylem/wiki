@@ -1,6 +1,7 @@
 {
   "markers": [
     {"type": "landmark", "name": "Ser Hiss Memorial", "x": 1475, "y": 2159, "content": "ser-hiss"},
-    {"type": "landmark", "name": "The Citizen's Library of Britain", "x": 1624, "y": 1518}
+    {"type": "landmark", "name": "The Citizen's Library of Britain", "x": 1624, "y": 1518},
+    {"type": "landmark", "name": "The Peg Leg Casino", "x": 2718, "y": 2088}
   ]
 }

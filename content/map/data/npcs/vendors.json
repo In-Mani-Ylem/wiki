@@ -117,6 +117,7 @@
     {"type": "jeweler", "name": "Strange Rocks", "x": 5656, "y": 3147},
     {"type": "jeweler", "name": "Jewel of the Isle", "x": 3776, "y": 1167},
     {"type": "jeweler", "name": "The Family Jewels", "x": 3662, "y": 2187},
+    {"type": "jeweler", "name": "Ill Gotten Jewels", "x": 2715, "y": 2213},
 
     {"type": "mage", "name": "The Lycaeum", "note": "6 inscriptionists", "x": 4310, "y": 982},
     {"type": "mage", "name": "Masters of Illusion", "x": 4623, "y": 1205},
@@ -135,6 +136,7 @@
     {"type": "mage", "name": "Tricks of the Trade", "x": 5726, "y": 3192},
     {"type": "mage", "name": "Encyclopedia Magicka", "note": "3 vendors, runes/reagents", "x": 4546, "y": 862},
     {"type": "mage", "name": "Magincia's Magica", "note": "3 vendors, runes/reagents", "x": 3701, "y": 2219},
+    {"type": "mage", "name": "Blood Red Reagents", "x": 2748, "y": 2116},
 
     {"type": "musical-instrument", "name": "The Mystical Lute", "x": 2419, "y": 553},
     {"type": "musical-instrument", "name": "The Bardic Guild", "x": 3664, "y": 2531},
@@ -188,6 +190,7 @@
     {"type": "shipwright", "name": "Pier 39", "x": 5802, "y": 3268},
     {"type": "shipwright", "name": "Seaborne Ships", "x": 3702, "y": 1215},
     {"type": "shipwright", "name": "Great Oak Vessels", "x": 631, "y": 1036},
+    {"type": "shipwright", "name": "Shipwrights' Guild", "x": 2779, "y": 2132},
 
     {"type": "stonemason", "name": "Cove Stonemasonry", "note": "Teaches stonemasonry (GM carpentry required)", "x": 2228, "y": 1215},
 
@@ -206,6 +209,7 @@
     {"type": "tailor", "name": "Tailor of the Isle", "x": 3770, "y": 1258},
     {"type": "tailor", "name": "Stichin' Time", "x": 3770, "y": 1258},
     {"type": "tailor", "name": "Silver Serpent Tailors", "x": 2879, "y": 3503},
+    {"type": "tailor", "name": "Buc's Den Tailor", "x": 2668, "y": 2133},
 
     {"type": "tanner", "name": "The Tanned Hide", "x": 513, "y": 991},
     {"type": "tanner", "name": "The Stretched Hide", "x": 2519, "y": 524},
@@ -222,6 +226,7 @@
     {"type": "tinker", "name": "Tinker's Guild", "x": 1846, "y": 2677},
     {"type": "tinker", "name": "Tinker's Guild", "x": 1423, "y": 1654},
     {"type": "tinker", "name": "Tinker's Paradise", "x": 5723, "y": 3242},
-    {"type": "tinker", "name": "Tinker of the Isle", "x": 2937, "y": 3507}
+    {"type": "tinker", "name": "Tinker of the Isle", "x": 2937, "y": 3507},
+    {"type": "tinker", "name": "Terrible Tools", "x": 2756, "y": 2221}
   ]
 }

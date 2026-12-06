@@ -131,12 +131,14 @@ const activeTile = computed(() => {
 function iconFor(type: string) {
   let icon = icons.get(type)
   if (!icon) {
-    const s = MARKER_ICON_SIZE * (MARKER_TYPE_STYLE[type]?.scale ?? 1)
+    const style = MARKER_TYPE_STYLE[type]
+    const scale = style?.scale ?? 1
+    const [w, h] = style?.size ?? [MARKER_ICON_SIZE, MARKER_ICON_SIZE]
     icon = L.icon({
       iconUrl: asset(markerIcon(type)),
-      iconSize: [s, s],
-      iconAnchor: [s / 2, s / 2],
-      popupAnchor: [0, -s / 2],
+      iconSize: [w * scale, h * scale],
+      iconAnchor: [w * scale / 2, h * scale / 2],
+      popupAnchor: [0, -h * scale / 2],
       className: 'map-marker',
     })
     icons.set(type, icon)

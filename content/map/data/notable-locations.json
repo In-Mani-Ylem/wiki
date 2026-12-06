@@ -4,7 +4,6 @@
     {"type": "notable-location", "name": "Moonglow Zoo", "x": 4510, "y": 1375},
     { "type": "notable-location", "name": "Moonglow Observatory", "x": 4707, "y": 1118, "content": "moonglow-observatory"},
     {"type": "notable-location", "name": "Court of Truth", "x": 353, "y": 884},
-    {"type": "notable-location", "name": "Duskwood Country Retreat", "x": 733, "y": 883},
     {"type": "notable-location", "name": "Skara Brae Town Hall", "x": 556, "y": 2210},
     {"type": "notable-location", "name": "The Golden Pick Axe", "x": 2500, "y": 427},
     {"type": "notable-location", "name": "The Matewan", "x": 2450, "y": 484},
