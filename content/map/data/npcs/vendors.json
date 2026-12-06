@@ -135,7 +135,6 @@
     {"type": "mage", "name": "Tricks of the Trade", "x": 5726, "y": 3192},
     {"type": "mage", "name": "Encyclopedia Magicka", "note": "3 vendors, runes/reagents", "x": 4546, "y": 862},
     {"type": "mage", "name": "Magincia's Magica", "note": "3 vendors, runes/reagents", "x": 3701, "y": 2219},
-    {"type": "mage", "name": "Yew Magery", "note": "Mage, Alchemist, 2 Scribes", "x": 733, "y": 883},
 
     {"type": "musical-instrument", "name": "The Mystical Lute", "x": 2419, "y": 553},
     {"type": "musical-instrument", "name": "The Bardic Guild", "x": 3664, "y": 2531},
