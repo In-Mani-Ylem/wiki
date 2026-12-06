@@ -1,5 +1,12 @@
 {
   "markers": [
-    {"type": "graveyard", "name": "Moonglow Graveyard", "x": 4544, "y": 1320, "note": "Skeleton/Zombies and 1 wraith"}
+    {"type": "graveyard", "name": "Moonglow Cemetery", "x": 4544, "y": 1320, "note": "Skeleton/Zombies and 1 wraith"},
+    {"type": "graveyard", "name": "Yew Cemetery", "x": 723, "y": 1119},
+    {"type": "graveyard", "name": "Britain Cemetery", "x": 1362, "y": 1471},
+    {"type": "graveyard", "name": "Vesper Cemetery", "x": 2753, "y": 863},
+    {"type": "graveyard", "name": "Cove Cemetery", "x": 2438, "y": 1104},
+    {"type": "graveyard", "name": "Nu'Jelm Cemetery", "x": 3526, "y": 1140},
+    {"type": "graveyard", "name": "City of the Dead", "x": 5217, "y": 3662},
+    {"type": "graveyard", "name": "Jhelom Cemetery", "x": 1283, "y": 3729}
   ]
 }
