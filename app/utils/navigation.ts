@@ -26,6 +26,22 @@ export function sortBySidebarPosition(items: OrderedNavItem[]): OrderedNavItem[]
     })
 }
 
+/**
+ * A folder whose only page in the menu is its own index (the Bestiary, whose creature pages are
+ * hidden) is shown as a plain link with the folder's name, not a group with one entry in it.
+ */
+export function flattenLoneIndexes(items: OrderedNavItem[]): OrderedNavItem[] {
+  return items.map((item) => {
+    if (!item.children) return item
+    const children = flattenLoneIndexes(item.children)
+    const [only] = children
+    if (children.length === 1 && only && only.path === item.path && !only.children?.length) {
+      return { ...only, title: item.title, sidebar_position: item.sidebar_position }
+    }
+    return { ...item, children }
+  })
+}
+
 /** Previous and next page, in menu order. Folder labels that are not pages are skipped. */
 export function pageSurround(items: ContentNavigationItem[], currentPath: string): [ContentNavigationItem | null, ContentNavigationItem | null] {
   const flat = flattenNav(items)

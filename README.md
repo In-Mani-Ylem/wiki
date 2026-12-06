@@ -221,9 +221,9 @@ sentence under it is the caption. Readers can also open the video on YouTube.
 
 ### Bestiary pages
 
-The [Bestiary](https://github.com/In-Mani-Ylem/wiki/tree/main/content/bestiary)
+The [Bestiary](https://github.com/In-Mani-Ylem/wiki/tree/main/content/tools/bestiary)
 has one page per creature, for example
-[`content/bestiary/daemon.md`](https://github.com/In-Mani-Ylem/wiki/blob/main/content/bestiary/daemon.md). Creature
+[`content/tools/bestiary/daemon.md`](https://github.com/In-Mani-Ylem/wiki/blob/main/content/tools/bestiary/daemon.md). Creature
 pages don't appear in the menu. Readers find them through the searchable grid
 on the Bestiary page.
 

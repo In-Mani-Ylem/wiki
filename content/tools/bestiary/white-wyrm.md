@@ -1,0 +1,48 @@
+---
+# Generated from the game files and ServUO by uo-extract. Notes below are free to edit.
+# To correct the creature values here, edit them and set data_source: edited,
+# so the export keeps your values instead of overwriting them.
+title: White Wyrm
+navigation: false
+creature:
+  data_source: servuo
+  type: Monster
+  bodies:
+  - 49
+  - 180
+  image: /images/bestiary/white-wyrm.png
+  taming:
+    min_skill: 96.3
+  tags:
+  - Tameable
+  appearances:
+  - /images/bestiary/white-wyrm-180.png
+  gold:
+    min: 864
+    max: 1450
+  drops:
+  - item: Gem
+    count: 1
+    chance: 100
+  - item: Magic item
+    count: 11
+    chance: 89.2
+  - item: Instrument
+    count: 3
+    chance: 4.3
+  carving:
+  - item: Meat
+    amount: 19
+  - item: Barbed hides
+    amount: 20
+  - item: White scales
+    amount: 9
+  - item: Dragon blood
+    amount: 8
+  treasure_map_level: 4
+  servuo_class: WhiteWyrm
+---
+
+## Notes
+
+_No notes yet. Know something about this creature? [Edit this page on GitHub](https://github.com/In-Mani-Ylem/wiki/edit/main/content/tools/bestiary/white-wyrm.md) and add it here._

@@ -3,7 +3,7 @@ import { joinURL } from 'ufo'
 
 const { data: navigation } = await useAsyncData('navigation', async () => {
   const items = await queryCollectionNavigation('content', ['sidebar_position'])
-  return sortBySidebarPosition(items ?? [])
+  return sortBySidebarPosition(flattenLoneIndexes(items ?? []))
 })
 const { data: files } = useLazyAsyncData('search', () => queryCollectionSearchSections('content'), {
   server: false,
