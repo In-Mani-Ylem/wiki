@@ -1,0 +1,15 @@
+{
+  "source": "uomaps.com (json/pois.json, Felucca facet), 2026-12-05",
+  "coordinateNote": "Game tile coordinates (x, y).",
+  "markers": [
+    {"type": "shrine", "name": "Compassion Shrine", "x": 1858, "y": 877},
+    {"type": "shrine", "name": "Honesty Shrine", "x": 4205, "y": 559},
+    {"type": "shrine", "name": "Honor Shrine", "x": 1724, "y": 3528},
+    {"type": "shrine", "name": "Humility Shrine", "x": 4276, "y": 3697},
+    {"type": "shrine", "name": "Justice Shrine", "x": 1299, "y": 628},
+    {"type": "shrine", "name": "Sacrifice Shrine", "x": 3354, "y": 287},
+    {"type": "shrine", "name": "Spirituality Shrine", "x": 1591, "y": 2488},
+    {"type": "shrine", "name": "Valor Shrine", "x": 2489, "y": 3931},
+    {"type": "shrine", "name": "Chaos Shrine", "x": 1459, "y": 843}
+  ]
+}
