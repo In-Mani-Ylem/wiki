@@ -33,25 +33,42 @@ useSeoMeta({
   <UApp>
     <NuxtRouteAnnouncer />
 
-    <UHeader
-      title="In Mani Ylem"
-      to="/"
-      :ui="{ title: 'items-center gap-2 font-avatar text-2xl sm:text-3xl' }"
-    >
-      <!-- The header keeps its own height (--ui-header-height); the title and icon fit inside it. -->
-      <template #title>
-        In Mani Ylem
-        <img
-          :src="headerIcon"
-          alt=""
-          width="70"
-          height="70"
-          class="size-9 rounded-sm sm:size-11"
+    <UHeader>
+      <!-- The site name and icon, then search: a search box from tablet width up, its icon on
+           phones. The header keeps its own height (--ui-header-height); the title and icon fit
+           inside it. -->
+      <template #left>
+        <ULink
+          to="/"
+          aria-label="In Mani Ylem"
+          class="flex shrink-0 items-center gap-2 font-avatar text-2xl text-highlighted sm:text-3xl"
         >
+          In Mani Ylem
+          <img
+            :src="headerIcon"
+            alt=""
+            width="70"
+            height="70"
+            class="size-9 rounded-sm sm:size-11"
+          >
+        </ULink>
+        <UContentSearchButton
+          :collapsed="false"
+          label="Search"
+          class="ms-4 hidden sm:flex"
+        />
+        <UContentSearchButton class="sm:hidden" />
       </template>
 
       <template #right>
-        <UContentSearchButton />
+        <UButton
+          icon="i-custom-discord"
+          to="https://discord.gg/4wKWPxAzyK"
+          target="_blank"
+          color="neutral"
+          variant="ghost"
+          aria-label="In Mani Ylem on Discord"
+        />
         <UColorModeButton />
       </template>
 

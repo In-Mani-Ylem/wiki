@@ -48,6 +48,8 @@ Lumberjacking (AKA Jacking) allows you collect various types of wood from trees 
 | Reaper | 80.0? | Chopped off living Reaper mobs using any magical axe, they also drop a small amount of logs on death. |
 | Silver | 90.0? | Rare hand placed trees in various locations, try to find them all! Requires a silver axe to gather their wood |
 
+See how furniture looks in each of these woods with the [Wood Color Viewer](/tools/wood-color-viewer).
+
 - When harvesting special wood, you gain 5 logs at a time (compared to 10 at a time for ordinary logs).
 - If you try to harvest wood from a tree beyond your skill level, you'll get ordinary logs instead.
 

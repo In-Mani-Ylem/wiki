@@ -25,6 +25,10 @@ export default defineNuxtConfig({
       },
     },
   },
+  icon: {
+    // Icons not in the installed sets, as SVG files in app/assets/icons: i-custom-<file name>.
+    customCollections: [{ prefix: 'custom', dir: './app/assets/icons' }],
+  },
   devtools: { enabled: true },
   css: ['~/assets/css/main.css'],
   app: {
