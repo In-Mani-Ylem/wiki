@@ -2,7 +2,9 @@
 // Character planner: pick skills from the Skills section, set each from 0 to 100 within the
 // 700-point skill cap, name the build and share it as a link. The build is kept in the page's
 // address, for example ?name=Tamer&skills=animal-taming:100,animal-lore:100,veterinary:80,
-// so a copied link opens the same build. The skills are the pages in content/skills/.
+// so a copied link opens the same build. It is also kept in this browser's local storage, so
+// opening the page without a build link brings back the last one. The skills are the pages in
+// content/skills/.
 
 const SKILL_CAP = 700
 const SKILL_MAX = 100
@@ -78,13 +80,15 @@ function buildQuery() {
   }
 }
 
-/** Reads a build from the address. Unknown skills are skipped and values kept within the cap. */
-function loadFromQuery() {
-  const q = route.query
-  name.value = typeof q.name === 'string' ? q.name.slice(0, NAME_MAX) : ''
+/**
+ * Loads a build in the address's form (skills as "slug:value,..."). Unknown skills are skipped
+ * and values kept within the cap.
+ */
+function loadBuild(rawName: unknown, rawSkills: unknown) {
+  name.value = typeof rawName === 'string' ? rawName.slice(0, NAME_MAX) : ''
   const list: Entry[] = []
   let left = SKILL_CAP
-  for (const part of (typeof q.skills === 'string' ? q.skills : '').split(',')) {
+  for (const part of (typeof rawSkills === 'string' ? rawSkills : '').split(',')) {
     const [slug, raw] = part.split(':')
     if (!slug || !bySlug.value.has(slug) || list.some(e => e.slug === slug)) continue
     const value = clamp(Math.round(Number(raw) || 0), 0, Math.min(SKILL_MAX, left))
@@ -94,31 +98,61 @@ function loadFromQuery() {
   entries.value = list
 }
 
+const loadFromQuery = () => loadBuild(route.query.name, route.query.skills)
+const addressHasBuild = () => !!(route.query.name || route.query.skills)
+
+// The build is also kept in this browser's storage, so it is still there on the next visit.
+const STORAGE_KEY = 'imy-wiki-character-planner'
+
+function saveBuild() {
+  try {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(buildQuery()))
+  }
+  catch {
+    // Storage can be unavailable (private browsing); the planner still works without it.
+  }
+}
+
+function loadSavedBuild() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) ?? 'null')
+    if (saved && typeof saved === 'object') loadBuild(saved.name, saved.skills)
+  }
+  catch {
+    // Ignore: start empty.
+  }
+}
+
 const sameAsAddress = () => {
   const q = buildQuery()
   return (q.name ?? undefined) === (route.query.name ?? undefined)
     && (q.skills ?? undefined) === (route.query.skills ?? undefined)
 }
 
-// Changes are written to the address shortly after they stop (a slider sends many while dragged).
+// Changes are written to the address and storage shortly after they stop (a slider sends many
+// while dragged).
 let writeTimer: ReturnType<typeof setTimeout> | undefined
-watch([name, entries], () => {
+function scheduleWrite() {
   clearTimeout(writeTimer)
   writeTimer = setTimeout(() => {
+    saveBuild()
     if (!sameAsAddress()) router.replace({ query: buildQuery() })
   }, 300)
-}, { deep: true })
+}
+watch([name, entries], scheduleWrite, { deep: true })
 
-// Opening another build link while on this page (or going back) loads that build.
+// Opening another build link while on this page (or going back) loads that build. A plain link
+// to the page (the sidebar's) keeps the current build and puts it back in the address.
 watch(() => [route.query.name, route.query.skills], () => {
-  if (!sameAsAddress()) {
-    clearTimeout(writeTimer)
-    loadFromQuery()
-  }
+  if (sameAsAddress()) return
+  if (!addressHasBuild()) return scheduleWrite()
+  clearTimeout(writeTimer)
+  loadFromQuery()
 })
 
 // Read in the browser only: the page is built ahead of time without any build in its address.
-onMounted(loadFromQuery)
+// A build link wins; otherwise the build from the last visit comes back.
+onMounted(() => (addressHasBuild() ? loadFromQuery() : loadSavedBuild()))
 onBeforeUnmount(() => clearTimeout(writeTimer))
 
 async function copyLink() {

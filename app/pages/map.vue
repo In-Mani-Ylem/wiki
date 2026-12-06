@@ -77,16 +77,44 @@ const filters = computed(() => {
 })
 const allTypes = computed(() => filters.value.flatMap(f => f.types))
 
-// The map opens with only the main places ticked (DEFAULT_SHOWN_TYPES). A link to a marker
-// of another kind ticks that kind too (once in the browser, as the built page has no link),
-// so the marker it points at is there.
+// The map opens with only the main places ticked (DEFAULT_SHOWN_TYPES), or with the reader's
+// own choice from their last visit, kept in this browser's local storage. A link to a marker of
+// another kind ticks that kind too (once in the browser, as the built page has no link), so the
+// marker it points at is there.
 const shownTypes = ref<string[]>(allTypes.value.filter(t => DEFAULT_SHOWN_TYPES.includes(t)))
+
+// Both the ticked and the unticked kinds are saved, so a kind added to the map later still
+// starts as DEFAULT_SHOWN_TYPES says rather than unticked.
+const FILTERS_KEY = 'imy-wiki-map-filters'
+
+function restoreFilters() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(FILTERS_KEY) ?? 'null')
+    if (!saved || !Array.isArray(saved.shown) || !Array.isArray(saved.hidden)) return
+    shownTypes.value = allTypes.value.filter(t =>
+      saved.shown.includes(t) || (!saved.hidden.includes(t) && DEFAULT_SHOWN_TYPES.includes(t)))
+  }
+  catch {
+    // Ignore: keep the defaults.
+  }
+}
+
 onMounted(() => {
+  restoreFilters()
   const s = start.value
   const linked = s && !s.name ? markerNear(markers.value, s.x, s.y) : undefined
   if (linked && !shownTypes.value.includes(linked.type)) shownTypes.value = [...shownTypes.value, linked.type]
 })
 const hiddenTypes = computed(() => allTypes.value.filter(t => !shownTypes.value.includes(t)))
+
+watch(shownTypes, (shown) => {
+  try {
+    localStorage.setItem(FILTERS_KEY, JSON.stringify({ shown, hidden: hiddenTypes.value }))
+  }
+  catch {
+    // Storage can be unavailable (private browsing); the filters still work without it.
+  }
+})
 // Categories opened to show what is inside (NPCs, Vendors, ...).
 const openFilters = ref<string[]>([])
 
