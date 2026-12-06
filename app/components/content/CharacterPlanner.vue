@@ -1,0 +1,265 @@
+<script setup lang="ts">
+// Character planner: pick skills from the Skills section, set each from 0 to 100 within the
+// 700-point skill cap, name the build and share it as a link. The build is kept in the page's
+// address, for example ?name=Tamer&skills=animal-taming:100,animal-lore:100,veterinary:80,
+// so a copied link opens the same build. The skills are the pages in content/skills/.
+
+const SKILL_CAP = 700
+const SKILL_MAX = 100
+const NAME_MAX = 60
+
+const route = useRoute()
+const router = useRouter()
+const toast = useToast()
+
+const { data: skillPages } = await useAsyncData('planner-skills', () =>
+  queryCollection('content')
+    .where('path', 'LIKE', '/skills/%')
+    .select('path', 'title')
+    .all(),
+)
+
+interface Skill { slug: string, name: string, path: string }
+const skills = computed<Skill[]>(() =>
+  (skillPages.value ?? [])
+    .map(p => ({ slug: p.path.split('/').pop()!, name: p.title, path: p.path }))
+    .sort((a, b) => a.name.localeCompare(b.name, 'en', { sensitivity: 'base' })),
+)
+const bySlug = computed(() => new Map(skills.value.map(s => [s.slug, s])))
+
+interface Entry { slug: string, value: number }
+const name = ref('')
+const entries = ref<Entry[]>([])
+
+const total = computed(() => entries.value.reduce((sum, e) => sum + e.value, 0))
+const remaining = computed(() => SKILL_CAP - total.value)
+const clamp = (n: number, min: number, max: number) => Math.min(max, Math.max(min, n))
+
+/** The most a skill can be raised to without going over the cap. */
+const maxFor = (e: Entry) => Math.min(SKILL_MAX, e.value + remaining.value)
+
+// Bumped when a typed value is cut down to fit, so the number box redraws: it keeps showing
+// what was typed when the cut value is the one it already had.
+const redraws = reactive<Record<string, number>>({})
+
+function setValue(e: Entry, value: number | number[] | null | undefined) {
+  const n = Math.round(Number(Array.isArray(value) ? value[0] : value))
+  const wanted = Number.isNaN(n) ? 0 : n
+  e.value = clamp(wanted, 0, maxFor(e))
+  if (e.value !== wanted) redraws[e.slug] = (redraws[e.slug] ?? 0) + 1
+}
+
+// ── Adding and removing skills ──────────────────────────────────────
+const unpicked = computed(() => skills.value.filter(s => !entries.value.some(e => e.slug === s.slug)))
+// The "Add a skill" menu always goes back to empty once a skill is picked.
+const adding = ref<string>()
+
+function addSkill(slug: string | undefined) {
+  adding.value = undefined
+  if (!slug || entries.value.some(e => e.slug === slug)) return
+  entries.value.push({ slug, value: Math.min(SKILL_MAX, remaining.value) })
+}
+
+function removeSkill(slug: string) {
+  entries.value = entries.value.filter(e => e.slug !== slug)
+}
+
+function startOver() {
+  name.value = ''
+  entries.value = []
+}
+
+// ── The build in the address ────────────────────────────────────────
+function buildQuery() {
+  const trimmed = name.value.trim()
+  return {
+    ...(trimmed ? { name: trimmed } : {}),
+    ...(entries.value.length ? { skills: entries.value.map(e => `${e.slug}:${e.value}`).join(',') } : {}),
+  }
+}
+
+/** Reads a build from the address. Unknown skills are skipped and values kept within the cap. */
+function loadFromQuery() {
+  const q = route.query
+  name.value = typeof q.name === 'string' ? q.name.slice(0, NAME_MAX) : ''
+  const list: Entry[] = []
+  let left = SKILL_CAP
+  for (const part of (typeof q.skills === 'string' ? q.skills : '').split(',')) {
+    const [slug, raw] = part.split(':')
+    if (!slug || !bySlug.value.has(slug) || list.some(e => e.slug === slug)) continue
+    const value = clamp(Math.round(Number(raw) || 0), 0, Math.min(SKILL_MAX, left))
+    left -= value
+    list.push({ slug, value })
+  }
+  entries.value = list
+}
+
+const sameAsAddress = () => {
+  const q = buildQuery()
+  return (q.name ?? undefined) === (route.query.name ?? undefined)
+    && (q.skills ?? undefined) === (route.query.skills ?? undefined)
+}
+
+// Changes are written to the address shortly after they stop (a slider sends many while dragged).
+let writeTimer: ReturnType<typeof setTimeout> | undefined
+watch([name, entries], () => {
+  clearTimeout(writeTimer)
+  writeTimer = setTimeout(() => {
+    if (!sameAsAddress()) router.replace({ query: buildQuery() })
+  }, 300)
+}, { deep: true })
+
+// Opening another build link while on this page (or going back) loads that build.
+watch(() => [route.query.name, route.query.skills], () => {
+  if (!sameAsAddress()) {
+    clearTimeout(writeTimer)
+    loadFromQuery()
+  }
+})
+
+// Read in the browser only: the page is built ahead of time without any build in its address.
+onMounted(loadFromQuery)
+onBeforeUnmount(() => clearTimeout(writeTimer))
+
+async function copyLink() {
+  const href = new URL(router.resolve({ path: route.path, query: buildQuery() }).href, window.location.origin).href
+  try {
+    await navigator.clipboard.writeText(href)
+    toast.add({ title: 'Link copied', icon: 'i-lucide-check', duration: 2000 })
+  }
+  catch {
+    toast.add({ title: 'Could not copy', description: href, color: 'error' })
+  }
+}
+</script>
+
+<template>
+  <div class="not-prose grid gap-5">
+    <div class="grid gap-4 rounded-md border border-default bg-elevated/40 p-4">
+      <UInput
+        v-model="name"
+        placeholder="Name this build"
+        aria-label="Build name"
+        :maxlength="NAME_MAX"
+        size="xl"
+        variant="none"
+        icon="i-lucide-pencil"
+        class="w-full"
+        :ui="{ base: 'text-xl font-semibold text-highlighted' }"
+      />
+
+      <div class="grid gap-1.5">
+        <div class="flex flex-wrap items-baseline justify-between gap-x-4 text-sm">
+          <span>
+            <span class="text-lg font-semibold text-highlighted tabular-nums">{{ total }}</span>
+            <span class="text-muted"> / {{ SKILL_CAP }} skill points</span>
+          </span>
+          <span
+            class="tabular-nums"
+            :class="remaining ? 'text-muted' : 'font-medium text-primary'"
+          >
+            {{ remaining ? `${remaining} left` : 'Skill cap reached' }}
+          </span>
+        </div>
+        <UProgress
+          :model-value="total"
+          :max="SKILL_CAP"
+          size="sm"
+          aria-label="Skill points used"
+        />
+      </div>
+
+      <div class="flex flex-wrap items-center gap-2">
+        <div class="ml-auto flex gap-2">
+          <UButton
+            label="Copy link"
+            icon="i-lucide-link"
+            color="neutral"
+            variant="outline"
+            :disabled="!entries.length && !name.trim()"
+            @click="copyLink"
+          />
+          <UButton
+            label="Start over"
+            icon="i-lucide-rotate-ccw"
+            color="neutral"
+            variant="ghost"
+            :disabled="!entries.length && !name"
+            @click="startOver"
+          />
+        </div>
+      </div>
+    </div>
+
+    <!-- The build's skills, in the order they were added, with the menu for the next one under them. -->
+    <div class="grid gap-2">
+      <ul
+        v-if="entries.length"
+        class="grid gap-1"
+      >
+        <li
+          v-for="e in entries"
+          :key="e.slug"
+          class="grid grid-cols-[minmax(0,1fr)_auto_auto] items-center gap-x-3 gap-y-1 rounded-md px-2 py-1.5 hover:bg-elevated/40 sm:grid-cols-[11rem_minmax(0,1fr)_auto_auto]"
+        >
+          <NuxtLink
+            :to="bySlug.get(e.slug)?.path"
+            class="truncate font-medium text-highlighted hover:text-primary"
+          >
+            {{ bySlug.get(e.slug)?.name ?? e.slug }}
+          </NuxtLink>
+          <USlider
+            :model-value="e.value"
+            :min="0"
+            :max="SKILL_MAX"
+            :step="1"
+            :aria-label="`${bySlug.get(e.slug)?.name} skill`"
+            class="order-last col-span-full sm:order-none sm:col-span-1"
+            @update:model-value="setValue(e, $event)"
+          />
+          <UInputNumber
+            :key="redraws[e.slug] ?? 0"
+            :model-value="e.value"
+            :min="0"
+            :max="SKILL_MAX"
+            :step="1"
+            :aria-label="`${bySlug.get(e.slug)?.name} skill value`"
+            size="sm"
+            class="w-28"
+            @update:model-value="setValue(e, $event)"
+          />
+          <UButton
+            icon="i-lucide-x"
+            color="neutral"
+            variant="ghost"
+            size="sm"
+            :aria-label="`Remove ${bySlug.get(e.slug)?.name}`"
+            @click="removeSkill(e.slug)"
+          />
+        </li>
+      </ul>
+
+      <p
+        v-else
+        class="px-2 pt-2 text-muted"
+      >
+        No skills yet. Add one below to start the build.
+      </p>
+
+      <div class="px-2">
+        <USelectMenu
+          :model-value="adding"
+          :items="unpicked"
+          value-key="slug"
+          label-key="name"
+          placeholder="Add a skill…"
+          icon="i-lucide-plus"
+          :search-input="{ placeholder: 'Search skills…' }"
+          :disabled="!unpicked.length"
+          class="w-full sm:w-64"
+          @update:model-value="addSkill"
+        />
+      </div>
+    </div>
+  </div>
+</template>
