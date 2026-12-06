@@ -24,6 +24,7 @@
     {"type": "notable-location", "name": "The Buccaneer's Bath", "x": 2666, "y": 2085},
     {"type": "notable-location", "name": "Nujel'm Palace", "x": 3686, "y": 1276},
     {"type": "notable-location", "name": "Nujel'm Court", "x": 3721, "y": 1398},
-    {"type": "notable-location", "name": "Debtor's Prison", "x": 3713, "y": 1380}
+    {"type": "notable-location", "name": "Debtor's Prison", "x": 3713, "y": 1380},
+    {"type": "notable-location", "name": "Lycaeum", "x": 4310, "y": 973}
   ]
 }
