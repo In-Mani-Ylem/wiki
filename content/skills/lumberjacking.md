@@ -20,7 +20,7 @@ Lumberjacking (AKA Jacking) allows you collect various types of wood from trees 
 
 ## Axe Damage Bonus
 
--   Your lumberjacking skill actually boosts the combat damage you deal with axes! This bonus scales from 0-10% based on your lumberjacking skill with 10% being the total boost at GM. 
+-   Your lumberjacking skill boosts the combat damage you deal with axes! This bonus scales from 0-10% based on your Lumberjacking skill with 10% being the total boost at GM. 
 
 ::note
 **Note.** The lumberjacking damage bonus does *NOT* apply to the following axes:
@@ -29,7 +29,7 @@ Lumberjacking (AKA Jacking) allows you collect various types of wood from trees 
 - War Axe (Its a mace, not an axe)
 ::
 
-[Also Note that this damage bonus as well as the axes it doesn't work on is believed to be accurate here but hasn't been fully confirmed.]
+[This damage bonus as well as the axes it doesn't work on is believed to be accurate here but hasn't been fully confirmed.]
 
 ## Wood/Tree types
 
@@ -43,19 +43,19 @@ Lumberjacking (AKA Jacking) allows you collect various types of wood from trees 
 | Oak | 50.0 | Any Forest|
 | Jungle | 60.0 | Found in Magincia, Jhelom, or the Lost Lands |
 | Cypress | 60.0 | Found near swamps |
-| Walnut | 75.0 or 80.0? | Most Forests (they will be rare in some areas, e.g. most of Moonglow Island lacks them) |
-| Yew | 75.0 or 80.0? | Large trees found around... Yew |
-| Reaper | 80.0? | Chopped off living Reaper mobs using any magical axe, they also drop a small amount of logs on death. |
-| Silver | 90.0? | Rare hand placed trees in various locations, try to find them all! Requires a silver axe to gather their wood |
+| Walnut | 75.0 | Most Forests (they will be rare in some areas, e.g. most of Moonglow Island lacks them) |
+| Yew | 80.0? | Large trees found around... Yew |
+| Reaper | 90.0? | Chopped off living Reaper mobs using any magical axe, they also drop a small amount of logs on death. |
+| Silver | 100.0? | Rare hand placed trees in various locations, try to find them all! Requires a silver axe to gather their wood |
 
 See how furniture looks in each of these woods with the [Wood Color Viewer](/tools/wood-color-viewer).
 
-- When harvesting special wood, you gain 5 logs at a time (compared to 10 at a time for ordinary logs).
+- When harvesting most special woods, you gain 5 logs at a time (compared to 10 at a time for ordinary logs).
 - If you try to harvest wood from a tree beyond your skill level, you'll get ordinary logs instead.
 
 ## Harvesting Tips
 
-- Keep a `saw` or two on you whilst out jacking so you can convert logs to boards as you go along
+- Keep a `saw` or two on you whilst out jacking so you can convert logs to boards as you go along. (Note: *not* a Dovetail Saw.)
 - Sawing takes 10 stamina per use regardless of how many logs you saw so try to be efficient on when you convert
 - Light food like apples/pears etc. you buy from taverns can help keep your stamina up while not filling up your hunger too fast since all food gives the same stamina.
 - For longer sessions it might make sense to keep `total refresh potions` on you so you easily restore your stamina. Contact your local alchemist for details!
