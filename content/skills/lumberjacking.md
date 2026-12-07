@@ -37,16 +37,16 @@ Lumberjacking (AKA Jacking) allows you collect various types of wood from trees 
 **Warning.** Work in progress for required skill amounts for later tree types
 ::
 
-| Type | Required Skill (Real) | Location/Notes |
-| --- | :---: | --- |
-| Cedar | 50.0 | Any Forest|
-| Oak | 50.0 | Any Forest|
-| Jungle | 60.0 | Found in Magincia, Jhelom, or the Lost Lands |
-| Cypress | 60.0 | Found near swamps |
-| Walnut | 75.0 | Most Forests (they will be rare in some areas, e.g. most of Moonglow Island lacks them) |
-| Yew | 80.0? | Large trees found around... Yew |
-| Reaper | 90.0? | Chopped off living Reaper mobs using any magical axe, they also drop a small amount of logs on death. |
-| Silver | 100.0? | Rare hand placed trees in various locations, try to find them all! Requires a silver axe to gather their wood |
+| Type | Required Skill (Real) | 100% Success Skill (Calculated) | Location/Notes |
+| Ordinary | 0.0 | 60.0? (70.0 or less) | All Non-special trees; Any tree w/ Hatchet; Any tree you don't have skill for | 
+| Cedar | 50.0 | 80.0 or less | Any Forest|
+| Oak | 50.0 | 80.0 or less | Any Forest|
+| Jungle | 60.0 | ? | Found in Magincia, Jhelom, or the Lost Lands |
+| Cypress | 60.0 | ? | Found near swamps |
+| Walnut | 75.0 | ? | Most Forests (they will be rare in some areas, e.g. most of Moonglow Island lacks them) |
+| Yew | 80.0? | ? | Large trees found around... Yew |
+| Reaper | 90.0? | ? | Chopped off living Reaper mobs using any magical axe, they also drop a small amount of logs on death. |
+| Silver | 100.0? | ? | Rare hand placed trees in various locations, try to find them all! Requires a silver axe to gather their wood |
 
 See how furniture looks in each of these woods with the [Wood Color Viewer](/tools/wood-color-viewer).
 
