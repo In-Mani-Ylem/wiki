@@ -282,6 +282,9 @@ careful with indentation and dashes: the `---` block is strict, and a broken
 one stops the site from building. If you're unsure, put the correction in the
 Notes instead.
 
+**Not sure of a number?** Write it with a `?` (`min_skill: 95?`), or as a
+range (`90-100`) or a word (`unknown`). The page shows it exactly as written.
+
 **2. Everything below the `---` block: Notes**
 
 Below the block is a normal page that starts with `## Notes`. Write anything

@@ -14,6 +14,9 @@ const mapMarker = z.object({
   note: z.string().optional(),
 });
 
+// A bestiary value: a number, or text when the editor isn't sure ("95?", "90-100", "unknown").
+const value = z.union([z.number(), z.string()]);
+
 export default defineContentConfig({
   collections: {
     content: defineCollection({
@@ -42,19 +45,21 @@ export default defineContentConfig({
           image: z.string(),
           // Other sprites, when a creature has several looks.
           appearances: z.array(z.string()).optional(),
+          // The values below take a number, or text when unsure ("95?", "90-100", "unknown"),
+          // which the page shows as written.
           // Minimum Animal Taming skill to tame it (0 or below = anyone can).
-          taming: z.object({ min_skill: z.number() }).optional(),
-          gold: z.object({ min: z.number(), max: z.number() }).optional(),
+          taming: z.object({ min_skill: value }).optional(),
+          gold: z.object({ min: value, max: value }).optional(),
           // count = the most you can get, chance = % chance of at least one.
-          drops: z.array(z.object({ item: z.string(), count: z.number(), chance: z.number() })).optional(),
+          drops: z.array(z.object({ item: z.string(), count: value, chance: value })).optional(),
           // Items the creature always carries (or sometimes, if flagged).
           carried: z.array(z.object({
             item: z.string(),
             amount: z.string().optional(),
             sometimes: z.boolean().optional(),
           })).optional(),
-          carving: z.array(z.object({ item: z.string(), amount: z.number().optional() })).optional(),
-          treasure_map_level: z.number().optional(),
+          carving: z.array(z.object({ item: z.string(), amount: value.optional() })).optional(),
+          treasure_map_level: value.optional(),
           servuo_class: z.string().optional(),
         }).optional(),
       }),

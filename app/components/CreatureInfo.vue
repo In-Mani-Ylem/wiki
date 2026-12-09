@@ -8,13 +8,15 @@ type Creature = {
   bodies: number[];
   image: string;
   appearances?: string[];
-  taming?: { min_skill: number };
-  gold?: { min: number; max: number };
-  drops?: { item: string; count: number; chance: number }[];
+  taming?: { min_skill: Value };
+  gold?: { min: Value; max: Value };
+  drops?: { item: string; count: Value; chance: Value }[];
   carried?: { item: string; amount?: string; sometimes?: boolean }[];
-  carving?: { item: string; amount?: number }[];
-  treasure_map_level?: number;
+  carving?: { item: string; amount?: Value }[];
+  treasure_map_level?: Value;
 };
+// Editors may write text instead of a number when unsure ("95?", "unknown"); it is shown as written.
+type Value = number | string;
 
 // `path` is the page's content path (/tools/bestiary/daemon), for the edit link.
 const props = defineProps<{ creature: Creature; name: string; path: string }>();
@@ -24,8 +26,12 @@ const editUrl = computed(
     `https://github.com/In-Mani-Ylem/wiki/edit/main/content${props.path}.md`,
 );
 
-const fmtChance = (c: number) =>
-  c >= 100 ? "Always" : c < 0.1 ? "<0.1%" : `${c < 1 ? c : Math.round(c)}%`;
+const fmtChance = (c: Value) =>
+  typeof c === "string"
+    ? c
+    : c >= 100 ? "Always" : c < 0.1 ? "<0.1%" : `${c < 1 ? c : Math.round(c)}%`;
+// "Any skill" only for a real number of 0 or below; text like "95?" is shown as written.
+const anySkill = (s: Value) => typeof s === "number" && s <= 0;
 const hasLoot = computed(
   () =>
     !!(
@@ -79,7 +85,7 @@ const hasLoot = computed(
         </p>
         <p v-if="creature.taming" class="flex items-center gap-2">
           <UIcon name="i-lucide-paw-print" class="size-4 text-primary" />
-          <span v-if="creature.taming.min_skill > 0">
+          <span v-if="!anySkill(creature.taming.min_skill)">
             Tameable at
             <span class="font-semibold">{{ creature.taming.min_skill }}</span
             >&nbsp;<ULink
