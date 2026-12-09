@@ -6,8 +6,12 @@ navigation:
 status: needs-review
 source: "https://web.archive.org/web/20071205084241/http://www.inmaniylem.com/index.php?title=Overview"
 ---
+The Philosophy Behind In Mani Ylem
+
+In Mani Ylem was founded with a particular vision of what Ultima Online could have been. The following statement, written by the shard's administrator, describes the experiences and design philosophy that shaped its creation. It was written when the server originally launched in 2007.
 
 **"What should OSI have done?"**
+_By Admin_
 
 I, like so many others, really fell in love with Ultima Online during the '97 beta test - and beyond. It was a completely unique gaming experience. Sure, there had been other online games before it, but nothing that gave you such an unscripted story, such an open book. You had the freedom to do literally anything you wanted! As most of you know, gradually, this feeling diminished more and more each update. Many of the old timers that I know were scared away well before the '99 and '00 updates. I lasted until not long after the release of Trammel. It was all undone by the release of AoS. The game no longer even remotely resembled the game we used to play all day (and night!)
 
