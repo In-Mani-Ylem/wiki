@@ -6,6 +6,10 @@ description: "Every creature in Britannia, with properties, and players' notes."
 
 Every creature in Britannia. Search or filter by type, then click a creature to see various properties and notes from other players.
 
+:::note
+The bestiary data originally came from RunUO and ServUO defaults. The goal is for the IMY community to replace those defaults with values verified on the server. An info block on each page shows whether the page still uses default values or has been updated with IMY-specific data.
+:::
+
 ::bestiary-browser
 ::
 
