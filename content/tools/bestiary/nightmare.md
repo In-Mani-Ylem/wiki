@@ -11,7 +11,7 @@ creature:
   - 116
   image: /images/bestiary/nightmare.png
   taming:
-    min_skill: 95.1
+    min_skill: at least 100.1 (precise amount unconfirmed)
   tags:
   - Tameable
   gold:
@@ -41,5 +41,8 @@ creature:
 ---
 
 ## Notes
+
+- Extremely rare.
+- Shoots fireballs that can deal up to 50 damage.
 
 _No notes yet. Know something about this creature? [Edit this page on GitHub](https://github.com/In-Mani-Ylem/wiki/edit/main/content/tools/bestiary/nightmare.md) and add it here._
