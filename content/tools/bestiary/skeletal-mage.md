@@ -10,6 +10,8 @@ creature:
   bodies:
   - 148
   image: /images/bestiary/skeletal-mage.png
+  tags:
+  - Undead
   gold:
     min: 60
     max: 150

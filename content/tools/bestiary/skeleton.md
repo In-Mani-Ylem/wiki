@@ -11,6 +11,8 @@ creature:
   - 50
   - 56
   image: /images/bestiary/skeleton.png
+  tags:
+  - Undead
   appearances:
   - /images/bestiary/skeleton-56.png
   gold:

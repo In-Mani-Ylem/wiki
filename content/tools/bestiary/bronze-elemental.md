@@ -10,6 +10,8 @@ creature:
   bodies:
   - 108
   image: /images/bestiary/bronze-elemental.png
+  tags:
+  - Elemental
   slayers:
   - Elemental Ban
   - Earth Shatter

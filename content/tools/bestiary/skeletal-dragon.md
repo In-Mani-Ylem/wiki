@@ -10,6 +10,8 @@ creature:
   bodies:
   - 104
   image: /images/bestiary/skeletal-dragon.png
+  tags:
+  - Undead
   slayers:
   - Reptilian Death
   - Dragon Slaying

@@ -10,6 +10,8 @@ creature:
   bodies:
   - 161
   image: /images/bestiary/ice-elemental.png
+  tags:
+  - Elemental
   slayers:
   - Elemental Ban
   - Summer Wind

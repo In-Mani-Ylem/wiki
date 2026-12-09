@@ -10,6 +10,8 @@ creature:
   bodies:
   - 147
   image: /images/bestiary/skeletal-knight.png
+  tags:
+  - Undead
   gold:
     min: 90
     max: 225

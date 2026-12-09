@@ -10,6 +10,8 @@ creature:
   bodies:
   - 154
   image: /images/bestiary/mummy.png
+  tags:
+  - Undead
   gold:
     min: 260
     max: 350

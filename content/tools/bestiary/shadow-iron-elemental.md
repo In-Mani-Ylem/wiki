@@ -10,6 +10,8 @@ creature:
   bodies:
   - 111
   image: /images/bestiary/shadow-iron-elemental.png
+  tags:
+  - Elemental
   slayers:
   - Elemental Ban
   - Earth Shatter

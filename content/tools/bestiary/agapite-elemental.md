@@ -10,6 +10,8 @@ creature:
   bodies:
   - 107
   image: /images/bestiary/agapite-elemental.png
+  tags:
+  - Elemental
   slayers:
   - Elemental Ban
   - Earth Shatter

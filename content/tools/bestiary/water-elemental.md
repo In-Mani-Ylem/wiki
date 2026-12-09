@@ -10,6 +10,8 @@ creature:
   bodies:
   - 16
   image: /images/bestiary/water-elemental.png
+  tags:
+  - Elemental
   slayers:
   - Elemental Ban
   - Water Dissipation

@@ -10,6 +10,8 @@ creature:
   bodies:
   - 131
   image: /images/bestiary/efreet.png
+  tags:
+  - Elemental
   gold:
     min: 320
     max: 500

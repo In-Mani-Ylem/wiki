@@ -10,6 +10,8 @@ creature:
   bodies:
   - 3
   image: /images/bestiary/zombie.png
+  tags:
+  - Undead
   gold:
     min: 30
     max: 75

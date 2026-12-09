@@ -10,6 +10,8 @@ creature:
   bodies:
   - 26
   image: /images/bestiary/shade.png
+  tags:
+  - Undead
   slayers:
   - Silver
   gold:

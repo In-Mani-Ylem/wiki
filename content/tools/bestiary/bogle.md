@@ -10,6 +10,8 @@ creature:
   bodies:
   - 153
   image: /images/bestiary/bogle.png
+  tags:
+  - Undead
   slayers:
   - Silver
   gold:

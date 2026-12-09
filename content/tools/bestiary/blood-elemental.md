@@ -10,6 +10,8 @@ creature:
   bodies:
   - 159
   image: /images/bestiary/blood-elemental.png
+  tags:
+  - Elemental
   slayers:
   - Elemental Ban
   - Blood Drinking

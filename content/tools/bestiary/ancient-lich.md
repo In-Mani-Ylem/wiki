@@ -10,6 +10,8 @@ creature:
   bodies:
   - 78
   image: /images/bestiary/ancient-lich.png
+  tags:
+  - Undead
   slayers:
   - Silver
   gold:

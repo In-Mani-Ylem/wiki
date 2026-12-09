@@ -10,6 +10,8 @@ creature:
   bodies:
   - 13
   image: /images/bestiary/air-elemental.png
+  tags:
+  - Elemental
   slayers:
   - Elemental Ban
   - Vacuum

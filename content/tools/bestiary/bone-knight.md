@@ -10,6 +10,8 @@ creature:
   bodies:
   - 57
   image: /images/bestiary/bone-knight.png
+  tags:
+  - Undead
   gold:
     min: 90
     max: 225

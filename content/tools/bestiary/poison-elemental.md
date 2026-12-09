@@ -10,6 +10,8 @@ creature:
   bodies:
   - 162
   image: /images/bestiary/poison-elemental.png
+  tags:
+  - Elemental
   slayers:
   - Elemental Ban
   - Elemental Health

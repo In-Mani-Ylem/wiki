@@ -10,6 +10,8 @@ creature:
   bodies:
   - 15
   image: /images/bestiary/fire-elemental.png
+  tags:
+  - Elemental
   slayers:
   - Elemental Ban
   - Flame Dousing

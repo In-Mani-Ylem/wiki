@@ -10,6 +10,8 @@ creature:
   bodies:
   - 113
   image: /images/bestiary/verite-elemental.png
+  tags:
+  - Elemental
   slayers:
   - Elemental Ban
   - Earth Shatter

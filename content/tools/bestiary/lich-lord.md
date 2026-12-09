@@ -10,6 +10,8 @@ creature:
   bodies:
   - 79
   image: /images/bestiary/lich-lord.png
+  tags:
+  - Undead
   slayers:
   - Silver
   gold:

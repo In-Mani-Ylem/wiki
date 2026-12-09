@@ -10,6 +10,8 @@ creature:
   bodies:
   - 148
   image: /images/bestiary/bone-mage.png
+  tags:
+  - Undead
   gold:
     min: 60
     max: 150

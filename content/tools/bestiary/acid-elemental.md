@@ -10,6 +10,8 @@ creature:
   bodies:
   - 158
   image: /images/bestiary/acid-elemental.png
+  tags:
+  - Elemental
   slayers:
   - Elemental Ban
   gold:

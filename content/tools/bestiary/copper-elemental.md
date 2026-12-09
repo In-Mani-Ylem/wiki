@@ -10,6 +10,8 @@ creature:
   bodies:
   - 109
   image: /images/bestiary/copper-elemental.png
+  tags:
+  - Elemental
   slayers:
   - Elemental Ban
   - Earth Shatter
