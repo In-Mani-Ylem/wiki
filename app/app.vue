@@ -20,6 +20,21 @@ const headerIcon = joinURL(app.baseURL, 'images/create-food-spell.png')
 const route = useRoute()
 const sidebarNavigation = computed(() => withOpenState(navigation.value ?? [], route.path))
 
+// Search terms that open media in place of search results, keyed by hashText of the lowercased term.
+const SEARCH_MEDIA: Record<number, string> = {
+  0xA1E1A971: 'TkFoOW9MczY3Q3c=',
+}
+const { open: searchOpen } = useContentSearch()
+const searchTerm = ref('')
+const media = ref<string | null>(null)
+watch(searchTerm, (term) => {
+  const found = SEARCH_MEDIA[hashText(term.toLowerCase())]
+  if (!found) return
+  searchOpen.value = false
+  searchTerm.value = ''
+  media.value = found
+})
+
 useHead({
   htmlAttrs: { lang: 'en' },
 })
@@ -102,8 +117,14 @@ useSeoMeta({
 
     <ClientOnly>
       <LazyUContentSearch
+        v-model:search-term="searchTerm"
         :files="files ?? []"
         :navigation="navigation ?? []"
+      />
+      <MediaOverlay
+        v-if="media"
+        :media="media"
+        @close="media = null"
       />
     </ClientOnly>
   </UApp>
