@@ -3,6 +3,8 @@
 // opens the creature in a side panel; the card is still a real link, so the
 // page is reachable (and gets prerendered) without JavaScript.
 // The open creature is kept in ?creature=<slug> so the panel can be linked to.
+// The filters are kept in ?type= and ?slayer= while no creature is open; opening
+// one swaps them for ?creature=, and closing it puts back the current filters.
 
 const route = useRoute()
 const router = useRouter()
@@ -23,8 +25,13 @@ const list = computed(() =>
 // A creature's type plus its tags: a Humanoid ogre matches both "Monster" and "Humanoid".
 const labelsOf = (c: { type: string, tags?: string[] }) => [c.type, ...(c.tags ?? [])]
 
+const slugOf = (path: string) => path.split('/').pop()!
+const selectedSlug = computed(() => (typeof route.query.creature === 'string' ? route.query.creature : null))
+
+const fromQuery = (key: string) => (typeof route.query[key] === 'string' ? route.query[key] : 'all')
+
 const search = ref('')
-const type = ref('all')
+const type = ref(fromQuery('type'))
 const typeItems = computed(() => [
   { label: 'All types', value: 'all' },
   ...[...new Set(list.value.flatMap(c => labelsOf(c.creature!)))].sort().map(t => ({ label: t, value: t })),
@@ -32,7 +39,7 @@ const typeItems = computed(() => [
 
 // Slayer filter, grouped super slayer first then its lesser slayers. Slayers no
 // creature has yet are left out, so every choice shows something.
-const slayer = ref('all')
+const slayer = ref(fromQuery('slayer'))
 const slayerItems = computed(() => {
   const present = new Set(list.value.flatMap(c => c.creature!.slayers ?? []))
   const groups = SLAYER_GROUPS
@@ -53,18 +60,32 @@ const filtered = computed(() => {
   )
 })
 
-const slugOf = (path: string) => path.split('/').pop()!
-const selectedSlug = computed(() => (typeof route.query.creature === 'string' ? route.query.creature : null))
+// The filters as query params; 'all' is left out of the URL.
+const filterQuery = () => ({
+  type: type.value === 'all' ? undefined : type.value,
+  slayer: slayer.value === 'all' ? undefined : slayer.value,
+})
+
+watch([type, slayer], () => {
+  if (!selectedSlug.value) router.replace({ query: { ...route.query, ...filterQuery() } })
+})
+
+// Follow the URL when it changes from outside (back/forward, a link to ?type=Undead).
+watch(() => [route.query.type, route.query.slayer], () => {
+  if (selectedSlug.value) return
+  type.value = fromQuery('type')
+  slayer.value = fromQuery('slayer')
+})
 
 const open = computed({
   get: () => !!selectedSlug.value,
   set: (value: boolean) => {
-    if (!value) router.replace({ query: { ...route.query, creature: undefined } })
+    if (!value) router.replace({ query: { ...route.query, creature: undefined, ...filterQuery() } })
   },
 })
 
 function select(path: string) {
-  router.replace({ query: { ...route.query, creature: slugOf(path) } })
+  router.replace({ query: { ...route.query, type: undefined, slayer: undefined, creature: slugOf(path) } })
 }
 
 const { data: selected } = useAsyncData(
