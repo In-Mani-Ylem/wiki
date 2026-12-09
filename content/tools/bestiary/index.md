@@ -23,7 +23,6 @@ These creatures are in In Mani Ylem but don't have a page yet. They aren't in th
 - Baby Silver Serpent
 - Black Wolf
 - Blazing Gargoyle
-- Dire Bear
 - Giant Black Scorpion
 - Hell Kitten
 - Lizardman Chieftain
