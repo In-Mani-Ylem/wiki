@@ -5,33 +5,31 @@
 title: Shadow Wyrm
 navigation: false
 creature:
-  data_source: servuo
+  data_source: edited
   type: Monster
   bodies:
-    - 106
+  - 106
   image: /images/bestiary/shadow-wyrm.png
-  taming:
-    min_skill: 105
   gold:
     min: 1206
     max: 1950
   drops:
-    - item: Gem
-      count: 5
-      chance: 100
-    - item: Magic item
-      count: 12
-      chance: 96
-    - item: Instrument
-      count: 3
-      chance: 5.9
+  - item: Gem
+    count: 5
+    chance: 100
+  - item: Magic item
+    count: 12
+    chance: 96
+  - item: Instrument
+    count: 3
+    chance: 5.9
   carving:
-    - item: Meat
-      amount: 19
-    - item: Barbed hides
-      amount: 20
-    - item: Black scales
-      amount: 10
+  - item: Meat
+    amount: 19
+  - item: Barbed hides
+    amount: 20
+  - item: Black scales
+    amount: 10
   treasure_map_level: 5
   servuo_class: ShadowWyrm
 ---
