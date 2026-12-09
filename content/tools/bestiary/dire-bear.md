@@ -11,10 +11,23 @@ creature:
   image: /images/bestiary/dire-bear.png
   tags:
   - Tameable
+  drops:
+  - item: Bear hat helm
+    count: 1
+    chance: 100
+  carried:
+  - item: Gold
+    amount: varies
+  carving:
+  # "Grizzly tier": the same hides as a grizzly bear (16 in ServUO).
+  - item: Hides
+    amount: 16
 ---
 
 ## Notes
 
-A dark, slate-grey bear that looks like a grizzly. It can be tamed, but the taming skill needed, its loot and its carving aren't known yet.
+A dark, slate-grey bear that looks like a grizzly. It can be tamed. It always drops a **bear hat helm**, along with some gold, and carves for as many hides as a grizzly bear. The taming skill needed isn't known yet.
+
+The bear hat helm gives its wearer permanent night sight and +5 Animal Lore. It can be blessed with a clothing bless deed. See [Items](/gameplay/items) for the other animal hats.
 
 [Edit this page on GitHub](https://github.com/In-Mani-Ylem/wiki/edit/main/content/tools/bestiary/dire-bear.md) if you know more.
