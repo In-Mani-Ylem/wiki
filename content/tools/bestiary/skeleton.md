@@ -37,6 +37,8 @@ creature:
   servuo_class: Skeleton
   carving:
   - item: 6 Bones
+  slayers:
+  - Silver
 ---
 
 ## Notes

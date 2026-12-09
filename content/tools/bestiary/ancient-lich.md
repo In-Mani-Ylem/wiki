@@ -10,6 +10,8 @@ creature:
   bodies:
   - 78
   image: /images/bestiary/ancient-lich.png
+  slayers:
+  - Silver
   gold:
     min: 1206
     max: 1950

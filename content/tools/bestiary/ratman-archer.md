@@ -12,6 +12,8 @@ creature:
   image: /images/bestiary/ratman-archer.png
   tags:
   - Humanoid
+  slayers:
+  - Repond
   gold:
     min: 260
     max: 350

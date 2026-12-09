@@ -32,6 +32,9 @@ creature:
     amount: 10
   treasure_map_level: 5
   servuo_class: ShadowWyrm
+  slayers:
+  - Reptilian Death
+  - Dragon Slaying
 ---
 
 ## Notes

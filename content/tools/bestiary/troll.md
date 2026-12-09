@@ -30,6 +30,9 @@ creature:
   servuo_class: Troll
   carried:
   - item: Axe
+  slayers:
+  - Repond
+  - Troll Slaughter
 ---
 
 ## Notes

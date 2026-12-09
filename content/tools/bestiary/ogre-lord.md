@@ -29,6 +29,9 @@ creature:
     amount: 2
   treasure_map_level: 3
   servuo_class: OgreLord
+  slayers:
+  - Repond
+  - Ogre Trashing
 ---
 
 ## Notes

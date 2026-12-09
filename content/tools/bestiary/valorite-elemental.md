@@ -10,6 +10,9 @@ creature:
   bodies:
   - 112
   image: /images/bestiary/valorite-elemental.png
+  slayers:
+  - Elemental Ban
+  - Earth Shatter
   gold:
     min: 402
     max: 650

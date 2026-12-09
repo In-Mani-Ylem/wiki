@@ -30,10 +30,25 @@ const typeItems = computed(() => [
   ...[...new Set(list.value.flatMap(c => labelsOf(c.creature!)))].sort().map(t => ({ label: t, value: t })),
 ])
 
+// Slayer filter, grouped super slayer first then its lesser slayers. Slayers no
+// creature has yet are left out, so every choice shows something.
+const slayer = ref('all')
+const slayerItems = computed(() => {
+  const present = new Set(list.value.flatMap(c => c.creature!.slayers ?? []))
+  const groups = SLAYER_GROUPS
+    .map(g => [g.super, ...g.lesser].filter(s => present.has(s)))
+    .map((names, i) => names.length
+      ? [{ type: 'label' as const, label: SLAYER_GROUPS[i]!.group }, ...names.map(s => ({ label: s, value: s }))]
+      : [])
+    .filter(g => g.length)
+  return [[{ label: 'Any slayer', value: 'all' }], ...groups]
+})
+
 const filtered = computed(() => {
   const q = search.value.trim().toLowerCase()
   return list.value.filter(c =>
     (type.value === 'all' || labelsOf(c.creature!).includes(type.value))
+    && (slayer.value === 'all' || (c.creature!.slayers ?? []).includes(slayer.value))
     && (!q || c.title.toLowerCase().includes(q)),
   )
 })
@@ -71,7 +86,14 @@ const { data: selected } = useAsyncData(
       <USelect
         v-model="type"
         :items="typeItems"
+        icon="i-lucide-shapes"
         class="w-40"
+      />
+      <USelect
+        v-model="slayer"
+        :items="slayerItems"
+        icon="i-lucide-sword"
+        class="w-48"
       />
       <span class="ml-auto text-sm text-muted tabular-nums">
         {{ filtered.length }} of {{ list.length }}

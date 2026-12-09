@@ -24,6 +24,8 @@ creature:
     count: 2
     chance: 1.4
   servuo_class: Efreet
+  slayers:
+  - Elemental Ban
 ---
 
 ## Notes

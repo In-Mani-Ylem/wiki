@@ -17,6 +17,9 @@ creature:
   - Tameable
   appearances:
   - /images/bestiary/dragon-59.png
+  slayers:
+  - Reptilian Death
+  - Dragon Slaying
   gold:
     min: 804
     max: 1300

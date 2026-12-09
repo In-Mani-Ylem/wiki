@@ -14,6 +14,9 @@ creature:
     min_skill: 71.1
   tags:
   - Tameable
+  slayers:
+  - Reptilian Death
+  - Snake's Bane
   servuo_class: GiantIceWorm
 ---
 

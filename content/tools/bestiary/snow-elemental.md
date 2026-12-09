@@ -10,6 +10,9 @@ creature:
   bodies:
   - 163
   image: /images/bestiary/snow-elemental.png
+  slayers:
+  - Elemental Ban
+  - Summer Wind
   gold:
     min: 260
     max: 350

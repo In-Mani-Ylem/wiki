@@ -14,6 +14,9 @@ creature:
     min_skill: 108
   tags:
   - Tameable
+  slayers:
+  - Reptilian Death
+  - Dragon Slaying
   gold:
     min: 804
     max: 1300

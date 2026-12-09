@@ -10,6 +10,9 @@ creature:
   bodies:
   - 16
   image: /images/bestiary/water-elemental.png
+  slayers:
+  - Elemental Ban
+  - Water Dissipation
   gold:
     min: 90
     max: 225

@@ -12,6 +12,9 @@ creature:
   image: /images/bestiary/orc.png
   tags:
   - Humanoid
+  slayers:
+  - Repond
+  - Orc Slaying
   gold:
     min: 30
     max: 75

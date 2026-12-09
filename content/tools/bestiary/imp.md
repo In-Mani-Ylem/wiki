@@ -14,6 +14,9 @@ creature:
     min_skill: 83.1
   tags:
   - Tameable
+  slayers:
+  - Exorcism
+  - Daemon Dismissal
   gold:
     min: 30
     max: 75

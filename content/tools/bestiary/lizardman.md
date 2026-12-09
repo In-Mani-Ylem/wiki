@@ -34,6 +34,9 @@ creature:
   servuo_class: Lizardman
   carried:
   - item: Short spear or war mace
+  slayers:
+  - Reptilian Death
+  - Lizardman Slaughter
 ---
 
 ## Notes

@@ -10,6 +10,9 @@ creature:
   bodies:
   - 92
   image: /images/bestiary/silver-serpent.png
+  slayers:
+  - Reptilian Death
+  - Snake's Bane
   gold:
     min: 60
     max: 150

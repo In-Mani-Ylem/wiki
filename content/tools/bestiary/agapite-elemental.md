@@ -10,6 +10,9 @@ creature:
   bodies:
   - 107
   image: /images/bestiary/agapite-elemental.png
+  slayers:
+  - Elemental Ban
+  - Earth Shatter
   gold:
     min: 60
     max: 150

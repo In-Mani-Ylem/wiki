@@ -10,6 +10,8 @@ creature:
   bodies:
   - 26
   image: /images/bestiary/shade.png
+  slayers:
+  - Silver
   gold:
     min: 30
     max: 75

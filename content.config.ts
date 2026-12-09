@@ -40,6 +40,8 @@ export default defineContentConfig({
           type: z.string(),
           // Extra labels on top of the type, e.g. Humanoid (still a Monster).
           tags: z.array(z.string()).optional(),
+          // Slayer weapons that do extra damage to it, e.g. Reptilian Death, Snake's Bane.
+          slayers: z.array(z.string()).optional(),
           // Client body IDs this creature uses.
           bodies: z.array(z.number()),
           image: z.string(),

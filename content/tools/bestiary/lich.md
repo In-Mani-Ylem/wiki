@@ -10,6 +10,8 @@ creature:
   bodies:
   - 24
   image: /images/bestiary/lich.png
+  slayers:
+  - Silver
   gold:
     min: 260
     max: 350

@@ -10,6 +10,8 @@ creature:
   bodies:
   - 158
   image: /images/bestiary/acid-elemental.png
+  slayers:
+  - Elemental Ban
   gold:
     min: 260
     max: 350

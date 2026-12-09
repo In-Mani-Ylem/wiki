@@ -10,6 +10,9 @@ creature:
   bodies:
   - 162
   image: /images/bestiary/poison-elemental.png
+  slayers:
+  - Elemental Ban
+  - Elemental Health
   gold:
     min: 662
     max: 1000

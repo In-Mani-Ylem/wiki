@@ -10,6 +10,8 @@ creature:
   bodies:
   - 153
   image: /images/bestiary/bogle.png
+  slayers:
+  - Silver
   gold:
     min: 30
     max: 75

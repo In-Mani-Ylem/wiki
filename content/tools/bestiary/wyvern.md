@@ -10,6 +10,9 @@ creature:
   bodies:
   - 62
   image: /images/bestiary/wyvern.png
+  slayers:
+  - Reptilian Death
+  - Dragon Slaying
   gold:
     min: 90
     max: 225

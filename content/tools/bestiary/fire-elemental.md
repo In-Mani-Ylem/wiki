@@ -10,6 +10,9 @@ creature:
   bodies:
   - 15
   image: /images/bestiary/fire-elemental.png
+  slayers:
+  - Elemental Ban
+  - Flame Dousing
   gold:
     min: 90
     max: 225

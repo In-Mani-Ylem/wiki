@@ -10,6 +10,9 @@ creature:
   bodies:
   - 9
   image: /images/bestiary/daemon.png
+  slayers:
+  - Exorcism
+  - Daemon Dismissal
   gold:
     min: 380
     max: 650

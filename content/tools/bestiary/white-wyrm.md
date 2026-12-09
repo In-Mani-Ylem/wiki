@@ -17,6 +17,9 @@ creature:
   - Tameable
   appearances:
   - /images/bestiary/white-wyrm-180.png
+  slayers:
+  - Reptilian Death
+  - Dragon Slaying
   gold:
     min: 864
     max: 1450

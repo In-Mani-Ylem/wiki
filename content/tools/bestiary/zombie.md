@@ -23,6 +23,8 @@ creature:
   servuo_class: Zombie
   carving:
   - item: 3 Bones
+  slayers:
+  - Silver
 ---
 
 ## Notes

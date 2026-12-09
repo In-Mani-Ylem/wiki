@@ -33,6 +33,8 @@ creature:
   servuo_class: BoneMagi
   carving:
   - item: Bones
+  slayers:
+  - Silver
 ---
 
 ## Notes

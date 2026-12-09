@@ -14,6 +14,9 @@ creature:
     min_skill: 59.1
   tags:
   - Tameable
+  slayers:
+  - Arachnid Doom
+  - Spider's Death
   gold:
     min: 1
     max: 25

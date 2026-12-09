@@ -12,6 +12,8 @@ creature:
   image: /images/bestiary/titan.png
   tags:
   - Humanoid
+  slayers:
+  - Repond
   gold:
     min: 462
     max: 800

@@ -36,6 +36,8 @@ creature:
   carving:
   - item: Bones
     amount: 10
+  slayers:
+  - Silver
 ---
 
 ## Notes

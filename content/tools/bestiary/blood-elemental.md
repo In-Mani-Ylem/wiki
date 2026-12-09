@@ -10,6 +10,9 @@ creature:
   bodies:
   - 159
   image: /images/bestiary/blood-elemental.png
+  slayers:
+  - Elemental Ban
+  - Blood Drinking
   gold:
     min: 662
     max: 1000

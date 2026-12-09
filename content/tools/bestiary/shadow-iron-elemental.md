@@ -10,6 +10,9 @@ creature:
   bodies:
   - 111
   image: /images/bestiary/shadow-iron-elemental.png
+  slayers:
+  - Elemental Ban
+  - Earth Shatter
   gold:
     min: 60
     max: 150

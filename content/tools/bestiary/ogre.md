@@ -12,6 +12,9 @@ creature:
   image: /images/bestiary/ogre.png
   tags:
   - Humanoid
+  slayers:
+  - Repond
+  - Ogre Trashing
   gold:
     min: 60
     max: 150

@@ -10,6 +10,9 @@ creature:
   bodies:
   - 13
   image: /images/bestiary/air-elemental.png
+  slayers:
+  - Elemental Ban
+  - Vacuum
   gold:
     min: 90
     max: 225

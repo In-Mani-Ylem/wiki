@@ -10,6 +10,9 @@ creature:
   bodies:
   - 46
   image: /images/bestiary/ancient-wyrm.png
+  slayers:
+  - Reptilian Death
+  - Dragon Slaying
   gold:
     min: 1206
     max: 1950

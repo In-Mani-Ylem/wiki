@@ -14,6 +14,9 @@ creature:
     min_skill: 59.1
   tags:
   - Tameable
+  slayers:
+  - Reptilian Death
+  - Snake's Bane
   carving:
   - item: Meat
     amount: 1

@@ -10,6 +10,9 @@ creature:
   bodies:
   - 43
   image: /images/bestiary/ice-fiend.png
+  slayers:
+  - Exorcism
+  - Daemon Dismissal
   gold:
     min: 462
     max: 800

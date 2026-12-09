@@ -10,6 +10,9 @@ creature:
   bodies:
   - 150
   image: /images/bestiary/sea-serpent.png
+  slayers:
+  - Reptilian Death
+  - Snake's Bane
   gold:
     min: 30
     max: 75

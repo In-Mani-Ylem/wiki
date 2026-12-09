@@ -10,6 +10,9 @@ creature:
   bodies:
   - 85
   image: /images/bestiary/ophidian-mage.png
+  slayers:
+  - Reptilian Death
+  - Ophidian
   gold:
     min: 60
     max: 150

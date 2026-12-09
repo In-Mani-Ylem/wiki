@@ -10,6 +10,9 @@ creature:
   bodies:
   - 55
   image: /images/bestiary/frost-troll.png
+  slayers:
+  - Repond
+  - Troll Slaughter
   gold:
     min: 60
     max: 150

@@ -12,6 +12,8 @@ creature:
   image: /images/bestiary/ettin.png
   tags:
   - Humanoid
+  slayers:
+  - Repond
   gold:
     min: 90
     max: 225

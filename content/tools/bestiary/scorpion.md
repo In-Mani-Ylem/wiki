@@ -14,6 +14,9 @@ creature:
     min_skill: 47.1
   tags:
   - Tameable
+  slayers:
+  - Arachnid Doom
+  - Scorpion's Bane
   gold:
     min: 30
     max: 75

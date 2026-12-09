@@ -5,6 +5,7 @@ type Creature = {
   data_source?: "servuo" | "edited";
   type: string;
   tags?: string[];
+  slayers?: string[];
   bodies: number[];
   image: string;
   appearances?: string[];
@@ -81,6 +82,16 @@ const hasLoot = computed(
               >{{ creature.gold.min }}–{{ creature.gold.max }}</span
             >
             gold</span
+          >
+        </p>
+        <p v-if="creature.slayers?.length" class="flex items-center gap-2">
+          <UIcon name="i-lucide-sword" class="size-4 shrink-0 text-primary" />
+          <span
+            >Vulnerable to
+            <span class="font-semibold">{{
+              creature.slayers.join(", ")
+            }}</span>
+            slayers</span
           >
         </p>
         <p v-if="creature.taming" class="flex items-center gap-2">

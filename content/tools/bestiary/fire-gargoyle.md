@@ -10,6 +10,9 @@ creature:
   bodies:
   - 130
   image: /images/bestiary/fire-gargoyle.png
+  slayers:
+  - Exorcism
+  - Gargoyle's Foe
   gold:
     min: 260
     max: 350

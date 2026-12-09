@@ -33,6 +33,8 @@ creature:
   servuo_class: SkeletalMage
   carving:
   - item: Bones
+  slayers:
+  - Silver
 ---
 
 ## Notes

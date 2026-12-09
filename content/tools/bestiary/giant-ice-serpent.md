@@ -10,6 +10,9 @@ creature:
   bodies:
   - 89
   image: /images/bestiary/giant-ice-serpent.png
+  slayers:
+  - Reptilian Death
+  - Snake's Bane
   gold:
     min: 30
     max: 75

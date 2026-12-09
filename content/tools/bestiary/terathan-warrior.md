@@ -10,6 +10,9 @@ creature:
   bodies:
   - 70
   image: /images/bestiary/terathan-warrior.png
+  slayers:
+  - Arachnid Doom
+  - Terathan
   gold:
     min: 60
     max: 150

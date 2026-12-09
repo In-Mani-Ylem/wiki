@@ -10,6 +10,10 @@ creature:
   bodies:
   - 40
   image: /images/bestiary/balron.png
+  slayers:
+  - Exorcism
+  - Balron Damnation
+  - Daemon Dismissal
   gold:
     min: 1064
     max: 1650

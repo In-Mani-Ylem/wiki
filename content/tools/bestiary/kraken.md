@@ -10,6 +10,8 @@ creature:
   bodies:
   - 77
   image: /images/bestiary/kraken.png
+  slayers:
+  - Water Dissipation
   gold:
     min: 260
     max: 350

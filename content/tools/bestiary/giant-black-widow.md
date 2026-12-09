@@ -10,6 +10,9 @@ creature:
   bodies:
   - 157
   image: /images/bestiary/giant-black-widow.png
+  slayers:
+  - Arachnid Doom
+  - Spider's Death
   gold:
     min: 60
     max: 150

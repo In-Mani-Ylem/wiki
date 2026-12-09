@@ -10,6 +10,9 @@ creature:
   bodies:
   - 90
   image: /images/bestiary/lava-serpent.png
+  slayers:
+  - Reptilian Death
+  - Snake's Bane
   gold:
     min: 60
     max: 150

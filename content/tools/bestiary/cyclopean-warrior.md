@@ -12,6 +12,8 @@ creature:
   image: /images/bestiary/cyclopean-warrior.png
   tags:
   - Humanoid
+  slayers:
+  - Repond
   gold:
     min: 320
     max: 500

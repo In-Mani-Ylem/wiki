@@ -10,6 +10,8 @@ creature:
   bodies:
   - 79
   image: /images/bestiary/lich-lord.png
+  slayers:
+  - Silver
   gold:
     min: 402
     max: 650

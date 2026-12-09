@@ -12,6 +12,9 @@ creature:
   image: /images/bestiary/arctic-ogre-lord.png
   tags:
   - Humanoid
+  slayers:
+  - Repond
+  - Ogre Trashing
   gold:
     min: 662
     max: 1000

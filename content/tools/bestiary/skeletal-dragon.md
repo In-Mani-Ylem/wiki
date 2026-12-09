@@ -10,6 +10,9 @@ creature:
   bodies:
   - 104
   image: /images/bestiary/skeletal-dragon.png
+  slayers:
+  - Reptilian Death
+  - Dragon Slaying
   gold:
     min: 1608
     max: 2600
