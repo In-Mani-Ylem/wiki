@@ -38,6 +38,10 @@ export default defineContentConfig({
           // export then leaves this block alone and the disclaimer disappears.
           data_source: z.enum(['servuo', 'edited']).optional(),
           type: z.string(),
+          // For a rare creature: the page name of the creature it's a rare version of,
+          // e.g. grey-wolf for the black wolf. It then shows under "Rare creature" in the
+          // Bestiary filter, links to that page, and that page lists it.
+          rare_of: z.string().optional(),
           // Extra labels on top of the type, e.g. Humanoid (still a Monster).
           tags: z.array(z.string()).optional(),
           // Slayer weapons that do extra damage to it, e.g. Reptilian Death, Snake's Bane.

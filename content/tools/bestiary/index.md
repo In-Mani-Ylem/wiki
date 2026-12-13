@@ -21,7 +21,6 @@ These creatures are in In Mani Ylem but don't have a page yet. They aren't in th
 - Ancient Gorilla
 - Baby Ice Serpent
 - Baby Silver Serpent
-- Black Wolf
 - Blazing Gargoyle
 - Giant Black Scorpion
 - Hell Kitten

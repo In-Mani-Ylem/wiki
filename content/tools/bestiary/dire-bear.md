@@ -6,6 +6,7 @@ creature:
   # The sprite is the grizzly bear body in hue 1105, matched to an in-game screenshot.
   data_source: edited
   type: Animal
+  rare_of: black-bear
   bodies:
   - 212
   image: /images/bestiary/dire-bear.png

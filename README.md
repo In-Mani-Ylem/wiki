@@ -247,6 +247,7 @@ creature:
   type: Monster          # Monster, Animal or Sea creature
   tags:                  # extra labels, also used by the Bestiary filter
   - Humanoid
+  rare_of: grey-wolf     # only for a rare version: the page name of the normal creature
   bodies:                # the creature's game graphic numbers, don't change these
   - 9
   image: /images/bestiary/example-creature.png   # file in public/images/bestiary/

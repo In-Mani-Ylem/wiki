@@ -22,8 +22,7 @@ const list = computed(() =>
     .sort((a, b) => a.title.localeCompare(b.title, 'en', { sensitivity: 'base' })),
 )
 
-// A creature's type plus its tags: a Humanoid ogre matches both "Monster" and "Humanoid".
-const labelsOf = (c: { type: string, tags?: string[] }) => [c.type, ...(c.tags ?? [])]
+const labelsOf = creatureLabels
 
 const slugOf = (path: string) => path.split('/').pop()!
 const selectedSlug = computed(() => (typeof route.query.creature === 'string' ? route.query.creature : null))

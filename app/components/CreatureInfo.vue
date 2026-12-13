@@ -5,6 +5,7 @@ type Creature = {
   data_source?: "servuo" | "edited";
   type: string;
   tags?: string[];
+  rare_of?: string;
   slayers?: string[];
   bodies: number[];
   image: string;
@@ -25,6 +26,27 @@ const props = defineProps<{ creature: Creature; name: string; path: string }>();
 const editUrl = computed(
   () =>
     `https://github.com/In-Mani-Ylem/wiki/edit/main/content${props.path}.md`,
+);
+
+// Rare versions: the creature this is a rare of, and the rares of this creature.
+const slug = computed(() => props.path.split("/").pop()!);
+const { data: bestiary } = useAsyncData("bestiary-rare-links", () =>
+  queryCollection("content")
+    .where("path", "LIKE", "/tools/bestiary/%")
+    .select("path", "title", "creature")
+    .all(),
+);
+const linkOf = (p: { path: string; title: string }) => ({ to: p.path, title: p.title });
+const rareOf = computed(() => {
+  const base = (bestiary.value ?? []).find(
+    (p) => p.path.split("/").pop() === props.creature.rare_of,
+  );
+  return base ? linkOf(base) : null;
+});
+const rares = computed(() =>
+  (bestiary.value ?? [])
+    .filter((p) => p.creature?.rare_of === slug.value)
+    .map(linkOf),
 );
 
 const fmtChance = (c: Value) =>
@@ -61,7 +83,7 @@ const hasLoot = computed(
       <div class="space-y-3 text-sm">
         <div class="flex flex-wrap items-center gap-2">
           <UBadge
-            v-for="label in [creature.type, ...(creature.tags ?? [])]"
+            v-for="label in creatureLabels(creature)"
             :key="label"
             :label="label"
             color="primary"
@@ -75,6 +97,31 @@ const hasLoot = computed(
             icon="i-lucide-map"
           />
         </div>
+        <p v-if="rareOf" class="flex items-center gap-2">
+          <UIcon name="i-lucide-sparkles" class="size-4 shrink-0 text-primary" />
+          <span
+            >A rare version of the
+            <ULink
+              :to="rareOf.to"
+              class="font-semibold underline underline-offset-2 hover:text-primary"
+              >{{ rareOf.title }}</ULink
+            ></span
+          >
+        </p>
+        <p v-if="rares.length" class="flex items-center gap-2">
+          <UIcon name="i-lucide-sparkles" class="size-4 shrink-0 text-primary" />
+          <span
+            >Rare version{{ rares.length > 1 ? "s" : "" }}:
+            <template v-for="(r, i) in rares" :key="r.to"
+              >{{ i ? ", " : ""
+              }}<ULink
+                :to="r.to"
+                class="font-semibold underline underline-offset-2 hover:text-primary"
+                >{{ r.title }}</ULink
+              ></template
+            ></span
+          >
+        </p>
         <p v-if="creature.gold" class="flex items-center gap-2">
           <UIcon name="i-lucide-coins" class="size-4 text-primary" />
           <span
