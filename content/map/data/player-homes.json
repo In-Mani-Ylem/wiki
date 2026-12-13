@@ -2,7 +2,11 @@
   "markers": [
     {"type": "player-home", "name": "Norm Abram's Ghostly Goods", "x": 4511, "y": 1204},
     {"type": "player-home", "name": "Dana's Draughts", "x": 4492, "y": 1205},
-    {"type": "player-home", "name": "Castle Bravo", "x": 1875, "y": 2514}
+    {"type": "player-home", "name": "Castle Bravo", "x": 1875, "y": 2514},
+    {"type": "player-home", "name": "The Final Cut", "x": 1263, "y": 1918},
+    {"type": "player-home", "name": "Brit Beach Vendors", "x": 1481, "y": 1883, "note": "Nightingale's Arms & Armor, EXP Guild Vendor Hall, Eunuch's Scrolls"},
+    {"type": "player-home", "name": "Myth & Miscellany", "x": 2705, "y": 705},
+    {"type": "player-home", "name": "Greybeard & Silvertongue", "x": 2633, "y": 663}
   ]
 }
     
