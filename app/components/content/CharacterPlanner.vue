@@ -293,40 +293,41 @@ async function copyLink() {
       </div>
     </div>
 
-    <!-- The three stats, always shown, each between the minimum and its cap. -->
+    <!-- The three stats as blocks side by side, stacking to one per row on small screens. -->
     <div class="grid gap-2">
       <h3 class="px-2 text-sm font-semibold text-highlighted">
         Stats
       </h3>
-      <ul class="grid gap-1">
-        <li
+      <div class="grid gap-3 md:grid-cols-3">
+        <div
           v-for="s in STATS"
           :key="s.key"
-          class="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-3 gap-y-1 rounded-md px-2 py-1.5 hover:bg-elevated/40 sm:grid-cols-[11rem_minmax(0,1fr)_auto]"
+          class="grid gap-3 rounded-md border border-default bg-elevated/40 p-4"
         >
-          <span class="truncate font-medium text-highlighted">{{ s.name }}</span>
+          <div class="flex items-center justify-between gap-3">
+            <span class="truncate font-medium text-highlighted">{{ s.name }}</span>
+            <UInputNumber
+              :key="redraws[`stat:${s.key}`] ?? 0"
+              :model-value="stats[s.key]"
+              :min="STAT_MIN"
+              :max="STAT_MAX"
+              :step="1"
+              :aria-label="`${s.name} stat value`"
+              size="sm"
+              class="w-24 shrink-0"
+              @update:model-value="setStat(s.key, $event)"
+            />
+          </div>
           <USlider
             :model-value="stats[s.key]"
             :min="STAT_MIN"
             :max="STAT_MAX"
             :step="1"
             :aria-label="`${s.name} stat`"
-            class="order-last col-span-full sm:order-none sm:col-span-1"
             @update:model-value="setStat(s.key, $event)"
           />
-          <UInputNumber
-            :key="redraws[`stat:${s.key}`] ?? 0"
-            :model-value="stats[s.key]"
-            :min="STAT_MIN"
-            :max="STAT_MAX"
-            :step="1"
-            :aria-label="`${s.name} stat value`"
-            size="sm"
-            class="w-28"
-            @update:model-value="setStat(s.key, $event)"
-          />
-        </li>
-      </ul>
+        </div>
+      </div>
     </div>
 
     <!-- The build's skills, in the order they were added, with the menu for the next one under them. -->
