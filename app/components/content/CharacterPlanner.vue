@@ -1,13 +1,17 @@
 <script setup lang="ts">
-// Character planner: pick skills from the Skills section, set each from 0 to 100 within the
-// 700-point skill cap, name the build and share it as a link. The build is kept in the page's
-// address, for example ?name=Tamer&skills=animal-taming:100,animal-lore:100,veterinary:80,
-// so a copied link opens the same build. It is also kept in this browser's local storage, so
-// opening the page without a build link brings back the last one. The skills are the pages in
+// Character planner: set the three stats within the 225-point stat cap, pick skills from the
+// Skills section and set each from 0 to 100 within the 700-point skill cap, name the build and
+// share it as a link. The build is kept in the page's address, for example
+// ?name=Tamer&stats=str:100,dex:25,int:100&skills=animal-taming:100,animal-lore:100, so a copied
+// link opens the same build. It is also kept in this browser's local storage, so opening the
+// page without a build link brings back the last one. The skills are the pages in
 // content/skills/.
 
 const SKILL_CAP = 700
 const SKILL_MAX = 100
+const STAT_CAP = 225
+const STAT_MAX = 100
+const STAT_MIN = 10
 const NAME_MAX = 60
 
 const route = useRoute()
@@ -40,6 +44,31 @@ const clamp = (n: number, min: number, max: number) => Math.min(max, Math.max(mi
 /** The most a skill can be raised to without going over the cap. */
 const maxFor = (e: Entry) => Math.min(SKILL_MAX, e.value + remaining.value)
 
+// ── Stats ────────────────────────────────────────────────────────────
+const STATS = [
+  { key: 'str', name: 'Strength' },
+  { key: 'dex', name: 'Dexterity' },
+  { key: 'int', name: 'Intelligence' },
+] as const
+type StatKey = typeof STATS[number]['key']
+
+const defaultStats = (): Record<StatKey, number> => ({ str: STAT_MIN, dex: STAT_MIN, int: STAT_MIN })
+const stats = ref(defaultStats())
+
+const statTotal = computed(() => STATS.reduce((sum, s) => sum + stats.value[s.key], 0))
+const statRemaining = computed(() => STAT_CAP - statTotal.value)
+const statsChanged = computed(() => STATS.some(s => stats.value[s.key] !== STAT_MIN))
+
+/** The most a stat can be raised to without going over the cap. */
+const statMaxFor = (key: StatKey) => Math.min(STAT_MAX, stats.value[key] + statRemaining.value)
+
+function setStat(key: StatKey, value: number | number[] | null | undefined) {
+  const n = Math.round(Number(Array.isArray(value) ? value[0] : value))
+  const wanted = Number.isNaN(n) ? STAT_MIN : n
+  stats.value[key] = clamp(wanted, STAT_MIN, statMaxFor(key))
+  if (stats.value[key] !== wanted) redraws[`stat:${key}`] = (redraws[`stat:${key}`] ?? 0) + 1
+}
+
 // Bumped when a typed value is cut down to fit, so the number box redraws: it keeps showing
 // what was typed when the cut value is the one it already had.
 const redraws = reactive<Record<string, number>>({})
@@ -68,6 +97,7 @@ function removeSkill(slug: string) {
 
 function startOver() {
   name.value = ''
+  stats.value = defaultStats()
   entries.value = []
 }
 
@@ -76,16 +106,32 @@ function buildQuery() {
   const trimmed = name.value.trim()
   return {
     ...(trimmed ? { name: trimmed } : {}),
+    ...(statsChanged.value ? { stats: STATS.map(s => `${s.key}:${stats.value[s.key]}`).join(',') } : {}),
     ...(entries.value.length ? { skills: entries.value.map(e => `${e.slug}:${e.value}`).join(',') } : {}),
   }
 }
 
 /**
- * Loads a build in the address's form (skills as "slug:value,..."). Unknown skills are skipped
- * and values kept within the cap.
+ * Loads a build in the address's form (stats and skills as "key:value,..."). Unknown stats and
+ * skills are skipped and values kept within the caps.
  */
-function loadBuild(rawName: unknown, rawSkills: unknown) {
+function loadBuild(rawName: unknown, rawStats: unknown, rawSkills: unknown) {
   name.value = typeof rawName === 'string' ? rawName.slice(0, NAME_MAX) : ''
+
+  const nextStats = defaultStats()
+  let statLeft = STAT_CAP - STAT_MIN * STATS.length
+  const seen = new Set<StatKey>()
+  for (const part of (typeof rawStats === 'string' ? rawStats : '').split(',')) {
+    const [key, raw] = part.split(':')
+    const stat = STATS.find(s => s.key === key)
+    if (!stat || seen.has(stat.key)) continue
+    seen.add(stat.key)
+    const value = clamp(Math.round(Number(raw) || 0), STAT_MIN, Math.min(STAT_MAX, STAT_MIN + statLeft))
+    statLeft -= value - STAT_MIN
+    nextStats[stat.key] = value
+  }
+  stats.value = nextStats
+
   const list: Entry[] = []
   let left = SKILL_CAP
   for (const part of (typeof rawSkills === 'string' ? rawSkills : '').split(',')) {
@@ -98,8 +144,8 @@ function loadBuild(rawName: unknown, rawSkills: unknown) {
   entries.value = list
 }
 
-const loadFromQuery = () => loadBuild(route.query.name, route.query.skills)
-const addressHasBuild = () => !!(route.query.name || route.query.skills)
+const loadFromQuery = () => loadBuild(route.query.name, route.query.stats, route.query.skills)
+const addressHasBuild = () => !!(route.query.name || route.query.stats || route.query.skills)
 
 // The build is also kept in this browser's storage, so it is still there on the next visit.
 const STORAGE_KEY = 'imy-wiki-character-planner'
@@ -116,7 +162,7 @@ function saveBuild() {
 function loadSavedBuild() {
   try {
     const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) ?? 'null')
-    if (saved && typeof saved === 'object') loadBuild(saved.name, saved.skills)
+    if (saved && typeof saved === 'object') loadBuild(saved.name, saved.stats, saved.skills)
   }
   catch {
     // Ignore: start empty.
@@ -126,6 +172,7 @@ function loadSavedBuild() {
 const sameAsAddress = () => {
   const q = buildQuery()
   return (q.name ?? undefined) === (route.query.name ?? undefined)
+    && (q.stats ?? undefined) === (route.query.stats ?? undefined)
     && (q.skills ?? undefined) === (route.query.skills ?? undefined)
 }
 
@@ -139,11 +186,11 @@ function scheduleWrite() {
     if (!sameAsAddress()) router.replace({ query: buildQuery() })
   }, 300)
 }
-watch([name, entries], scheduleWrite, { deep: true })
+watch([name, stats, entries], scheduleWrite, { deep: true })
 
 // Opening another build link while on this page (or going back) loads that build. A plain link
 // to the page (the sidebar's) keeps the current build and puts it back in the address.
-watch(() => [route.query.name, route.query.skills], () => {
+watch(() => [route.query.name, route.query.stats, route.query.skills], () => {
   if (sameAsAddress()) return
   if (!addressHasBuild()) return scheduleWrite()
   clearTimeout(writeTimer)
@@ -185,6 +232,27 @@ async function copyLink() {
       <div class="grid gap-1.5">
         <div class="flex flex-wrap items-baseline justify-between gap-x-4 text-sm">
           <span>
+            <span class="text-lg font-semibold text-highlighted tabular-nums">{{ statTotal }}</span>
+            <span class="text-muted"> / {{ STAT_CAP }} stat points</span>
+          </span>
+          <span
+            class="tabular-nums"
+            :class="statRemaining ? 'text-muted' : 'font-medium text-primary'"
+          >
+            {{ statRemaining ? `${statRemaining} left` : 'Stat cap reached' }}
+          </span>
+        </div>
+        <UProgress
+          :model-value="statTotal"
+          :max="STAT_CAP"
+          size="sm"
+          aria-label="Stat points used"
+        />
+      </div>
+
+      <div class="grid gap-1.5">
+        <div class="flex flex-wrap items-baseline justify-between gap-x-4 text-sm">
+          <span>
             <span class="text-lg font-semibold text-highlighted tabular-nums">{{ total }}</span>
             <span class="text-muted"> / {{ SKILL_CAP }} skill points</span>
           </span>
@@ -210,7 +278,7 @@ async function copyLink() {
             icon="i-lucide-link"
             color="neutral"
             variant="outline"
-            :disabled="!entries.length && !name.trim()"
+            :disabled="!entries.length && !name.trim() && !statsChanged"
             @click="copyLink"
           />
           <UButton
@@ -218,15 +286,54 @@ async function copyLink() {
             icon="i-lucide-rotate-ccw"
             color="neutral"
             variant="ghost"
-            :disabled="!entries.length && !name"
+            :disabled="!entries.length && !name && !statsChanged"
             @click="startOver"
           />
         </div>
       </div>
     </div>
 
+    <!-- The three stats, always shown, each between the minimum and its cap. -->
+    <div class="grid gap-2">
+      <h3 class="px-2 text-sm font-semibold text-highlighted">
+        Stats
+      </h3>
+      <ul class="grid gap-1">
+        <li
+          v-for="s in STATS"
+          :key="s.key"
+          class="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-3 gap-y-1 rounded-md px-2 py-1.5 hover:bg-elevated/40 sm:grid-cols-[11rem_minmax(0,1fr)_auto]"
+        >
+          <span class="truncate font-medium text-highlighted">{{ s.name }}</span>
+          <USlider
+            :model-value="stats[s.key]"
+            :min="STAT_MIN"
+            :max="STAT_MAX"
+            :step="1"
+            :aria-label="`${s.name} stat`"
+            class="order-last col-span-full sm:order-none sm:col-span-1"
+            @update:model-value="setStat(s.key, $event)"
+          />
+          <UInputNumber
+            :key="redraws[`stat:${s.key}`] ?? 0"
+            :model-value="stats[s.key]"
+            :min="STAT_MIN"
+            :max="STAT_MAX"
+            :step="1"
+            :aria-label="`${s.name} stat value`"
+            size="sm"
+            class="w-28"
+            @update:model-value="setStat(s.key, $event)"
+          />
+        </li>
+      </ul>
+    </div>
+
     <!-- The build's skills, in the order they were added, with the menu for the next one under them. -->
     <div class="grid gap-2">
+      <h3 class="px-2 text-sm font-semibold text-highlighted">
+        Skills
+      </h3>
       <ul
         v-if="entries.length"
         class="grid gap-1"
