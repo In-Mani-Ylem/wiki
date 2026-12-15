@@ -2,15 +2,48 @@
 
 Draws any item from the shard's client files in any hue, and saves the result as PNGs. Use it to make pictures for wiki pages: an item in every ore or wood, a whole crafting menu, or one item in a hue you want to try.
 
-It reads the client's own files (`Hues.mul`, `Tiledata.mul`, `Art.mul`, `Cliloc.enu`) and colours art the same way the client and UOFiddler do. The shard ships its own `Hues.mul`, so point the exporter at the shard's client and not at a stock install. `npm run uo -- check` confirms the setup: it renders the wood viewer's art and hues and compares them, pixel for pixel, with the files in the repo.
+It reads the client's own files and colours art the same way the client and UOFiddler do.
 
-Needs Node 24 or newer, which runs the TypeScript directly. Nothing else needs installing.
+## Do you need it?
+
+Only if you add an item to a crafting table, change an item's picture, change a hue, or want new pictures for a page. Everything the wiki shows is already in the repo (`public/images/items/` and `app/data/item-art.json`), so editing names, skills, materials or notes in `content/data/crafting/*.json`, or running the site, needs no client at all.
+
+## What you need
+
+- **Node.js 22.18 or newer** (tested on 24). It runs the TypeScript directly, with no build step. Nothing to install beyond the wiki's own `npm install`.
+- **The In Mani Ylem client**, not a stock UO install: the shard ships its own `Hues.mul`, and a stock one gives the wrong colours. The exporter only reads these five files, so on macOS or Linux you can copy them from a Windows install into any folder:
+
+  | File | What it's used for |
+  |---|---|
+  | `Hues.mul` | The 3000 hues |
+  | `Tiledata.mul` | Item names, and which art is partial hue |
+  | `Art.mul`, `Artidx.mul` | The item pictures |
+  | `Cliloc.enu` | Names in the craft menus |
+
+  Upper or lower case doesn't matter. The newer `.uop` files aren't read.
+- **Optional:** [UOFiddler](https://github.com/polserver/UOFiddler), to browse the art and find item IDs by eye. The exporter doesn't need it.
+- **Optional:** a RunUO 2 checkout, only to generate a new crafting set with `craftlist` (see below).
 
 ## Setup
 
-The exporter looks for the client in `C:/Games/Ultima Online 2D`. If yours is somewhere else, set `UO_CLIENT_DIR` or pass `--client <folder>`.
+1. Tell the exporter where the client files are. It looks in `C:/Games/Ultima Online 2D` by default. Otherwise set `UO_CLIENT_DIR`, or pass `--client <folder>` to any command:
 
-Output goes to `exports/uo/`, which git ignores. Copy the images you want into `public/images/` yourself.
+   ```sh
+   # PowerShell
+   $env:UO_CLIENT_DIR = "D:\UO\In Mani Ylem"
+   # macOS, Linux, Git Bash
+   export UO_CLIENT_DIR="$HOME/uo-client"
+   ```
+
+2. Check it works:
+
+   ```sh
+   npm run uo -- check
+   ```
+
+   This renders the wood viewer's art and hues and compares them, pixel for pixel, with the files in the repo. `All match.` means your client files and Node are right. A mismatch usually means a stock `Hues.mul` or an outdated client.
+
+Output from `render` and `export` goes to `exports/uo/`, which git ignores; copy the images you want into `public/images/` yourself. The `crafting` command is different: it writes straight into the repo, and its files are meant to be committed.
 
 ## Commands
 
@@ -43,7 +76,17 @@ After adding an item, changing an item's art, or changing a colour's hue, run:
 npm run uo -- crafting
 ```
 
-It writes each item's plain art to `public/images/items/<item ID>.png`, and the pickers' colours and the art sizes to `app/data/item-art.json`. Editing names, skills, materials or notes needs no export.
+It writes each item's plain art to `public/images/items/<item ID>.png`, and the pickers' colours and the art sizes to `app/data/item-art.json`, and removes pictures no item uses any more. Editing names, skills, materials or notes needs no export.
+
+To add an item to a table:
+
+1. Find its item ID: `npm run uo -- find lantern`, or look it up in UOFiddler.
+2. Check the picture, and how it looks coloured: `npm run uo -- render 0xA25 --hues ores`, then open `exports/uo/`.
+3. Add a line to `content/data/crafting/<set>.json`, with `"art"` as the ID in decimal (`0xA25` is `2597`; `find` shows both), and `"colored": true` if it takes its material's colour.
+4. Run `npm run uo -- crafting`, then look at the page with `npm run dev`.
+5. Commit the JSON together with the new files in `public/images/items/` and `app/data/item-art.json`.
+
+To add a table for another skill, copy an existing set file, write its `craft`, `picker` and `colors`, and put `::craft-table{set="<file name>"}` and `::` in the skill's page.
 
 ## Hues
 

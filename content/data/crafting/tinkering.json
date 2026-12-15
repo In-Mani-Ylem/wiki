@@ -44,7 +44,7 @@
     {"name": "Smith's hammer", "category": "Tools", "art": 5091, "skill": 40, "materials": "4 ingots", "notes": ""},
     {"name": "Sledge hammer", "category": "Tools", "art": 4021, "skill": 40, "materials": "4 ingots", "notes": ""},
     {"name": "Inshave", "category": "Tools", "art": 4326, "skill": 30, "materials": "2 ingots", "notes": ""},
-    {"name": "Pickaxe", "category": "Tools", "art": 3718, "skill": 40, "materials": "4 ingots", "colored": true, "notes": ["Effected by metal type now", "Has slightly more charges based on the tier of metal used", "Can be poisoned!", "Uses mining as the weapon skill", "Acts as a slayer weapon to ore elementals!"]},
+    {"name": "Pickaxe", "category": "Tools", "art": 3718, "skill": 40, "materials": "12 ingots", "colored": true, "notes": ["Effected by metal type now", "Has slightly more charges based on the tier of metal used", "Can be poisoned!", "Uses mining as the weapon skill", "Acts as a slayer weapon to ore elementals!"]},
     {"name": "Lockpick", "category": "Tools", "art": 5372, "skill": 45, "materials": "1 ingot", "notes": ""},
     {"name": "Skillet", "category": "Tools", "art": 2431, "skill": 30, "materials": "4 ingots", "notes": ""},
     {"name": "Flour sifter", "category": "Tools", "art": 4158, "skill": 50, "materials": "3 ingots", "notes": ""},
