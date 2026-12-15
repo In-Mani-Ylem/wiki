@@ -24,3 +24,6 @@ todo
 .env
 .env.*
 !.env.example
+
+# Local renders from scripts/uo
+exports

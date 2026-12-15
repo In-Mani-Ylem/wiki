@@ -1,0 +1,748 @@
+{
+  "title": "Carpentry",
+  "source": "Generated from RunUO DefCarpentry.cs (pre-AoS), then merged with the wood viewer's pieces (app/data/wood-colors.json), checked on In Mani Ylem. Only furniture is known to take its wood's colour; weapons, instruments and the rest are unchecked.",
+  "items": [
+    {
+      "name": "Barrel staves",
+      "group": "Other",
+      "type": "BarrelStaves",
+      "art": "0x1EB1",
+      "skill": [0, 25],
+      "materials": ["5 Boards or Logs"]
+    },
+    {
+      "name": "Barrel lid",
+      "group": "Other",
+      "type": "BarrelLid",
+      "art": "0x1DB8",
+      "skill": [11, 36],
+      "materials": ["4 Boards or Logs"]
+    },
+    {
+      "name": "Short music stand (left)",
+      "group": "Other",
+      "type": "ShortMusicStand",
+      "art": "0xEB6",
+      "skill": [78.9, 103.9],
+      "checked": "wood viewer",
+      "materials": ["15 Boards or Logs"]
+    },
+    {
+      "name": "Tall music stand (left)",
+      "group": "Other",
+      "type": "TallMusicStand",
+      "art": "0xEBB",
+      "skill": [81.5, 106.5],
+      "checked": "wood viewer",
+      "materials": ["20 Boards or Logs"]
+    },
+    {
+      "name": "Easel (south)",
+      "group": "Other",
+      "type": "Easle",
+      "art": "0xF65",
+      "skill": [86.8, 111.8],
+      "checked": "wood viewer",
+      "materials": ["20 Boards or Logs"]
+    },
+    {
+      "name": "Foot stool",
+      "group": "Furniture",
+      "type": "FootStool",
+      "art": "0xB5E",
+      "skill": [11, 36],
+      "materials": ["9 Boards or Logs"]
+    },
+    {
+      "name": "Stool",
+      "group": "Furniture",
+      "type": "Stool",
+      "art": "0xA2A",
+      "skill": [11, 36],
+      "checked": "wood viewer",
+      "materials": ["9 Boards or Logs"]
+    },
+    {
+      "name": "Straw chair",
+      "group": "Furniture",
+      "type": "BambooChair",
+      "art": "0xB5A",
+      "skill": [21, 46],
+      "checked": "wood viewer",
+      "materials": ["13 Boards or Logs"]
+    },
+    {
+      "name": "Wooden chair",
+      "group": "Furniture",
+      "type": "WoodenChair",
+      "art": "0xB56",
+      "skill": [21, 46],
+      "checked": "wood viewer",
+      "materials": ["13 Boards or Logs"]
+    },
+    {
+      "name": "Vesper-style chair",
+      "group": "Furniture",
+      "type": "FancyWoodenChairCushion",
+      "art": "0xB4E",
+      "skill": [42.1, 67.1],
+      "checked": "wood viewer",
+      "materials": ["15 Boards or Logs"]
+    },
+    {
+      "name": "Trinsic-style chair",
+      "group": "Furniture",
+      "type": "WoodenChairCushion",
+      "art": "0xB52",
+      "skill": [42.1, 67.1],
+      "checked": "wood viewer",
+      "materials": ["13 Boards or Logs"]
+    },
+    {
+      "name": "Wooden bench",
+      "group": "Furniture",
+      "type": "WoodenBench",
+      "art": "0xB2C",
+      "skill": [52.6, 77.6],
+      "checked": "wood viewer",
+      "materials": ["17 Boards or Logs"]
+    },
+    {
+      "name": "Wooden throne",
+      "group": "Furniture",
+      "type": "WoodenThrone",
+      "art": "0xB2E",
+      "skill": [52.6, 77.6],
+      "checked": "wood viewer",
+      "materials": ["17 Boards or Logs"]
+    },
+    {
+      "name": "Magincia-style throne",
+      "group": "Furniture",
+      "type": "Throne",
+      "art": "0xB32",
+      "skill": [73.6, 98.6],
+      "checked": "wood viewer",
+      "materials": ["19 Boards or Logs"]
+    },
+    {
+      "name": "Small table",
+      "group": "Furniture",
+      "type": "Nightstand",
+      "art": "0xB35",
+      "skill": [42.1, 67.1],
+      "checked": "wood viewer",
+      "materials": ["17 Boards or Logs"]
+    },
+    {
+      "name": "Writing table",
+      "group": "Furniture",
+      "type": "WritingTable",
+      "art": "0xB4A",
+      "skill": [63.1, 88.1],
+      "checked": "wood viewer",
+      "materials": ["17 Boards or Logs"]
+    },
+    {
+      "name": "Large table",
+      "group": "Furniture",
+      "type": "YewWoodTable",
+      "art": "0xB8F",
+      "skill": [63.1, 88.1],
+      "checked": "wood viewer",
+      "materials": ["23 Boards or Logs"]
+    },
+    {
+      "name": "Yew-wood table",
+      "group": "Furniture",
+      "type": "LargeTable",
+      "art": "0xB90",
+      "skill": [84.2, 109.2],
+      "checked": "wood viewer",
+      "materials": ["27 Boards or Logs"]
+    },
+    {
+      "name": "Wooden box",
+      "group": "Containers",
+      "type": "WoodenBox",
+      "art": "0x9AA",
+      "skill": [21, 46],
+      "checked": "wood viewer",
+      "materials": ["10 Boards or Logs"]
+    },
+    {
+      "name": "Small crate",
+      "group": "Containers",
+      "type": "SmallCrate",
+      "art": "0x9A9",
+      "skill": [10, 35],
+      "checked": "wood viewer",
+      "materials": ["8 Boards or Logs"]
+    },
+    {
+      "name": "Medium crate",
+      "group": "Containers",
+      "type": "MediumCrate",
+      "art": "0xE3F",
+      "skill": [31, 56],
+      "checked": "wood viewer",
+      "materials": ["15 Boards or Logs"]
+    },
+    {
+      "name": "Large crate",
+      "group": "Containers",
+      "type": "LargeCrate",
+      "art": "0xE3D",
+      "skill": [47.3, 72.3],
+      "checked": "wood viewer",
+      "materials": ["18 Boards or Logs"]
+    },
+    {
+      "name": "Wooden chest",
+      "group": "Containers",
+      "type": "WoodenChest",
+      "art": "0xE43",
+      "skill": [73.6, 98.6],
+      "checked": "wood viewer",
+      "materials": ["20 Boards or Logs"]
+    },
+    {
+      "name": "Wooden shelf",
+      "group": "Containers",
+      "type": "EmptyBookcase",
+      "art": "0xA9D",
+      "skill": [31.5, 56.5],
+      "checked": "wood viewer",
+      "materials": ["25 Boards or Logs"]
+    },
+    {
+      "name": "Armoire (red)",
+      "group": "Containers",
+      "type": "FancyArmoire",
+      "art": "0xA4D",
+      "skill": [84.2, 109.2],
+      "checked": "wood viewer",
+      "materials": ["35 Boards or Logs"]
+    },
+    {
+      "name": "Armoire",
+      "group": "Containers",
+      "type": "Armoire",
+      "art": "0xA4F",
+      "skill": [84.2, 109.2],
+      "checked": "wood viewer",
+      "materials": ["35 Boards or Logs"]
+    },
+    {
+      "name": "Keg",
+      "group": "Containers",
+      "type": "Keg",
+      "art": "0xE7F",
+      "skill": [57.8, 82.8],
+      "checked": "wood viewer",
+      "plain": true,
+      "materials": ["3 Barrel Staves", "1 Barrel Hoops", "1 Barrel Lids"]
+    },
+    {
+      "name": "Shepherd's crook",
+      "group": "Weapons and Armor",
+      "type": "ShepherdsCrook",
+      "art": "0xE81",
+      "skill": [78.9, 103.9],
+      "materials": ["7 Boards or Logs"]
+    },
+    {
+      "name": "Quarter staff",
+      "group": "Weapons and Armor",
+      "type": "QuarterStaff",
+      "art": "0xE89",
+      "skill": [73.6, 98.6],
+      "materials": ["6 Boards or Logs"]
+    },
+    {
+      "name": "Gnarled staff",
+      "group": "Weapons and Armor",
+      "type": "GnarledStaff",
+      "art": "0x13F8",
+      "skill": [78.9, 103.9],
+      "materials": ["7 Boards or Logs"]
+    },
+    {
+      "name": "Wooden shield",
+      "group": "Weapons and Armor",
+      "type": "WoodenShield",
+      "art": "0x1B7A",
+      "skill": [52.6, 77.6],
+      "materials": ["9 Boards or Logs"]
+    },
+    {
+      "name": "Fishing pole",
+      "group": "Weapons and Armor",
+      "type": "FishingPole",
+      "art": "0xDC0",
+      "skill": [68.4, 93.4],
+      "materials": ["5 Boards or Logs", "5 Cloth"]
+    },
+    {
+      "name": "Lap harp",
+      "group": "Instruments",
+      "type": "LapHarp",
+      "art": "0xEB2",
+      "skill": [63.1, 88.1],
+      "materials": ["20 Boards or Logs", "10 Cloth"]
+    },
+    {
+      "name": "Standing harp",
+      "group": "Instruments",
+      "type": "Harp",
+      "art": "0xEB1",
+      "skill": [78.9, 103.9],
+      "materials": ["35 Boards or Logs", "15 Cloth"]
+    },
+    {
+      "name": "Drum",
+      "group": "Instruments",
+      "type": "Drums",
+      "art": "0xE9C",
+      "skill": [57.8, 82.8],
+      "materials": ["20 Boards or Logs", "10 Cloth"]
+    },
+    {
+      "name": "Lute",
+      "group": "Instruments",
+      "type": "Lute",
+      "art": "0xEB3",
+      "skill": [68.4, 93.4],
+      "materials": ["25 Boards or Logs", "10 Cloth"]
+    },
+    {
+      "name": "Tambourine",
+      "group": "Instruments",
+      "type": "Tambourine",
+      "art": "0xE9D",
+      "skill": [57.8, 82.8],
+      "materials": ["15 Boards or Logs", "10 Cloth"]
+    },
+    {
+      "name": "Tambourine (tassel)",
+      "group": "Instruments",
+      "type": "TambourineTassel",
+      "art": "0xE9E",
+      "skill": [57.8, 82.8],
+      "materials": ["15 Boards or Logs", "15 Cloth"]
+    },
+    {
+      "name": "Small bed (south)",
+      "group": "Misc. Add-Ons",
+      "type": "SmallBedSouthDeed",
+      "parts": [
+        [0, 0, "0xA63"],
+        [0, 1, "0xA5C"]
+      ],
+      "plain": true,
+      "skill": [94.7, 119.8],
+      "checked": "wood viewer",
+      "materials": ["100 Boards or Logs", "100 Cloth"]
+    },
+    {
+      "name": "Small bed (east)",
+      "group": "Misc. Add-Ons",
+      "type": "SmallBedEastDeed",
+      "parts": [
+        [0, 0, "0xA5D"],
+        [1, 0, "0xA62"]
+      ],
+      "plain": true,
+      "skill": [94.7, 119.8],
+      "materials": ["100 Boards or Logs", "100 Cloth"]
+    },
+    {
+      "name": "Large bed (south)",
+      "group": "Misc. Add-Ons",
+      "type": "LargeBedSouthDeed",
+      "parts": [
+        [0, 0, "0xA83"],
+        [0, 1, "0xA7F"],
+        [1, 0, "0xA82"],
+        [1, 1, "0xA7E"]
+      ],
+      "plain": true,
+      "skill": [94.7, 119.8],
+      "checked": "wood viewer",
+      "materials": ["150 Boards or Logs", "150 Cloth"]
+    },
+    {
+      "name": "Large bed (east)",
+      "group": "Misc. Add-Ons",
+      "type": "LargeBedEastDeed",
+      "parts": [
+        [0, 0, "0xA7D"],
+        [0, 1, "0xA7C"],
+        [1, 0, "0xA79"],
+        [1, 1, "0xA78"]
+      ],
+      "plain": true,
+      "skill": [94.7, 119.8],
+      "materials": ["150 Boards or Logs", "150 Cloth"]
+    },
+    {
+      "name": "Dartboard (south)",
+      "group": "Misc. Add-Ons",
+      "type": "DartBoardSouthDeed",
+      "plain": true,
+      "skill": [15.7, 40.7],
+      "parts": [
+        [0, 0, "0x1E2E", 50]
+      ],
+      "checked": "wood viewer",
+      "materials": ["5 Boards or Logs"]
+    },
+    {
+      "name": "Dartboard (east)",
+      "group": "Misc. Add-Ons",
+      "type": "DartBoardEastDeed",
+      "plain": true,
+      "skill": [15.7, 40.7],
+      "parts": [
+        [0, 0, "0x1E2F"]
+      ],
+      "materials": ["5 Boards or Logs"]
+    },
+    {
+      "name": "Ballot box",
+      "group": "Misc. Add-Ons",
+      "type": "BallotBoxDeed",
+      "parts": [
+        [0, 0, "0x9A8"]
+      ],
+      "plain": true,
+      "skill": [47.3, 72.3],
+      "materials": ["5 Boards or Logs"]
+    },
+    {
+      "name": "Pentagram",
+      "group": "Misc. Add-Ons",
+      "type": "PentagramDeed",
+      "parts": [
+        [-1, -1, "0xFE7"],
+        [0, -1, "0xFE8"],
+        [1, -1, "0xFEB"],
+        [-1, 0, "0xFE6"],
+        [0, 0, "0xFEA"],
+        [1, 0, "0xFEE"],
+        [-1, 1, "0xFE9"],
+        [0, 1, "0xFEC"],
+        [1, 1, "0xFED"]
+      ],
+      "plain": true,
+      "skill": [100, 125],
+      "materials": ["100 Boards or Logs", "40 Ingots"]
+    },
+    {
+      "name": "Abbatoir",
+      "group": "Misc. Add-Ons",
+      "type": "AbbatoirDeed",
+      "parts": [
+        [-1, -1, "0x120E"],
+        [0, -1, "0x120F"],
+        [1, -1, "0x1210"],
+        [-1, 0, "0x1215"],
+        [0, 0, "0x1216"],
+        [1, 0, "0x1211"],
+        [-1, 1, "0x1214"],
+        [0, 1, "0x1213"],
+        [1, 1, "0x1212"]
+      ],
+      "plain": true,
+      "skill": [100, 125],
+      "materials": ["100 Boards or Logs", "40 Ingots"]
+    },
+    {
+      "name": "Small forge",
+      "group": "Blacksmithy",
+      "type": "SmallForgeDeed",
+      "parts": [
+        [0, 0, "0xFB1"]
+      ],
+      "plain": true,
+      "skill": [73.6, 98.6],
+      "materials": ["5 Boards or Logs", "75 Ingots"]
+    },
+    {
+      "name": "Large forge (east)",
+      "group": "Blacksmithy",
+      "type": "LargeForgeEastDeed",
+      "parts": [
+        [0, 0, "0x1986"],
+        [0, 1, "0x198A"],
+        [0, 2, "0x1996"],
+        [0, 3, "0x1992"]
+      ],
+      "plain": true,
+      "skill": [78.9, 103.9],
+      "materials": ["5 Boards or Logs", "100 Ingots"]
+    },
+    {
+      "name": "Large forge (south)",
+      "group": "Blacksmithy",
+      "type": "LargeForgeSouthDeed",
+      "parts": [
+        [0, 0, "0x197A"],
+        [1, 0, "0x197E"],
+        [2, 0, "0x19A2"],
+        [3, 0, "0x199E"]
+      ],
+      "plain": true,
+      "skill": [78.9, 103.9],
+      "materials": ["5 Boards or Logs", "100 Ingots"]
+    },
+    {
+      "name": "Anvil (east)",
+      "group": "Blacksmithy",
+      "type": "AnvilEastDeed",
+      "parts": [
+        [0, 0, "0xFAF"]
+      ],
+      "plain": true,
+      "skill": [73.6, 98.6],
+      "materials": ["5 Boards or Logs", "150 Ingots"]
+    },
+    {
+      "name": "Anvil (south)",
+      "group": "Blacksmithy",
+      "type": "AnvilSouthDeed",
+      "parts": [
+        [0, 0, "0xFB0"]
+      ],
+      "plain": true,
+      "skill": [73.6, 98.6],
+      "materials": ["5 Boards or Logs", "150 Ingots"]
+    },
+    {
+      "name": "Training dummy (east)",
+      "group": "Training",
+      "type": "TrainingDummyEastDeed",
+      "parts": [
+        [0, 0, "0x1074"]
+      ],
+      "plain": true,
+      "skill": [68.4, 93.4],
+      "materials": ["55 Boards or Logs", "60 Cloth"]
+    },
+    {
+      "name": "Training dummy (south)",
+      "group": "Training",
+      "type": "TrainingDummySouthDeed",
+      "parts": [
+        [0, 0, "0x1070"]
+      ],
+      "plain": true,
+      "skill": [68.4, 93.4],
+      "materials": ["55 Boards or Logs", "60 Cloth"]
+    },
+    {
+      "name": "Pickpocket dip (east)",
+      "group": "Training",
+      "type": "PickpocketDipEastDeed",
+      "parts": [
+        [0, 0, "0x1EC3"]
+      ],
+      "plain": true,
+      "skill": [73.6, 98.6],
+      "materials": ["65 Boards or Logs", "60 Cloth"]
+    },
+    {
+      "name": "Pickpocket dip (south)",
+      "group": "Training",
+      "type": "PickpocketDipSouthDeed",
+      "parts": [
+        [0, 0, "0x1EC0"]
+      ],
+      "plain": true,
+      "skill": [73.6, 98.6],
+      "materials": ["65 Boards or Logs", "60 Cloth"]
+    },
+    {
+      "name": "Dressform (front)",
+      "group": "Tailoring and Cooking",
+      "type": "Dressform",
+      "art": "0xEC6",
+      "skill": [63.1, 88.1],
+      "materials": ["25 Boards or Logs", "10 Cloth"]
+    },
+    {
+      "name": "Spinning wheel (east)",
+      "group": "Tailoring and Cooking",
+      "type": "SpinningwheelEastDeed",
+      "parts": [
+        [0, 0, "0x1019"]
+      ],
+      "plain": true,
+      "skill": [73.6, 98.6],
+      "materials": ["75 Boards or Logs", "25 Cloth"]
+    },
+    {
+      "name": "Spinning wheel (south)",
+      "group": "Tailoring and Cooking",
+      "type": "SpinningwheelSouthDeed",
+      "parts": [
+        [0, 0, "0x1015"]
+      ],
+      "plain": true,
+      "skill": [73.6, 98.6],
+      "materials": ["75 Boards or Logs", "25 Cloth"]
+    },
+    {
+      "name": "Loom (east)",
+      "group": "Tailoring and Cooking",
+      "type": "LoomEastDeed",
+      "parts": [
+        [0, 0, "0x1060"],
+        [0, 1, "0x105F"]
+      ],
+      "plain": true,
+      "skill": [84.2, 109.2],
+      "materials": ["85 Boards or Logs", "25 Cloth"]
+    },
+    {
+      "name": "Loom (south)",
+      "group": "Tailoring and Cooking",
+      "type": "LoomSouthDeed",
+      "parts": [
+        [0, 0, "0x1061"],
+        [1, 0, "0x1062"]
+      ],
+      "plain": true,
+      "skill": [84.2, 109.2],
+      "materials": ["85 Boards or Logs", "25 Cloth"]
+    },
+    {
+      "name": "Stone oven (east)",
+      "group": "Cooking",
+      "type": "StoneOvenEastDeed",
+      "parts": [
+        [0, 0, "0x92C"],
+        [0, 1, "0x92B"]
+      ],
+      "plain": true,
+      "skill": [68.4, 93.4],
+      "materials": ["85 Boards or Logs", "125 Ingots"]
+    },
+    {
+      "name": "Stone oven (south)",
+      "group": "Cooking",
+      "type": "StoneOvenSouthDeed",
+      "parts": [
+        [-1, 0, "0x931"],
+        [0, 0, "0x930"]
+      ],
+      "plain": true,
+      "skill": [68.4, 93.4],
+      "materials": ["85 Boards or Logs", "125 Ingots"]
+    },
+    {
+      "name": "Flour mill (east)",
+      "group": "Cooking",
+      "type": "FlourMillEastDeed",
+      "parts": [
+        [-1, 0, "0x1920"],
+        [0, 0, "0x1922"],
+        [1, 0, "0x1924"]
+      ],
+      "plain": true,
+      "skill": [94.7, 119.7],
+      "materials": ["100 Boards or Logs", "50 Ingots"]
+    },
+    {
+      "name": "Flour mill (south)",
+      "group": "Cooking",
+      "type": "FlourMillSouthDeed",
+      "parts": [
+        [0, -1, "0x192C"],
+        [0, 0, "0x192E"],
+        [0, 1, "0x1930"]
+      ],
+      "plain": true,
+      "skill": [94.7, 119.7],
+      "materials": ["100 Boards or Logs", "50 Ingots"]
+    },
+    {
+      "name": "Water trough (east)",
+      "group": "Cooking",
+      "type": "WaterTroughEastDeed",
+      "parts": [
+        [0, 0, "0xB41"],
+        [0, 1, "0xB42"]
+      ],
+      "plain": true,
+      "skill": [94.7, 119.7],
+      "materials": ["150 Boards or Logs"]
+    },
+    {
+      "name": "Water trough (south)",
+      "group": "Cooking",
+      "type": "WaterTroughSouthDeed",
+      "parts": [
+        [0, 0, "0xB43"],
+        [1, 0, "0xB44"]
+      ],
+      "plain": true,
+      "skill": [94.7, 119.7],
+      "materials": ["150 Boards or Logs"]
+    },
+    {
+      "name": "Counter",
+      "group": "Added on In Mani Ylem",
+      "checked": "wood viewer",
+      "shard": "added",
+      "art": "0xB40",
+      "materials": ["14 boards"]
+    },
+    {
+      "name": "Full bookcase",
+      "group": "Added on In Mani Ylem",
+      "checked": "wood viewer",
+      "shard": "added",
+      "art": "0xA97",
+      "materials": ["25 boards + 10 books"]
+    },
+    {
+      "name": "Chest of drawers",
+      "group": "Added on In Mani Ylem",
+      "checked": "wood viewer",
+      "shard": "added",
+      "art": "0xA2C",
+      "materials": ["25 boards"]
+    },
+    {
+      "name": "Red chest of drawers",
+      "group": "Added on In Mani Ylem",
+      "checked": "wood viewer",
+      "shard": "added",
+      "art": "0xA30",
+      "materials": ["25 boards"]
+    },
+    {
+      "name": "Barrel",
+      "group": "Added on In Mani Ylem",
+      "checked": "wood viewer",
+      "shard": "added",
+      "art": "0xE77",
+      "plain": true,
+      "materials": ["9 staves, 2 hoops, 1 lid (49 boards)"]
+    },
+    {
+      "name": "Vanity",
+      "group": "Added on In Mani Ylem",
+      "checked": "wood viewer",
+      "shard": "added",
+      "parts": [
+        [0, 0, "0xA3D"],
+        [1, 0, "0xA3C"]
+      ],
+      "plain": true,
+      "materials": ["200 boards · deed · art guessed"]
+    }
+  ],
+  "hues": "woods"
+}

@@ -21,8 +21,9 @@ export default defineContentConfig({
   collections: {
     content: defineCollection({
       type: "page",
-      // content/map/ holds the map's markers and popup pages, which are not wiki pages.
-      source: { include: "**", exclude: ["map/**"] },
+      // content/map/ holds the map's markers and popup pages, and content/data/ the data for
+      // components such as the crafting tables; neither are wiki pages.
+      source: { include: "**", exclude: ["map/**", "data/**"] },
       schema: z.object({
         // 'needs-review' = imported from the legacy (2007) wiki and possibly out of date.
         // Remove the field (or set to 'current') once a page has been verified.
@@ -95,6 +96,37 @@ export default defineContentConfig({
           y: z.number(),
           // Lowest zoom it shows at: lower for big areas, which can be named from further out.
           zoom: z.number().optional(),
+        })),
+      }),
+    }),
+
+    // What each crafting skill can make, for its page's ::craft-table (components/content/CraftTable.vue):
+    // one JSON file per skill in content/data/crafting/, such as tinkering.json. After adding an item or
+    // changing its art or a colour's hue, run `npm run uo -- crafting` to export the art and the colours.
+    crafting: defineCollection({
+      type: "data",
+      source: "data/crafting/*.json",
+      schema: z.object({
+        // The craft skill's name, as the skill column is labelled ("Tinkering").
+        craft: z.string(),
+        // What the colour picker is called ("Metal", "Wood"). Also its key in the address (?metal=).
+        picker: z.string().optional(),
+        // The materials the picker offers, first = the default. hue is the hue number in game
+        // (0 = none); skill, if known, is the craft skill needed to work that material.
+        colors: z.array(z.object({ name: z.string(), hue: z.number(), skill: value.optional() })).optional(),
+        items: z.array(z.object({
+          name: z.string(),
+          // The craft menu's section, such as Tools. Also the filter's choices.
+          category: z.string(),
+          // Item ID in the client, in decimal. Leave out for things with no item of their own.
+          art: z.number().optional(),
+          // Lowest skill that can make it: a number, or text when unsure ("?").
+          skill: value,
+          materials: z.string(),
+          // Takes the colour of the material it is made from (the picker's choice).
+          colored: z.boolean().optional(),
+          // Text, or a list of points shown as bullets.
+          notes: z.union([z.string(), z.array(z.string())]).optional(),
         })),
       }),
     }),

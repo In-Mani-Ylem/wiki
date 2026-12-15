@@ -1,0 +1,25 @@
+{
+  "note": "The items table on the Bowcraft/Fletching page (components/content/CraftTable.vue). Edit freely. skill is the lowest skill that can make the item. colored: true means the item takes the colour of the wood it is made from (the wood picked beside the table). A wood can also have a skill, the Bowcraft/Fletching needed to work it, which then shows in the picker. notes is text, or a list of texts in square brackets to show as bullet points. art is the item ID in the client (decimal); after adding or changing one, or a wood's hue, run npm run uo -- crafting.",
+  "craft": "Bowcraft/Fletching",
+  "picker": "Wood",
+  "colors": [
+    {"name": "Ordinary", "hue": 0},
+    {"name": "Cedar", "hue": 2013},
+    {"name": "Oak", "hue": 1822},
+    {"name": "Jungle", "hue": 1617},
+    {"name": "Cypress", "hue": 1438},
+    {"name": "Walnut", "hue": 2312},
+    {"name": "Reaper", "hue": 1903},
+    {"name": "Yew", "hue": 2307},
+    {"name": "Silver", "hue": 1072}
+  ],
+  "items": [
+    {"name": "Kindling", "category": "Materials", "art": 3553, "skill": 0, "materials": "1 log", "notes": ""},
+    {"name": "Shaft", "category": "Materials", "art": 7124, "skill": 0, "materials": "1 log", "notes": "Uses the whole pile of logs at once."},
+    {"name": "Arrow", "category": "Ammunition", "art": 3903, "skill": 0, "materials": "1 shaft, 1 feather", "notes": "Uses the whole pile at once."},
+    {"name": "Crossbow bolt", "category": "Ammunition", "art": 7163, "skill": 0, "materials": "1 shaft, 1 feather", "notes": "Uses the whole pile at once."},
+    {"name": "Bow", "category": "Weapons", "art": 5042, "skill": 30, "materials": "7 logs", "colored": true, "notes": ""},
+    {"name": "Crossbow", "category": "Weapons", "art": 3920, "skill": 60, "materials": "7 logs", "colored": true, "notes": ""},
+    {"name": "Heavy crossbow", "category": "Weapons", "art": 5117, "skill": 80, "materials": "10 logs", "colored": true, "notes": ""}
+  ]
+}

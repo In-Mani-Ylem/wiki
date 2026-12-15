@@ -1,0 +1,16 @@
+{
+  "ores": {
+    "note": "RunUO's default ore hues (Scripts/Misc/ResourceInfo.cs). Not yet checked against In Mani Ylem.",
+    "hues": {
+      "iron": 0,
+      "dull copper": 2419,
+      "shadow iron": 2406,
+      "copper": 2413,
+      "bronze": 2418,
+      "gold": 2213,
+      "agapite": 2425,
+      "verite": 2207,
+      "valorite": 2219
+    }
+  }
+}
