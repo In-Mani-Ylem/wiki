@@ -38,7 +38,6 @@
     {"name": "Body sash", "category": "Miscellaneous", "art": 5441, "skill": 4.1, "materials": "4 cloth", "notes": ""},
     {"name": "Half apron", "category": "Miscellaneous", "art": 5435, "skill": 20.7, "materials": "6 cloth", "notes": ""},
     {"name": "Full apron", "category": "Miscellaneous", "art": 5437, "skill": 29, "materials": "10 cloth", "notes": ""},
-    {"name": "Oil cloth", "category": "Miscellaneous", "art": 5981, "skill": 74.6, "materials": "1 cloth", "notes": ""},
     {"name": "Carpet (add-on deed)", "category": "Miscellaneous", "skill": 105, "materials": "100 spools of thread", "notes": ["Added on IMY", "Also a reward from tailoring BODs"]},
     {"name": "Sandals", "category": "Footwear", "art": 5901, "skill": 12.4, "materials": "4 leather or hides", "colored": true, "notes": ""},
     {"name": "Shoes", "category": "Footwear", "art": 5903, "skill": 16.5, "materials": "6 leather or hides", "colored": true, "notes": ""},
