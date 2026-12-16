@@ -15,11 +15,11 @@
   ],
   "items": [
     {"name": "Kindling", "category": "Materials", "art": 3553, "skill": 0, "materials": "1 log", "notes": ""},
-    {"name": "Shaft", "category": "Materials", "art": 7124, "skill": 0, "materials": "1 log", "notes": "Uses the whole pile of logs/boards at once."},
+    {"name": "Shaft", "category": "Materials", "art": 7124, "skill": 0, "materials": "1 log", "notes": "Uses uses all available logs/boards at once."},
     {"name": "Arrow", "category": "Ammunition", "art": 3903, "skill": 0, "materials": "1 shaft, 1 feather", "notes": "Uses all available feathers+shafts at once."},
     {"name": "Crossbow bolt", "category": "Ammunition", "art": 7163, "skill": 0, "materials": "1 shaft, 1 feather", "notes": "Uses all available feathers+shafts at once"},
-    {"name": "Bow", "category": "Weapons", "art": 5042, "skill": 30, "materials": "7 logs", "colored": true, "notes": ""},
-    {"name": "Crossbow", "category": "Weapons", "art": 3920, "skill": 60, "materials": "7 logs", "colored": true, "notes": ""},
-    {"name": "Heavy crossbow", "category": "Weapons", "art": 5117, "skill": 80, "materials": "10 logs", "colored": true, "notes": ""}
+    {"name": "Bow", "category": "Weapons", "art": 5042, "skill": 30, "materials": "7 logs", "colored": true, "notes": "12 range"},
+    {"name": "Crossbow", "category": "Weapons", "art": 3920, "skill": 60, "materials": "7 logs", "colored": true, "notes": ["10 range", "+damage", "slightly slower attack speed"] },
+    {"name": "Heavy crossbow", "category": "Weapons", "art": 5117, "skill": 80, "materials": "10 logs", "colored": true, "notes": ["8 range", "++damage", "even slower attack speed"]}
   ]
 }

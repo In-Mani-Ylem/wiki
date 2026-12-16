@@ -120,8 +120,13 @@ export default defineContentConfig({
           category: z.string(),
           // Item ID in the client, in decimal. Leave out for things with no item of their own.
           art: z.number().optional(),
+          // For a piece made of several tiles, such as a bed, in place of art: each tile as
+          // [x, y, item ID] or [x, y, item ID, pixels down], placed as in game.
+          parts: z.array(z.array(z.number())).optional(),
           // Lowest skill that can make it: a number, or text when unsure ("?").
           skill: value,
+          // Other skills it needs as well, by name, such as { "Tailoring": 65 }.
+          requires: z.record(z.string(), value).optional(),
           materials: z.string(),
           // Takes the colour of the material it is made from (the picker's choice).
           colored: z.boolean().optional(),

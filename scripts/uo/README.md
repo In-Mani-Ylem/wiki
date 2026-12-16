@@ -68,13 +68,15 @@ Images are the raw art, as UOFiddler exports it. `--lit` brightens them the way 
 
 ## Crafting tables on the wiki
 
-A skill's page can show everything the skill makes in one table, with a colour picker (metals for Tinkering, woods for Bowcraft/Fletching) that recolours the items in the browser, as the wood viewer does. Write `::craft-table{set="tinkering"}` and `::` in the page. The items are in `content/data/crafting/<set>.json`: each has a name, category, art ID, the lowest skill that makes it, materials, notes, and `colored: true` if it takes the colour of its material. The file's `picker` names the picker ("Metal") and `colors` lists its materials, each with a hue and, if known, the skill to work it.
+A skill's page can show everything the skill makes in one table, with a colour picker (metals for Tinkering and Blacksmithing, woods for Bowcraft/Fletching and Carpentry, leathers for Tailoring) that recolours the items in the browser, as the wood viewer does. Write `::craft-table{set="tinkering"}` and `::` in the page. The items are in `content/data/crafting/<set>.json`: each has a name, category, art ID, the lowest skill that makes it, materials, notes, and `colored: true` if it takes the colour of its material. The file's `picker` names the picker ("Metal") and `colors` lists its materials, each with a hue and, if known, the skill to work it.
 
 After adding an item, changing an item's art, or changing a colour's hue, run:
 
 ```sh
 npm run uo -- crafting
 ```
+
+A piece made of several tiles, such as a bed, has `"parts"` in place of `"art"`: each tile as `[x, y, item ID]`, laid out as in the Manifests section below. Its picture is saved as `<x>.<y>.<id>_<x>.<y>.<id>….png`.
 
 It writes each item's plain art to `public/images/items/<item ID>.png`, and the pickers' colours and the art sizes to `app/data/item-art.json`, and removes pictures no item uses any more. Editing names, skills, materials or notes needs no export.
 

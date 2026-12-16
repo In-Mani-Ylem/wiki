@@ -68,3 +68,12 @@ Colored metals, or rare metals, are non-metal ingots that are made from special 
 | Verite      | 95         |
 | Valorite    | 100        |
 Note that when working with rare metals, your ability is determined by your real skill value specifically.
+
+## What you can make
+
+Every weapon, shield and piece of armor takes the colour of the metal it is made from. Pick a metal beside the table to see each one in it.
+
+::craft-table{set="blacksmithing"}
+::
+
+The list is kept in [`content/data/crafting/blacksmithing.json`](https://github.com/In-Mani-Ylem/wiki/edit/main/content/data/crafting/blacksmithing.json). Edit it there to correct an item or add a note.

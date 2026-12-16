@@ -3,10 +3,10 @@
 // recolours every item that takes its material's colour. Used in a skill's page as
 // ::craft-table{set="tinkering"}.
 // The items are in content/data/crafting/<set>.json. The pictures are the plain art
-// (public/images/items/<item ID>.png), coloured in the browser the way the client does it, from
+// (public/images/items/<key>.png: the item ID, or the tiles of a piece made of several), coloured in the browser the way the client does it, from
 // the hue tables in app/data/item-art.json; `npm run uo -- crafting` makes both.
-// The picked colour and category are kept in the address (?metal=, ?wood=: the picker's name, and
-// ?category=), so a view can be linked to.
+// The picked colour, category and sort are kept in the address (?metal=, ?wood=: the picker's
+// name, ?category= and ?sort=), so a view can be linked to.
 
 import { joinURL } from 'ufo'
 import itemArt from '~/data/item-art.json'
@@ -44,7 +44,49 @@ function setQuery(key: string, value: string | null) {
 const pickColor = (name: string) => setQuery(colorKey.value, name === colors.value[0]?.name ? null : slug(name))
 const pickCategory = (name: string | null) => setQuery('category', name && slug(name))
 
-const shown = computed(() => items.value.filter(i => !category.value || i.category === category.value))
+// The name an item's picture is saved under (pieceKey in scripts/uo/crafting.ts).
+const keyOf = (item: { art?: number, parts?: number[][] }) =>
+  item.parts ? item.parts.map(p => p.join('.')).join('_') : item.art === undefined ? undefined : String(item.art)
+const artOf = (item: { art?: number, parts?: number[][] }) => {
+  const key = keyOf(item)
+  return key === undefined ? undefined : ART[key]
+}
+
+// ── Sorting by item name or skill ───────────────────────────────────
+// ?sort=name or ?sort=skill, with a leading - for the reverse; none keeps the craft menu's order.
+type SortKey = 'name' | 'skill'
+const sort = computed(() => {
+  const m = query('sort').match(/^(-?)(name|skill)$/)
+  return m ? { key: m[2] as SortKey, desc: m[1] === '-' } : null
+})
+// Each click goes from the menu's order to A–Z (lowest first), Z–A (highest first), and back.
+function sortBy(key: SortKey) {
+  const s = sort.value
+  setQuery('sort', s?.key !== key ? key : s.desc ? null : `-${key}`)
+}
+const ariaSort = (key: SortKey) => (sort.value?.key !== key ? 'none' : sort.value.desc ? 'descending' : 'ascending')
+const sortIcon = (key: SortKey) => (sort.value?.key !== key ? 'i-lucide-arrow-up-down' : sort.value.desc ? 'i-lucide-arrow-down' : 'i-lucide-arrow-up')
+
+// A skill as a number to sort by: below 0 counts as 0, text such as "80?" as its number, and
+// unknown ("?") as undefined, which always sorts last.
+function skillValue(s: number | string): number | undefined {
+  const n = typeof s === 'number' ? s : Number.parseFloat(s)
+  return Number.isNaN(n) ? undefined : Math.max(0, n)
+}
+
+const shown = computed(() => {
+  const list = items.value.filter(i => !category.value || i.category === category.value)
+  const s = sort.value
+  if (!s) return list
+  const dir = s.desc ? -1 : 1
+  // toSorted is stable, so items that tie keep the menu's order.
+  return list.toSorted((a, b) => {
+    if (s.key === 'name') return dir * a.name.localeCompare(b.name, 'en', { sensitivity: 'base', numeric: true })
+    const x = skillValue(a.skill), y = skillValue(b.skill)
+    if (x === undefined || y === undefined) return (x === undefined ? 1 : 0) - (y === undefined ? 1 : 0)
+    return dir * (x - y)
+  })
+})
 const coloured = computed(() => shown.value.filter(i => i.colored).length)
 
 // A material's swatch: its hue at brightness 21, as the wood viewer shows woods.
@@ -53,23 +95,22 @@ function swatch(hue: number) {
   return c ? `rgb(${c[0]}, ${c[1]}, ${c[2]})` : 'rgb(150, 150, 150)'
 }
 
-// Pictures are drawn at 1.5 times the art's size, smaller for tall pieces.
-const size = (id: number) => {
-  const a = ART[id]!
-  const scale = Math.min(1.5, 120 / a.h)
+// Pictures are drawn at 1.5 times the art's size, smaller for tall or wide pieces.
+const size = (a: ArtInfo) => {
+  const scale = Math.min(1.5, 120 / a.h, 160 / a.w)
   return { width: `${Math.round(a.w * scale)}px`, height: `${Math.round(a.h * scale)}px` }
 }
 
 // ── Drawing ─────────────────────────────────────────────────────────
 const { app } = useRuntimeConfig()
-const base = new Map<number, ImageData>()
+const base = new Map<string, ImageData>()
 const drawn = new Map<string, ImageData>()
 const loaded = ref(false)
 const failed = ref(false)
 
 async function loadArt() {
-  const ids = [...new Set(items.value.map(i => i.art).filter((id): id is number => id !== undefined))]
-  await Promise.all(ids.map(id => new Promise<void>((resolve, reject) => {
+  const keys = [...new Set(items.value.map(keyOf).filter((k): k is string => k !== undefined))]
+  await Promise.all(keys.map(id => new Promise<void>((resolve, reject) => {
     const img = new Image()
     img.onload = () => {
       const c = document.createElement('canvas')
@@ -87,7 +128,7 @@ async function loadArt() {
 
 // The art in a hue, as the client draws it: each pixel's red channel (0–31) picks a colour
 // from the hue. Partial-hue art only colours its grey pixels.
-function inHue(id: number, hue: number): ImageData {
+function inHue(id: string, hue: number): ImageData {
   const key = `${id}:${hue}`
   const cached = drawn.get(key)
   if (cached) return cached
@@ -122,8 +163,9 @@ function paint() {
   const hue = color.value?.hue ?? 0
   for (const [index, c] of canvases) {
     const item = items.value[index]
-    if (item?.art === undefined) continue
-    c.getContext('2d')!.putImageData(inHue(item.art, item.colored ? hue : 0), 0, 0)
+    const key = item && keyOf(item)
+    if (key === undefined || !base.has(key)) continue
+    c.getContext('2d')!.putImageData(inHue(key, item!.colored ? hue : 0), 0, 0)
   }
 }
 // Redraws when the colour changes, the art arrives, or the filter brings rows back.
@@ -247,17 +289,43 @@ const colorSkill = computed(() => {
               <th class="w-px px-2 py-2">
                 <span class="sr-only">Picture</span>
               </th>
-              <th class="px-2 py-2 font-semibold">
-                Item
+              <th
+                class="px-2 py-2 font-semibold"
+                :aria-sort="ariaSort('name')"
+              >
+                <button
+                  type="button"
+                  class="sort-button"
+                  @click="sortBy('name')"
+                >
+                  Item
+                  <UIcon
+                    :name="sortIcon('name')"
+                    class="size-3.5 shrink-0"
+                    :class="sort?.key === 'name' ? 'text-primary' : 'text-dimmed'"
+                  />
+                </button>
               </th>
               <th class="px-2 py-2 font-semibold">
                 Category
               </th>
               <th
                 class="px-2 py-2 text-center font-semibold"
-                :title="`Lowest ${craft} that can make it`"
+                :title="`Lowest ${craft} that can make it, and any other skill it needs as well`"
+                :aria-sort="ariaSort('skill')"
               >
-                Skill
+                <button
+                  type="button"
+                  class="sort-button mx-auto"
+                  @click="sortBy('skill')"
+                >
+                  Skill
+                  <UIcon
+                    :name="sortIcon('skill')"
+                    class="size-3.5 shrink-0"
+                    :class="sort?.key === 'skill' ? 'text-primary' : 'text-dimmed'"
+                  />
+                </button>
               </th>
               <th class="px-2 py-2 font-semibold">
                 Materials
@@ -275,11 +343,11 @@ const colorSkill = computed(() => {
             >
               <td class="px-2 py-1.5 text-center">
                 <canvas
-                  v-if="item.art !== undefined && ART[item.art]"
+                  v-if="artOf(item)"
                   :ref="keep(items.indexOf(item))"
-                  :width="ART[item.art]!.w"
-                  :height="ART[item.art]!.h"
-                  :style="size(item.art)"
+                  :width="artOf(item)!.w"
+                  :height="artOf(item)!.h"
+                  :style="size(artOf(item)!)"
                   class="pixel mx-auto block max-w-none"
                   role="img"
                   :aria-label="item.colored && color?.hue ? `${item.name} in ${color.name.toLowerCase()}` : item.name"
@@ -293,6 +361,13 @@ const colorSkill = computed(() => {
               </td>
               <td class="px-2 py-1.5 text-center tabular-nums">
                 {{ skillText(item.skill) }}
+                <span
+                  v-for="(min, name) in item.requires"
+                  :key="name"
+                  class="block whitespace-nowrap text-xs text-muted"
+                >
+                  + {{ skillText(min) }} {{ name }}
+                </span>
               </td>
               <td class="px-2 py-1.5">
                 {{ item.materials }}
@@ -373,8 +448,20 @@ const colorSkill = computed(() => {
   box-shadow: inset 0 0 0 1px rgb(0 0 0 / 0.5);
 }
 
+.sort-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-weight: inherit;
+  cursor: pointer;
+}
+.sort-button:hover {
+  color: var(--ui-text-highlighted);
+}
+
 .swatch:focus-visible,
-.color-row:focus-visible {
+.color-row:focus-visible,
+.sort-button:focus-visible {
   outline: 2px solid var(--ui-primary);
   outline-offset: 2px;
 }
