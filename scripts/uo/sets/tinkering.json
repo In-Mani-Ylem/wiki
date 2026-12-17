@@ -1,0 +1,747 @@
+{
+  "title": "Tinkering",
+  "source": "Generated from RunUO DefTinkering.cs (pre-AoS), then changed for In Mani Ylem (content/gameplay/crafting/new-craftable-items.md). Hues are RunUO's ore hues.",
+  "items": [
+    {
+      "name": "Ring",
+      "group": "Jewelry",
+      "type": "GoldRing",
+      "art": "0x108A",
+      "shard": "takes the ingot's colour",
+      "skill": [40, 90],
+      "materials": ["2 Ingots", "1 gem: star sapphire, emerald, sapphire, ruby, citrine, amethyst, tourmaline, amber or diamond"]
+    },
+    {
+      "name": "Necklace (silver)",
+      "group": "Jewelry",
+      "type": "SilverBeadNecklace",
+      "art": "0x1F05",
+      "shard": "takes the ingot's colour",
+      "skill": [40, 90],
+      "materials": ["2 Ingots", "1 gem: star sapphire, emerald, sapphire, ruby, citrine, amethyst, tourmaline, amber or diamond"]
+    },
+    {
+      "name": "Necklace (jewelled)",
+      "group": "Jewelry",
+      "type": "GoldNecklace",
+      "art": "0x1088",
+      "shard": "takes the ingot's colour",
+      "skill": [40, 90],
+      "materials": ["2 Ingots", "1 gem: star sapphire, emerald, sapphire, ruby, citrine, amethyst, tourmaline, amber or diamond"]
+    },
+    {
+      "name": "Earrings",
+      "group": "Jewelry",
+      "type": "GoldEarrings",
+      "art": "0x1087",
+      "shard": "takes the ingot's colour",
+      "skill": [40, 90],
+      "materials": ["2 Ingots", "1 gem: star sapphire, emerald, sapphire, ruby, citrine, amethyst, tourmaline, amber or diamond"]
+    },
+    {
+      "name": "Necklace (golden)",
+      "group": "Jewelry",
+      "type": "GoldBeadNecklace",
+      "art": "0x1089",
+      "shard": "takes the ingot's colour",
+      "skill": [40, 90],
+      "materials": ["2 Ingots", "1 gem: star sapphire, emerald, sapphire, ruby, citrine, amethyst, tourmaline, amber or diamond"]
+    },
+    {
+      "name": "Bracelet",
+      "group": "Jewelry",
+      "type": "GoldBracelet",
+      "art": "0x1086",
+      "shard": "takes the ingot's colour",
+      "skill": [40, 90],
+      "materials": ["2 Ingots", "1 gem: star sapphire, emerald, sapphire, ruby, citrine, amethyst, tourmaline, amber or diamond"]
+    },
+    {
+      "name": "Gold wedding band",
+      "group": "Jewelry",
+      "art": "0x108A",
+      "shard": "added; takes the ingot's colour, whatever its name",
+      "todo": "check skill and materials"
+    },
+    {
+      "name": "Silver wedding band",
+      "group": "Jewelry",
+      "art": "0x1F09",
+      "shard": "added; takes the ingot's colour, whatever its name",
+      "todo": "check skill and materials"
+    },
+    {
+      "name": "Jointing plane",
+      "group": "Wooden Items",
+      "type": "JointingPlane",
+      "art": "0x1030",
+      "plain": true,
+      "skill": [0, 50],
+      "materials": ["4 Boards or Logs"]
+    },
+    {
+      "name": "Moulding planes",
+      "group": "Wooden Items",
+      "type": "MouldingPlane",
+      "art": "0x102C",
+      "plain": true,
+      "skill": [0, 50],
+      "materials": ["4 Boards or Logs"]
+    },
+    {
+      "name": "Smoothing plane",
+      "group": "Wooden Items",
+      "type": "SmoothingPlane",
+      "art": "0x1032",
+      "plain": true,
+      "skill": [0, 50],
+      "materials": ["4 Boards or Logs"]
+    },
+    {
+      "name": "Clock frame",
+      "group": "Wooden Items",
+      "type": "ClockFrame",
+      "art": "0x104D",
+      "plain": true,
+      "skill": [0, 50],
+      "materials": ["6 Boards or Logs"]
+    },
+    {
+      "name": "Axle",
+      "group": "Wooden Items",
+      "type": "Axle",
+      "art": "0x105B",
+      "plain": true,
+      "skill": [-25, 25],
+      "materials": ["2 Boards or Logs"]
+    },
+    {
+      "name": "Rolling pin",
+      "group": "Wooden Items",
+      "type": "RollingPin",
+      "art": "0x1043",
+      "plain": true,
+      "skill": [0, 50],
+      "materials": ["5 Boards or Logs"]
+    },
+    {
+      "name": "Scissors",
+      "group": "Tools",
+      "type": "Scissors",
+      "art": "0xF9F",
+      "plain": true,
+      "skill": [5, 55],
+      "materials": ["2 Ingots"]
+    },
+    {
+      "name": "Mortar and pestle",
+      "group": "Tools",
+      "type": "MortarPestle",
+      "art": "0xE9B",
+      "plain": true,
+      "skill": [20, 70],
+      "materials": ["3 Ingots"]
+    },
+    {
+      "name": "Scorp",
+      "group": "Tools",
+      "type": "Scorp",
+      "art": "0x10E7",
+      "plain": true,
+      "skill": [30, 80],
+      "materials": ["2 Ingots"]
+    },
+    {
+      "name": "Tinker's tools",
+      "group": "Tools",
+      "type": "TinkerTools",
+      "art": "0x1EB8",
+      "plain": true,
+      "skill": [10, 60],
+      "materials": ["2 Ingots"]
+    },
+    {
+      "name": "Hatchet",
+      "group": "Tools",
+      "type": "Hatchet",
+      "art": "0xF43",
+      "shard": "takes the ingot's colour",
+      "skill": [30, 80],
+      "materials": ["4 Ingots"]
+    },
+    {
+      "name": "Draw knife",
+      "group": "Tools",
+      "type": "DrawKnife",
+      "art": "0x10E4",
+      "plain": true,
+      "skill": [30, 80],
+      "materials": ["2 Ingots"]
+    },
+    {
+      "name": "Sewing kit",
+      "group": "Tools",
+      "type": "SewingKit",
+      "art": "0xF9D",
+      "plain": true,
+      "skill": [10, 70],
+      "materials": ["2 Ingots"]
+    },
+    {
+      "name": "Saw",
+      "group": "Tools",
+      "type": "Saw",
+      "art": "0x1034",
+      "plain": true,
+      "skill": [30, 80],
+      "materials": ["4 Ingots"]
+    },
+    {
+      "name": "Dovetail saw",
+      "group": "Tools",
+      "type": "DovetailSaw",
+      "art": "0x1028",
+      "plain": true,
+      "skill": [30, 80],
+      "materials": ["4 Ingots"]
+    },
+    {
+      "name": "Froe",
+      "group": "Tools",
+      "type": "Froe",
+      "art": "0x10E5",
+      "plain": true,
+      "skill": [30, 80],
+      "materials": ["2 Ingots"]
+    },
+    {
+      "name": "Shovel",
+      "group": "Tools",
+      "type": "Shovel",
+      "art": "0xF3A",
+      "plain": true,
+      "skill": [40, 90],
+      "materials": ["4 Ingots"]
+    },
+    {
+      "name": "Hammer",
+      "group": "Tools",
+      "type": "Hammer",
+      "art": "0x102A",
+      "plain": true,
+      "skill": [30, 80],
+      "materials": ["1 Ingots"]
+    },
+    {
+      "name": "Tongs",
+      "group": "Tools",
+      "type": "Tongs",
+      "art": "0xFBB",
+      "plain": true,
+      "skill": [35, 85],
+      "materials": ["1 Ingots"]
+    },
+    {
+      "name": "Smith's hammer",
+      "group": "Tools",
+      "type": "SmithHammer",
+      "art": "0x13E3",
+      "plain": true,
+      "skill": [40, 90],
+      "materials": ["4 Ingots"]
+    },
+    {
+      "name": "Sledge hammer",
+      "group": "Tools",
+      "type": "SledgeHammer",
+      "art": "0xFB5",
+      "plain": true,
+      "skill": [40, 90],
+      "materials": ["4 Ingots"]
+    },
+    {
+      "name": "Inshave",
+      "group": "Tools",
+      "type": "Inshave",
+      "art": "0x10E6",
+      "plain": true,
+      "skill": [30, 80],
+      "materials": ["2 Ingots"]
+    },
+    {
+      "name": "Pickaxe",
+      "group": "Tools",
+      "type": "Pickaxe",
+      "art": "0xE86",
+      "shard": "takes the ingot's colour",
+      "skill": [40, 90],
+      "materials": ["4 Ingots"]
+    },
+    {
+      "name": "Lockpick",
+      "group": "Tools",
+      "type": "Lockpick",
+      "art": "0x14FC",
+      "plain": true,
+      "skill": [45, 95],
+      "materials": ["1 Ingots"]
+    },
+    {
+      "name": "Skillet",
+      "group": "Tools",
+      "type": "Skillet",
+      "art": "0x97F",
+      "plain": true,
+      "skill": [30, 80],
+      "materials": ["4 Ingots"]
+    },
+    {
+      "name": "Flour sifter",
+      "group": "Tools",
+      "type": "FlourSifter",
+      "art": "0x103E",
+      "plain": true,
+      "skill": [50, 100],
+      "materials": ["3 Ingots"]
+    },
+    {
+      "name": "Fletcher's tools",
+      "group": "Tools",
+      "type": "FletcherTools",
+      "art": "0x1022",
+      "plain": true,
+      "skill": [35, 85],
+      "materials": ["3 Ingots"]
+    },
+    {
+      "name": "Mapmaker's pen",
+      "group": "Tools",
+      "type": "MapmakersPen",
+      "art": "0xFBF",
+      "plain": true,
+      "skill": [25, 75],
+      "materials": ["1 Ingots"]
+    },
+    {
+      "name": "Scribe's pen",
+      "group": "Tools",
+      "type": "ScribesPen",
+      "art": "0xFBF",
+      "plain": true,
+      "skill": [25, 75],
+      "materials": ["1 Ingots"]
+    },
+    {
+      "name": "Gears",
+      "group": "Parts",
+      "type": "Gears",
+      "art": "0x1053",
+      "plain": true,
+      "skill": [5, 55],
+      "materials": ["2 Ingots"]
+    },
+    {
+      "name": "Clock parts",
+      "group": "Parts",
+      "type": "ClockParts",
+      "art": "0x104F",
+      "plain": true,
+      "skill": [25, 75],
+      "materials": ["1 Ingots"]
+    },
+    {
+      "name": "Barrel tap",
+      "group": "Parts",
+      "type": "BarrelTap",
+      "art": "0x1004",
+      "plain": true,
+      "skill": [35, 85],
+      "materials": ["2 Ingots"]
+    },
+    {
+      "name": "Springs",
+      "group": "Parts",
+      "type": "Springs",
+      "art": "0x105D",
+      "plain": true,
+      "skill": [5, 55],
+      "materials": ["2 Ingots"]
+    },
+    {
+      "name": "Sextant parts",
+      "group": "Parts",
+      "type": "SextantParts",
+      "art": "0x1059",
+      "plain": true,
+      "skill": [30, 80],
+      "materials": ["4 Ingots"]
+    },
+    {
+      "name": "Barrel hoops",
+      "group": "Parts",
+      "type": "BarrelHoops",
+      "art": "0x1DB7",
+      "plain": true,
+      "skill": [-15, 35],
+      "materials": ["5 Ingots"]
+    },
+    {
+      "name": "Hinge",
+      "group": "Parts",
+      "type": "Hinge",
+      "art": "0x1055",
+      "plain": true,
+      "skill": [5, 55],
+      "materials": ["2 Ingots"]
+    },
+    {
+      "name": "Bola balls",
+      "group": "Parts",
+      "type": "BolaBall",
+      "art": "0xE73",
+      "plain": true,
+      "skill": [45, 95],
+      "materials": ["10 Ingots"]
+    },
+    {
+      "name": "Butcher knife",
+      "group": "Utensils",
+      "type": "ButcherKnife",
+      "art": "0x13F6",
+      "plain": true,
+      "skill": [25, 75],
+      "materials": ["2 Ingots"]
+    },
+    {
+      "name": "Spoon",
+      "group": "Utensils",
+      "type": "Spoon",
+      "art": "0x9F8",
+      "skill": [0, 50],
+      "shard": "one item that turns four ways, in place of left and right",
+      "materials": ["1 Ingots"]
+    },
+    {
+      "name": "Plate",
+      "group": "Utensils",
+      "type": "Plate",
+      "art": "0x9D7",
+      "skill": [0, 50],
+      "materials": ["2 Ingots"]
+    },
+    {
+      "name": "Fork",
+      "group": "Utensils",
+      "type": "Fork",
+      "art": "0x9F4",
+      "skill": [0, 50],
+      "shard": "one item that turns four ways, in place of left and right",
+      "materials": ["1 Ingots"]
+    },
+    {
+      "name": "Cleaver",
+      "group": "Utensils",
+      "type": "Cleaver",
+      "art": "0xEC3",
+      "plain": true,
+      "skill": [20, 70],
+      "materials": ["3 Ingots"]
+    },
+    {
+      "name": "Knife",
+      "group": "Utensils",
+      "type": "Knife",
+      "art": "0x9F6",
+      "skill": [0, 50],
+      "shard": "one item that turns four ways, in place of left and right",
+      "materials": ["1 Ingots"]
+    },
+    {
+      "name": "Goblet",
+      "group": "Utensils",
+      "type": "Goblet",
+      "art": "0x99A",
+      "skill": [10, 60],
+      "materials": ["2 Ingots"]
+    },
+    {
+      "name": "Pewter mug",
+      "group": "Utensils",
+      "type": "PewterMug",
+      "art": "0x1001",
+      "skill": [10, 60],
+      "materials": ["2 Ingots"]
+    },
+    {
+      "name": "Silverware",
+      "group": "Utensils",
+      "art": "0x9BD",
+      "shard": "added; fork, knife and spoon in one, turns four ways",
+      "todo": "check the art and whether it takes the ingot's colour"
+    },
+    {
+      "name": "Skull mug",
+      "group": "Utensils",
+      "art": "0xFFB",
+      "shard": "added; keeps its colour",
+      "todo": "check the menu section"
+    },
+    {
+      "name": "Skinning knife",
+      "group": "Utensils",
+      "type": "SkinningKnife",
+      "art": "0xEC4",
+      "plain": true,
+      "skill": [25, 75],
+      "materials": ["2 Ingots"]
+    },
+    {
+      "name": "Key ring",
+      "group": "Miscellaneous",
+      "type": "KeyRing",
+      "art": "0x1011",
+      "skill": [10, 60],
+      "materials": ["2 Ingots"]
+    },
+    {
+      "name": "Candelabra",
+      "group": "Miscellaneous",
+      "type": "Candelabra",
+      "art": "0xA27",
+      "skill": [55, 105],
+      "materials": ["4 Ingots"]
+    },
+    {
+      "name": "Candelabra stand",
+      "group": "Miscellaneous",
+      "type": "CandelabraStand",
+      "art": "0xA29",
+      "shard": "added; takes the ingot's colour",
+      "todo": "check skill and materials"
+    },
+    {
+      "name": "Large candle",
+      "group": "Miscellaneous",
+      "type": "CandleLarge",
+      "art": "0xA26",
+      "shard": "added; takes the ingot's colour",
+      "todo": "check skill and materials"
+    },
+    {
+      "name": "Scales",
+      "group": "Miscellaneous",
+      "type": "Scales",
+      "art": "0x1852",
+      "skill": [60, 110],
+      "materials": ["4 Ingots"]
+    },
+    {
+      "name": "Iron key",
+      "group": "Miscellaneous",
+      "type": "Key",
+      "art": "0x1010",
+      "skill": [20, 70],
+      "materials": ["3 Ingots"]
+    },
+    {
+      "name": "Globe",
+      "group": "Miscellaneous",
+      "type": "Globe",
+      "art": "0x1047",
+      "skill": [55, 105],
+      "materials": ["4 Ingots"]
+    },
+    {
+      "name": "Spyglass",
+      "group": "Miscellaneous",
+      "type": "Spyglass",
+      "art": "0x14F5",
+      "skill": [60, 110],
+      "materials": ["4 Ingots"]
+    },
+    {
+      "name": "Lantern",
+      "group": "Miscellaneous",
+      "type": "Lantern",
+      "art": "0xA25",
+      "skill": [30, 80],
+      "materials": ["2 Ingots"]
+    },
+    {
+      "name": "Heating stand",
+      "group": "Miscellaneous",
+      "type": "HeatingStand",
+      "art": "0x1849",
+      "skill": [60, 110],
+      "materials": ["4 Ingots"]
+    },
+    {
+      "name": "Wall sconce",
+      "group": "Miscellaneous",
+      "art": "0x9FB",
+      "plain": true,
+      "shard": "added",
+      "todo": "check the art, menu section and colour"
+    },
+    {
+      "name": "Wall torch",
+      "group": "Miscellaneous",
+      "art": "0xA05",
+      "plain": true,
+      "shard": "added",
+      "todo": "check the art, menu section and colour"
+    },
+    {
+      "name": "Axle with gears",
+      "group": "Assemblies",
+      "type": "AxleGears",
+      "art": "0x1051",
+      "plain": true,
+      "skill": [0, 0],
+      "materials": ["1 Axles", "1 Gears"]
+    },
+    {
+      "name": "Clock parts",
+      "group": "Assemblies",
+      "type": "ClockParts",
+      "art": "0x104F",
+      "plain": true,
+      "skill": [0, 0],
+      "materials": ["1 Axles with Gears", "1 Springs"]
+    },
+    {
+      "name": "Sextant parts",
+      "group": "Assemblies",
+      "type": "SextantParts",
+      "art": "0x1059",
+      "plain": true,
+      "skill": [0, 0],
+      "materials": ["1 Axles with Gears", "1 Hinges"]
+    },
+    {
+      "name": "Clock (right)",
+      "group": "Assemblies",
+      "type": "ClockRight",
+      "art": "0x104B",
+      "plain": true,
+      "skill": [0, 0],
+      "materials": ["1 Clock Frames", "1 Clock Parts"]
+    },
+    {
+      "name": "Clock (left)",
+      "group": "Assemblies",
+      "type": "ClockLeft",
+      "art": "0x104C",
+      "plain": true,
+      "skill": [0, 0],
+      "materials": ["1 Clock Frames", "1 Clock Parts"]
+    },
+    {
+      "name": "Sextant",
+      "group": "Assemblies",
+      "type": "Sextant",
+      "art": "0x1058",
+      "plain": true,
+      "skill": [0, 0],
+      "materials": ["1 Sextant Parts"]
+    },
+    {
+      "name": "Bola",
+      "group": "Assemblies",
+      "type": "Bola",
+      "art": "0x26AC",
+      "plain": true,
+      "skill": [60, 80],
+      "materials": ["4 Bola Balls", "3 Leather or Hides"]
+    },
+    {
+      "name": "Potion keg",
+      "group": "Assemblies",
+      "type": "PotionKeg",
+      "art": "0x1940",
+      "plain": true,
+      "skill": [75, 100],
+      "materials": ["1 Empty Kegs", "10 Empty Bottles", "1 Barrel Lids", "1 Keg Taps"]
+    },
+    {
+      "name": "Dart trap",
+      "group": "Traps",
+      "type": "DartTrapCraft",
+      "art": "0x1BFC",
+      "plain": true,
+      "skill": [30, 80],
+      "materials": ["1 Ingots", "1 Crossbow Bolts"],
+      "icon": "the craft menu's icon ([CraftItemID] in RunUO); the trap goes on a container"
+    },
+    {
+      "name": "Poison trap",
+      "group": "Traps",
+      "type": "PoisonTrapCraft",
+      "plain": true,
+      "skill": [30, 80],
+      "materials": ["1 Ingots", "1 Green Potions"],
+      "art": "0x113E",
+      "icon": "the craft menu's icon ([CraftItemID] in RunUO); the trap goes on a container"
+    },
+    {
+      "name": "Explosion trap",
+      "group": "Traps",
+      "type": "ExplosionTrapCraft",
+      "plain": true,
+      "skill": [55, 105],
+      "materials": ["1 Ingots", "1 Purple Potions"],
+      "art": "0x370C",
+      "icon": "the craft menu's icon ([CraftItemID] in RunUO); the trap goes on a container"
+    },
+    {
+      "name": "Faction gas trap",
+      "group": "Traps",
+      "type": "FactionGasTrapDeed",
+      "art": null,
+      "todo": "made as a deed: list the add-on's tiles as parts",
+      "plain": true,
+      "skill": [65, 115],
+      "materials": ["1000 Faction Silver", "10 Ingots", "1 Green Potions"]
+    },
+    {
+      "name": "Faction explosion trap",
+      "group": "Traps",
+      "type": "FactionExplosionTrapDeed",
+      "art": null,
+      "todo": "made as a deed: list the add-on's tiles as parts",
+      "plain": true,
+      "skill": [65, 115],
+      "materials": ["1000 Faction Silver", "10 Ingots", "1 Purple Potions"]
+    },
+    {
+      "name": "Faction saw trap",
+      "group": "Traps",
+      "type": "FactionSawTrapDeed",
+      "art": null,
+      "todo": "made as a deed: list the add-on's tiles as parts",
+      "plain": true,
+      "skill": [65, 115],
+      "materials": ["1000 Faction Silver", "10 Ingots", "1 Gears"]
+    },
+    {
+      "name": "Faction spike trap",
+      "group": "Traps",
+      "type": "FactionSpikeTrapDeed",
+      "art": null,
+      "todo": "made as a deed: list the add-on's tiles as parts",
+      "plain": true,
+      "skill": [65, 115],
+      "materials": ["1000 Faction Silver", "10 Ingots", "1 Springs"]
+    },
+    {
+      "name": "Faction trap removal kit",
+      "group": "Traps",
+      "type": "FactionTrapRemovalKit",
+      "art": "0x1EBB",
+      "plain": true,
+      "skill": [90, 115],
+      "materials": ["500 Faction Silver", "10 Ingots"]
+    }
+  ],
+  "hues": "ores"
+}

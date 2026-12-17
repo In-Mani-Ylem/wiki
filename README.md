@@ -403,5 +403,10 @@ npm run dev     # start a preview at http://localhost:3000
 npm run generate  # build the static site into .output/public
 ```
 
+Item pictures for the crafting tables (such as the one on the Tinkering page) are
+made from the shard's client files with `npm run uo`. You only need it to add
+items or change pictures; see [scripts/uo/README.md](scripts/uo/README.md) for
+what it needs and how to set it up.
+
 Built with [Nuxt](https://nuxt.com), [Nuxt Content](https://content.nuxt.com)
 and [Nuxt UI](https://ui.nuxt.com), and hosted on GitHub Pages.
