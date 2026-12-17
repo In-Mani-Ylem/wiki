@@ -106,6 +106,7 @@ const levelLink = (path: string, index: number) => ({ path, query: { level: leve
           <div class="absolute inset-0 p-4 pb-10 transition-transform duration-500 group-hover:scale-105">
             <DungeonThumb
               :bounds="cardLevel(page.dungeon!).bounds"
+              :hide="cardLevel(page.dungeon!).hide"
               :alt="`Map of ${page.title}, ${cardLevel(page.dungeon!).name}`"
             />
           </div>

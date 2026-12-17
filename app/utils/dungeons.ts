@@ -7,6 +7,8 @@ export interface DungeonBounds { x: number, y: number, width: number, height: nu
 export interface DungeonLevel {
   name: string
   bounds: DungeonBounds
+  /** Parts of `bounds` that belong to another level, darkened on the map. */
+  hide?: DungeonBounds[]
   spawn_source?: 'imy' | 'stratics'
   spawn?: string[]
   description?: string

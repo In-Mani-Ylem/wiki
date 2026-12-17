@@ -4,7 +4,7 @@
 // pixels. Every thumbnail shares the one world map image, which the browser loads once.
 import { joinURL } from 'ufo'
 
-const props = defineProps<{ bounds: DungeonBounds, alt: string }>()
+const props = defineProps<{ bounds: DungeonBounds, hide?: DungeonBounds[], alt: string }>()
 
 const { app } = useRuntimeConfig()
 const canvas = useTemplateRef<HTMLCanvasElement>('canvas')
@@ -31,10 +31,13 @@ async function draw() {
   if (!ctx) return
   ctx.imageSmoothingEnabled = false
   ctx.drawImage(img, x, y, width, height, 0, 0, width, height)
+  // Parts of the rectangle that belong to another level, darkened as on the level map.
+  ctx.fillStyle = 'rgb(0 0 0 / 0.82)'
+  for (const h of props.hide ?? []) ctx.fillRect(h.x - x, h.y - y, h.width, h.height)
 }
 
 onMounted(draw)
-watch(() => props.bounds, draw, { deep: true })
+watch(() => [props.bounds, props.hide], draw, { deep: true })
 </script>
 
 <template>

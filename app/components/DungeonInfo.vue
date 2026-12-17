@@ -110,6 +110,7 @@ const levelOnMap = computed(() => {
         <ClientOnly>
           <DungeonMap
             :bounds="level.bounds"
+            :hide="level.hide"
             :points="level.points"
             :label="`${name}, ${level.name}`"
             class="h-[26rem] sm:h-[32rem]"

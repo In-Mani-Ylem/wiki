@@ -8,6 +8,8 @@ import { joinURL } from 'ufo'
 
 const props = defineProps<{
   bounds: DungeonBounds
+  /** Parts of `bounds` that belong to another level: darkened like the rest of the world. */
+  hide?: DungeonBounds[]
   points?: { name: string, x: number, y: number }[]
   /** For the image's alt text. */
   label: string
@@ -21,7 +23,7 @@ const canHover = ref(false)
 let L: typeof Leaflet
 let map: Leaflet.Map | undefined
 let pointLayer: Leaflet.LayerGroup | undefined
-let mask: Leaflet.Polygon | undefined
+let mask: Leaflet.LayerGroup | undefined
 let resizeObserver: ResizeObserver | undefined
 
 // y grows downwards in the game and the image alike, so it maps straight onto latitude.
@@ -31,7 +33,8 @@ const levelBounds = () => {
   return L.latLngBounds(toLatLng(b.x, b.y), toLatLng(b.x + b.width, b.y + b.height))
 }
 
-// The world map packs dungeon levels side by side, so everything outside this level is darkened.
+// The world map packs dungeon levels side by side, so everything outside this level is darkened,
+// and so are the parts of its rectangle that belong to another level (`hide`).
 function drawMask() {
   if (!map) return
   mask?.remove()
@@ -39,7 +42,11 @@ function drawMask() {
   const b = props.bounds
   const outer: Leaflet.LatLngTuple[] = [toLatLng(-500, -500), toLatLng(width + 500, -500), toLatLng(width + 500, height + 500), toLatLng(-500, height + 500)]
   const inner: Leaflet.LatLngTuple[] = [toLatLng(b.x, b.y), toLatLng(b.x + b.width, b.y), toLatLng(b.x + b.width, b.y + b.height), toLatLng(b.x, b.y + b.height)]
-  mask = L.polygon([outer, inner], { stroke: false, fillColor: '#000', fillOpacity: 0.82, interactive: false }).addTo(map)
+  const style = { stroke: false, fillColor: '#000', fillOpacity: 0.82, interactive: false }
+  mask = L.layerGroup([
+    L.polygon([outer, inner], style),
+    ...(props.hide ?? []).map(h => L.rectangle([toLatLng(h.x, h.y), toLatLng(h.x + h.width, h.y + h.height)], style)),
+  ]).addTo(map)
 }
 
 function fit() {
@@ -101,7 +108,7 @@ onMounted(async () => {
   resizeObserver.observe(mapEl.value)
 })
 
-watch(() => props.bounds, fit, { deep: true })
+watch(() => [props.bounds, props.hide], fit, { deep: true })
 watch(() => props.points, drawPoints, { deep: true })
 
 onBeforeUnmount(() => {
