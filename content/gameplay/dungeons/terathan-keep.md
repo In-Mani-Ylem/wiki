@@ -12,19 +12,23 @@ dungeon:
     - "Terathan Warrior"
     - "Terathan Drone"
     - "Terathan Avenger"
-    description: "The area surrounding the Terathan Keep, located a little west of the swampy village of Papua, is a deadly warzone. Here the spider-like Terathans try to defend their domain from their mortal enemies, the snake-like Ophidians, who are forever trying to get inside the keep. The old wiki lists \"Terathans\" for this level."
+    - "Terathan Matriarch"
+    description: "The area surrounding the Terathan Keep, located a little west of the swampy village of Papua, is a deadly warzone. Here the spider-like Terathans try to defend their domain from their mortal enemies, the snake-like Ophidians, who are forever trying to get inside the keep."
   - name: "Underground"
     bounds: {x: 5119, y: 1525, width: 258, height: 273}
     spawn_source: imy
     spawn:
-    - "Terathan Warrior"
-    - "Terathan Drone"
-    - "Terathan Avenger"
-    - "Terathan Matriarch"
-    - "Ophidian Knight"
     - "Ophidian Mage"
-    - "Ophidian Matriarch"
-    description: "The underground of the Terathan Keep is as much a warzone as above ground. A large force of the Ophidians has gained a substantial foothold in the southern part of the keep, from which they strike out at the Terathans in the northern part. Some of the Ophidians have even allied with a Balron that lives near the entrance. In Felucca the northwestern part of the dungeon is sometimes home to Mephitis and her Arachnid Champion Spawn. The old wiki lists \"Terathans, Ophidians, Matriarchs\" here, and asks whether there are daemons down there too."
+    - "Ophidian Warrior"
+    - "Ophidian Knight"
+    - "Ophidian Archmage"
+    - "Giant Serpent"
+    - "Skeletal Dragon"
+    - "Terathan Warrior"
+    - "Terathan Avenger"
+    - "Terathan Drone"
+    - "Terathan Matriarch"
+    description: "The underground of the Terathan Keep is as much a warzone as above ground. A large force of the Ophidians has gained a substantial foothold in the southern part of the keep, from which they strike out at the Terathans in the northern part."
 ---
 
 ## Notes

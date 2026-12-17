@@ -18,8 +18,9 @@ dungeon:
     bounds: {x: 6022, y: 1422, width: 127, height: 92}
     spawn_source: imy
     spawn:
-    - "Giant Rat"
     - "Bull Frog"
+    - "Sewer Rat"
+    - "Giant Rat"
     description: "A large city like Britain of course needs somewhere to get rid of all their sewage, that is where the Britain Sewers come into the picture. Besides their function as a sewer the sewers also provide passage from Britannia and into the Lost Lands."
 ---
 
