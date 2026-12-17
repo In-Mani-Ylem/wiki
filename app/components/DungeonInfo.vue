@@ -121,7 +121,7 @@ const levelOnMap = computed(() => {
       </div>
 
       <p class="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-muted">
-        <span>Hover for coordinates. Click the map to zoom with the mouse wheel.</span>
+        <span>Hover for coordinates.</span>
         <ULink
           :to="levelOnMap"
           class="ml-auto inline-flex items-center gap-1 underline underline-offset-2 hover:text-primary"

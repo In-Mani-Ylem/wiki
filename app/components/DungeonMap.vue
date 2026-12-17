@@ -45,13 +45,7 @@ function drawMask() {
 function fit() {
   if (!map) return
   drawMask()
-  const bounds = levelBounds()
-  map.setMaxBounds(undefined as unknown as Leaflet.LatLngBounds)
-  map.setMinZoom(-6)
-  map.fitBounds(bounds, { padding: [12, 12], animate: false })
-  // Let the reader zoom out a little past the level, but not off into the rest of the map.
-  map.setMinZoom(map.getZoom() - 0.5)
-  map.setMaxBounds(bounds.pad(0.15))
+  map.fitBounds(levelBounds(), { padding: [12, 12], animate: false })
 }
 
 function drawPoints() {
@@ -74,26 +68,25 @@ onMounted(async () => {
   L = (mod as unknown as { default?: typeof Leaflet }).default ?? mod
   if (!mapEl.value) return
 
+  // A fixed view of the level: no panning or zooming, only the coordinates under the mouse.
+  // (The world map link is there for a closer look.)
   map = L.map(mapEl.value, {
     crs: L.extend({}, L.CRS.Simple, { transformation: new L.Transformation(1, 0, 1, 0) }),
-    zoomSnap: 0.25,
-    zoomDelta: 0.5,
-    wheelPxPerZoomLevel: 120,
-    maxZoom: 4,
-    maxBoundsViscosity: 1,
+    zoomSnap: 0,
+    minZoom: -6,
+    maxZoom: 6,
     attributionControl: false,
     zoomControl: false,
-    // The page scrolls past the map; the wheel only zooms once the map has been clicked.
+    dragging: false,
     scrollWheelZoom: false,
+    doubleClickZoom: false,
+    touchZoom: false,
+    boxZoom: false,
+    keyboard: false,
   })
-  L.control.zoom({ position: 'topright' }).addTo(map)
   const { width, height, image, name } = FELUCCA
   L.imageOverlay(joinURL(app.baseURL, image), [[0, 0], [height, width]], { alt: `Map of ${name}` }).addTo(map)
-  map.on('click', () => map?.scrollWheelZoom.enable())
-  map.on('mouseout', () => {
-    cursor.value = null
-    map?.scrollWheelZoom.disable()
-  })
+  map.on('mouseout', () => (cursor.value = null))
   map.on('mousemove', (e) => {
     cursor.value = { x: toTile(e.latlng.lng), y: toTile(e.latlng.lat) }
   })
@@ -122,7 +115,7 @@ onBeforeUnmount(() => {
   <div class="relative isolate overflow-hidden rounded-lg border border-default bg-black">
     <div
       ref="mapEl"
-      class="map-pixelated size-full"
+      class="map-pixelated size-full cursor-crosshair"
       style="background: #000"
       role="img"
       :aria-label="`Map of ${label}`"
