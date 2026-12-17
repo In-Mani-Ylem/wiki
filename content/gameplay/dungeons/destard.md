@@ -13,27 +13,29 @@ dungeon:
     - {name: "Entrance", x: 1175, y: 2637}
   - name: "Level 1"
     bounds: {x: 5114, y: 764, width: 258, height: 250}
-    spawn_source: stratics
+    spawn_source: imy
     spawn:
     - "Drake"
     - "Dragon"
+    - "Wyvern"
+    - "White Wyrm"
     - "Water Elemental"
     description: "The first level of Dungeon Destard is basically just a very large cavern. A cavern filled with bloodthirsty Dragons and other lizards that is. At the very back of the cavern, beyond a field of deviously concealed poison gas vents, one can find a small shrine that will resurrect the unfortunate adventurers who perish in there."
   - name: "Level 2"
     bounds: {x: 5116, y: 789, width: 72, height: 100}
-    spawn_source: stratics
+    spawn_source: imy
     spawn:
+    - "Drake"
     - "Daemon"
-    - "Evil Mage Lord"
-    - "Shadow Wyrm"
-    description: "The second level of Dungeon Destard, although a bit small, is at least as dangerous as the first one. In here the impressive Shadow Wyrm dwells, a creature that seems to be made of the shadows themselves."
+    - "Evil Mage"
+    description: "The second level of Dungeon Destard, although a bit small, is at least as dangerous as the first one."
   - name: "Level 3"
     bounds: {x: 5124, y: 950, width: 77, height: 74}
-    spawn_source: stratics
+    spawn_source: imy
     spawn:
     - "Ancient Wyrm"
-    - "Fire Elemental"
     - "Wyvern"
+    - "Fire Elemental"
     description: "The lowest level of Destard is home to the most feared of the dragonkin, the Ancient Wyrm. The wyrm isn't all alone down there in the dark though, it has a few Wyvern friends as company."
 ---
 
