@@ -9,6 +9,9 @@ dungeon:
   - name: "Entrance"
     bounds: {x: 1206, y: 1013, width: 180, height: 140}
     description: "Nested within a small valley in the Serpent's Spine Mountains one can find the entrance to the dungeon known as Despise."
+    spawn_source: imy
+    spawn:
+    - "Corpser"
     points:
     - {name: "Entrance", x: 1296, y: 1083}
   - name: "Level 1"
