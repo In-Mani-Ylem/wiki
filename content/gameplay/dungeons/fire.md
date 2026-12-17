@@ -21,7 +21,6 @@ dungeon:
     spawn_source: stratics
     spawn:
     - "Evil Mage"
-    - "Evil Mage Lord"
     - "Fire Elemental"
     - "Lich Lord"
     description: "The Fire Dungeon is one of the dungeons that connects the Lost Lands to Britannia. It got its name from the huge river of lava that flows through the first level. The dungeon is infested with a large variety of monster ranging from undead to fire based creatures. Ways on: exit to the Lost Lands, exit to Serpent's Hold, stairs down to Level 2."
@@ -32,7 +31,6 @@ dungeon:
     - "Daemon"
     - "Efreet"
     - "Evil Mage"
-    - "Evil Mage Lord"
     - "Fire Elemental"
     - "Lich"
     - "Lich Lord"

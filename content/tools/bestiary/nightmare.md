@@ -8,35 +8,35 @@ creature:
   data_source: servuo
   type: Animal
   bodies:
-    - 116
+  - 116
   image: /images/bestiary/nightmare.png
   taming:
     min_skill: 95.1
   tags:
-    - Tameable
+  - Tameable
   gold:
     min: 320
     max: 500
   drops:
-    - item: Potion
-      count: 1
-      chance: 100
-    - item: Scroll (low circle)
-      count: 1
-      chance: 100
-    - item: Magic item
-      count: 6
-      chance: 34
-    - item: Instrument
-      count: 2
-      chance: 1.4
+  - item: Potion
+    count: 1
+    chance: 100
+  - item: Scroll (low circle)
+    count: 1
+    chance: 100
+  - item: Magic item
+    count: 6
+    chance: 34
+  - item: Instrument
+    count: 2
+    chance: 1.4
   carried:
-    - item: Sulfurous ash
+  - item: Sulfurous ash
   carving:
-    - item: Meat
-      amount: 5
-    - item: Barbed hides
-      amount: 10
+  - item: Meat
+    amount: 5
+  - item: Barbed hides
+    amount: 10
   servuo_class: Nightmare
 ---
 
