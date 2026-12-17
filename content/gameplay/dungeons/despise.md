@@ -25,6 +25,8 @@ dungeon:
     description: "Home of Lizardmen."
   - name: "Level 2"
     bounds: {x: 5561, y: 617, width: 34, height: 30}
+    spawn_source: imy
+    spawn: []
     description: "The second level of Dungeon Despise is actually the level you enter on, from this small room you can either follow the stairs up to the Lizardman infested first level, or go down to the levels below."
   - name: "Level 3"
     bounds: {x: 5374, y: 640, width: 158, height: 130}
@@ -33,6 +35,9 @@ dungeon:
     - "Giant Rat"
     - "Slime"
     - "Corpser"
+    - "Ettin"
+    - "Harpy"
+    - "Earth Elemental"
   - name: "Level 4"
     bounds: {x: 5376, y: 768, width: 254, height: 255}
     spawn_source: imy
@@ -43,6 +48,13 @@ dungeon:
     - "Giant Rat"
     - "Ogre"
     - "Ogre Lord"
+    - "Harpy"
+    - "Cyclopean Warrior"
+    - "Titan"
+    - "Troll"
+    - "Corpser"
+    - "Acid Elemental"
+    - "Water Elemental"
     description: "The fourth level of Dungeon Despise is very large compared to the previous ones. Beyond the winding caves it opens up to an immense cavern with a small underwater lake which has an island in it."
 ---
 

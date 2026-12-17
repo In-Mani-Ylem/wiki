@@ -202,6 +202,12 @@ const levelOnMap = computed(() => {
         </component>
       </div>
       <p
+        v-else-if="level.spawn_source === 'imy'"
+        class="text-sm text-muted"
+      >
+        Nothing spawns here.
+      </p>
+      <p
         v-else
         class="text-sm text-muted"
       >

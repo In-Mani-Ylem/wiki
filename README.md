@@ -324,6 +324,8 @@ official servers, which are often wrong for In Mani Ylem. Fix the names under
 `spawn_source: imy`. The "From Stratics, unverified" label then disappears
 from that level. Use each creature's name as it appears in the Bestiary, in
 the singular ("Lich Lord", not "Lich Lords"), so it gets linked.
+If you've checked that nothing spawns on a level, write `spawn: []` with
+`spawn_source: imy`. The page then says "Nothing spawns here."
 
 ### Not comfortable editing?
 
