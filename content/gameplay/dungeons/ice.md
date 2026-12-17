@@ -18,31 +18,34 @@ dungeon:
     - {name: "Entrance", x: 5203, y: 2328}
   - name: "Level 1"
     bounds: {x: 5662, y: 126, width: 232, height: 141}
-    spawn_source: stratics
+    spawn_source: imy
     spawn:
-    - "Arctic Ogre Lord"
     - "Frost Ooze"
+    - "Baby Ice Serpent"
     - "Frost Spider"
+    - "Ratman Mage"
+    - "Ratman Archer"
+    - "Arctic Ogre Lord"
     - "Frost Troll"
     - "Giant Ice Serpent"
     - "Ice Elemental"
-    - "Ice Fiend"
-    - "Ice Snake"
     - "Snow Elemental"
     - "White Wyrm"
     description: "The first level of the Ice Dungeon is what has given it its name. Everywhere you look there is ice, even some of the creatures living in this icy place are made of ice. Ways on: exit to Britannia, exit to the Lost Lands, down to Level 2, down to Level 3."
   - name: "Level 2"
     bounds: {x: 5798, y: 311, width: 67, height: 74}
-    spawn_source: stratics
+    spawn_source: imy
     spawn:
+    - "Pig"
     - "Ratman"
     - "Ratman Archer"
     - "Ratman Mage"
     description: "The second level of the Ice Dungeon doesn't seem to be as cold as the first, which is probably the reason why a tribe of Ratmen have built as small fort down there. Before setting foot down there you had better prepare well, both for arrows and spells. Ways on: up to Level 1."
   - name: "Level 3"
     bounds: {x: 5648, y: 294, width: 66, height: 48}
-    spawn_source: stratics
+    spawn_source: imy
     spawn:
+    - "Evil Mage"
     - "Ice Fiend"
     description: "This small structure at the bottom of the Ice Dungeon must at some point have been home to a magician of some sort. But whoever it was, it seems he got mixed up in something that was beyond his powers to control. The rooms down here are now home to a neverending number of Ice Fiends pouring forth from a magic vortex in the center of the level. Ways on: stairs up to Level 1."
 ---
