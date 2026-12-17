@@ -29,4 +29,4 @@ dungeon:
 
 ## Notes
 
-No notes yet. If you know this dungeon on In Mani Ylem (what really spawns where, the best way through, traps, good spots), [edit this page](https://github.com/In-Mani-Ylem/wiki/edit/main/content/gameplay/dungeons/terathan-keep.md) and add it here. Correct the creature lists at the top of the file too, and change `spawn_source: stratics` to `spawn_source: imy` for the levels you have checked.
+No notes yet. [Edit this page](https://github.com/In-Mani-Ylem/wiki/edit/main/content/gameplay/dungeons/terathan-keep.md) to add some. You can also correct the creature lists at the top of the file: change `spawn_source: stratics` to `spawn_source: imy` for the levels you have checked.
