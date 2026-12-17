@@ -8,7 +8,7 @@ dungeon:
   levels:
   - name: "Entrance"
     bounds: {x: 1950, y: 147, width: 180, height: 140}
-    description: "Hidden within a valley in the Prison Peaks lies the entrance to the ancient prisons of Dungeon Wrong. Once, in the distant past, the dungeon was used as a prison for Britannian criminals - but since then it has been a home to first a tribe of Ogres, then a large band of Brigands. Briefly occupied by Juka, brigands, ogres and other humanoids have reclaimed it."
+    description: "Hidden within a valley in the Prison Peaks lies the entrance to the ancient prisons of Dungeon Wrong. Once, in the distant past, the dungeon was used as a prison for Britannian criminals - but since then it has been a home to first a tribe of Ogres, then a large band of Brigands."
     spawn_source: imy
     spawn:
     - "Corpser"

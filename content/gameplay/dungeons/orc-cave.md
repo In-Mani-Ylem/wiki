@@ -13,31 +13,33 @@ dungeon:
     - {name: "Entrance", x: 1019, y: 1448}
   - name: "Level 1"
     bounds: {x: 5124, y: 1938, width: 44, height: 89}
-    spawn_source: stratics
+    spawn_source: imy
     spawn:
-    - "Dire Wolf"
     - "Orc"
     - "Orcish Lord"
+    - "Pig"
     description: "On the first level of the Orc Cave, the Orcs have made an extra barricade to stop those enemies who make it past the many Orcs patrolling the woods outside. Ways on: exit from the cave, down to level 2."
   - name: "Level 2"
     bounds: {x: 5280, y: 1280, width: 95, height: 111}
-    spawn_source: stratics
+    spawn_source: imy
     spawn:
-    - "Corpser"
-    - "Dire Wolf"
-    - "Giant Rat"
-    - "Giant Spider"
     - "Orc"
+    - "Cow"
     - "Orcish Lord"
     - "Orcish Mage"
+    - "Orc Captain"
+    - "Giant Rat"
+    - "Corpser"
     description: "The second level of the Orc Cave is the largest, here the Orcs have created a makeshift city during the war. Large forges used to craft the crude weapons in their armories can be found near the stairs down to the next level. Ways on: up to level 1, down to level 3."
   - name: "Level 3"
     bounds: {x: 5262, y: 1950, width: 107, height: 101}
-    spawn_source: stratics
+    spawn_source: imy
     spawn:
-    - "Earth Elemental"
     - "Orc"
-    description: "The third level of the Orc Cave is constantly being expanded by the Orcs. Down here in the deep the towering Orc Brutes work the mines for ore to the forges above. Ways on: up to level 2."
+    - "Orcish Lord"
+    - "Orc Captain"
+    - "Orcish Mage"
+    description: "The third level of the Orc Cave is constantly being expanded by the Orcs. Down here in the deep the Orcs work the mines for ore to the forges above. Ways on: up to level 2."
 ---
 
 ## Notes
