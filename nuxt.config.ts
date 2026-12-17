@@ -4,12 +4,30 @@ import { joinURL } from 'ufo'
 // '/' locally; the Pages workflow sets NUXT_APP_BASE_URL=/wiki/ for the project site.
 const baseURL = process.env.NUXT_APP_BASE_URL || '/'
 
+// Google Search Console's ownership check ("HTML tag" method): paste the content="..." value of the
+// tag it gives you. Empty = no tag.
+const googleSiteVerification = 'KmF8YsJ8c07918_0ZUEp5O1Ipu69w_aLCw8XMo4AH1E'
+
 export default defineNuxtConfig({
   modules: [
     '@nuxt/image',
     '@nuxt/ui',
     '@nuxt/content',
+    '@nuxtjs/sitemap',
   ],
+  // The address the site is published at, for the sitemap (/wiki/sitemap.xml). Domain only:
+  // the module adds app.baseURL (/wiki/) itself.
+  site: {
+    url: 'https://in-mani-ylem.github.io',
+    name: 'In Mani Ylem Wiki',
+  },
+  nitro: {
+    prerender: {
+      // Pages are built as map.html, not map/index.html, so /wiki/map is served as is
+      // rather than redirected to /wiki/map/. Don't give public/ a folder named like a page.
+      autoSubfolderIndex: false,
+    },
+  },
   image: {
     // Wiki images are capped to a maximum width at build time so huge uploads
     // don't slow the site down (see "Adding images" in the README).
@@ -36,6 +54,9 @@ export default defineNuxtConfig({
     head: {
       // Without this, browsers ask for /favicon.ico at the root of the domain, outside the wiki.
       link: [{ rel: 'icon', type: 'image/png', href: joinURL(baseURL, 'favicon.png') }],
+      meta: googleSiteVerification
+        ? [{ name: 'google-site-verification', content: googleSiteVerification }]
+        : [],
     },
   },
   compatibilityDate: '2026-11-29',

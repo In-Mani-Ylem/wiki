@@ -39,7 +39,7 @@ export interface MapFacet {
 
 export const FELUCCA: MapFacet = {
   name: 'Felucca',
-  image: 'map/worldmap.webp',
+  image: 'images/worldmap.webp',
   width: 6144,
   height: 4096,
   background: '#003952',

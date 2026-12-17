@@ -362,6 +362,27 @@ request, as described at the top of this page.
 merging into `main`. Contributors then always go through a pull request, and
 you review and merge.
 
+### Google search
+
+Every build writes a sitemap listing every page, at
+<https://in-mani-ylem.github.io/wiki/sitemap.xml>. Google doesn't look for it
+by itself, because the site lives under `/wiki/`, so it has to be submitted in
+[Google Search Console](https://search.google.com/search-console):
+
+1. Add a **URL prefix** property for `https://in-mani-ylem.github.io/wiki/`.
+   A "Domain" property isn't possible on github.io.
+2. Choose the **HTML tag** check. Copy the `content="..."` value from the tag
+   Google shows and paste it into `googleSiteVerification` at the top of
+   [`nuxt.config.ts`](nuxt.config.ts). Once the site has rebuilt, click
+   **Verify**. Leave the tag in place: Google checks it again from time to time.
+3. Under **Sitemaps**, submit `sitemap.xml`.
+4. Under **URL Inspection**, enter the home page's address and click
+   **Request indexing**.
+
+Pages are built as `map.html` rather than `map/index.html`, so `/wiki/map` is
+served without a redirect. For the same reason, don't give `public/` a folder
+named like a page. The world map image is in `public/images/` because of this.
+
 ## Running the site locally
 
 Only needed if you want to preview changes on your own computer or work on the
