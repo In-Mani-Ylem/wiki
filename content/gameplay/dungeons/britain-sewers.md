@@ -11,7 +11,7 @@ dungeon:
     - {name: "Entrance", x: 1490, y: 1639}
   - name: "Lost Lands entrance"
     bounds: {x: 5985, y: 3260, width: 180, height: 140}
-    description: "The entrance to the Britain Sewers in the Lost Lands can be found in the cliffs in the northeast corner of Hoppers Bog, the massive swamp east of Papua. A: Ladder up to the streets of Britain. B: Cave exit to Hoppers Bog."
+    description: "The entrance to the Britain Sewers in the Lost Lands can be found in the cliffs in the northeast corner of Hoppers Bog, the massive swamp east of Papua. Ways on: ladder up to the streets of Britain, cave exit to Hoppers Bog."
     points:
     - {name: "Entrance", x: 6075, y: 3330}
   - name: "Sewers"

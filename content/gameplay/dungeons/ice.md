@@ -30,7 +30,7 @@ dungeon:
     - "Ice Snake"
     - "Snow Elemental"
     - "White Wyrm"
-    description: "The first level of the Ice Dungeon is what has given it its name. Everywhere you look there is ice, even some of the creatures living in this icy place are made of ice. A: Exit to Britannia. B: Exit to the Lost Lands. C: Down to Level 2. D: Down to Level 3."
+    description: "The first level of the Ice Dungeon is what has given it its name. Everywhere you look there is ice, even some of the creatures living in this icy place are made of ice. Ways on: exit to Britannia, exit to the Lost Lands, down to Level 2, down to Level 3."
   - name: "Level 2"
     bounds: {x: 5798, y: 311, width: 67, height: 74}
     spawn_source: stratics
@@ -38,13 +38,13 @@ dungeon:
     - "Ratman"
     - "Ratman Archer"
     - "Ratman Mage"
-    description: "The second level of the Ice Dungeon doesn't seem to be as cold as the first, which is probably the reason why a tribe of Ratmen have built as small fort down there. Before setting foot down there you had better prepare well, both for arrows and spells. C: Up to Level 2."
+    description: "The second level of the Ice Dungeon doesn't seem to be as cold as the first, which is probably the reason why a tribe of Ratmen have built as small fort down there. Before setting foot down there you had better prepare well, both for arrows and spells. Ways on: up to Level 1."
   - name: "Level 3"
     bounds: {x: 5648, y: 294, width: 66, height: 48}
     spawn_source: stratics
     spawn:
     - "Ice Fiend"
-    description: "This small structure at the bottom of the Ice Dungeon must at some point have been home to a magician of some sort. But whoever it was, it seems he got mixed up in something that was beyond his powers to control. The rooms down here are now home to a neverending number of Ice Fiends pouring forth from a magic vortex in the center of the level. D: Stairs up to Level 1."
+    description: "This small structure at the bottom of the Ice Dungeon must at some point have been home to a magician of some sort. But whoever it was, it seems he got mixed up in something that was beyond his powers to control. The rooms down here are now home to a neverending number of Ice Fiends pouring forth from a magic vortex in the center of the level. Ways on: stairs up to Level 1."
 ---
 
 ## Notes

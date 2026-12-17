@@ -24,7 +24,7 @@ dungeon:
     - "Evil Mage Lord"
     - "Fire Elemental"
     - "Lich Lord"
-    description: "The Fire Dungeon is one of the dungeons that connects the Lost Lands to Britannia. It got its name from the huge river of lava that flows through the first level. The dungeon is infested with a large variety of monster ranging from undead to fire based creatures. A: Exit to the Lost Lands. B: Exit to Serpent's Hold. C: Stairs down to Level 2."
+    description: "The Fire Dungeon is one of the dungeons that connects the Lost Lands to Britannia. It got its name from the huge river of lava that flows through the first level. The dungeon is infested with a large variety of monster ranging from undead to fire based creatures. Ways on: exit to the Lost Lands, exit to Serpent's Hold, stairs down to Level 2."
   - name: "Level 2"
     bounds: {x: 5630, y: 1280, width: 137, height: 177}
     spawn_source: stratics
@@ -36,7 +36,7 @@ dungeon:
     - "Fire Elemental"
     - "Lich"
     - "Lich Lord"
-    description: "The Fire Dungeon is one of the dungeons that connects the Lost Lands to Britannia. It got its name from the huge river of lava that flows through the first level. The dungeon is infested with a large variety of monsters ranging from undead to fire based creatures. C: Stairs up to Level 1."
+    description: "The Fire Dungeon is one of the dungeons that connects the Lost Lands to Britannia. It got its name from the huge river of lava that flows through the first level. The dungeon is infested with a large variety of monsters ranging from undead to fire based creatures. Ways on: stairs up to Level 1."
 ---
 
 ## Notes
