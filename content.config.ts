@@ -12,10 +12,34 @@ const mapMarker = z.object({
   content: z.string().optional(),
   // Short extra line shown under the name, e.g. "entrance".
   note: z.string().optional(),
+  // A wiki page about the place, e.g. "/gameplay/dungeons/despise", linked from the popup.
+  link: z.string().optional(),
 });
 
 // A bestiary value: a number, or text when the editor isn't sure ("95?", "90-100", "unknown").
 const value = z.union([z.number(), z.string()]);
+
+// A spot in a dungeon level (stairs, a teleporter, a lever), drawn on the level's map.
+const dungeonPoint = z.object({
+  name: z.string(),
+  x: z.number(),
+  y: z.number(),
+});
+
+// One level of a dungeon (or its entrance area). Its map is the part of the world map inside
+// `bounds`, so every point on it is a real game coordinate.
+const dungeonLevel = z.object({
+  name: z.string(),
+  // The rectangle of world map tiles that holds this level.
+  bounds: z.object({ x: z.number(), y: z.number(), width: z.number(), height: z.number() }),
+  // Where the spawn list comes from: 'imy' = checked for In Mani Ylem, 'stratics' = copied
+  // from UO Stratics (Felucca on the official servers), which may well differ here.
+  spawn_source: z.enum(["imy", "stratics"]).optional(),
+  // Creature names. Names that match a Bestiary page link to it.
+  spawn: z.array(z.string()).optional(),
+  description: z.string().optional(),
+  points: z.array(dungeonPoint).optional(),
+});
 
 export default defineContentConfig({
   collections: {
@@ -67,6 +91,16 @@ export default defineContentConfig({
           carving: z.array(z.object({ item: z.string(), amount: value.optional() })).optional(),
           treasure_map_level: value.optional(),
           servuo_class: z.string().optional(),
+        }).optional(),
+        // Dungeon pages (content/gameplay/dungeons/*.md, except the index and spawn info).
+        dungeon: z.object({
+          // One line shown on the dungeon's card in the overview.
+          summary: z.string().optional(),
+          // Where the way in is on the world map (tile coordinates), for the "Show on map" link.
+          entrance: z.object({ x: z.number(), y: z.number() }).optional(),
+          // The nearest moongate or town, as plain text.
+          closest_gate: z.string().optional(),
+          levels: z.array(dungeonLevel),
         }).optional(),
       }),
     }),

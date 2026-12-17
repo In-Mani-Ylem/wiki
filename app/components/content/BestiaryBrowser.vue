@@ -50,11 +50,36 @@ const slayerItems = computed(() => {
   return [[{ label: 'Any slayer', value: 'all' }], ...groups]
 })
 
+// Dungeon filter: the creatures listed on a dungeon's page, by the dungeon's page name.
+const { data: dungeonPages } = await useAsyncData('bestiary-dungeons', () =>
+  queryCollection('content')
+    .where('path', 'LIKE', `${DUNGEONS_PATH}/%`)
+    .select('path', 'title', 'dungeon')
+    .all(),
+)
+const dungeonCreatures = computed(() => {
+  const map = new Map<string, Set<string>>()
+  for (const d of dungeonPages.value ?? []) {
+    if (!d.dungeon) continue
+    map.set(slugOf(d.path), new Set(d.dungeon.levels.flatMap(l => (l.spawn ?? []).map(creatureSlug))))
+  }
+  return map
+})
+const dungeon = ref(fromQuery('dungeon'))
+const dungeonItems = computed(() => [
+  { label: 'Any dungeon', value: 'all' },
+  ...(dungeonPages.value ?? [])
+    .filter(d => d.dungeon)
+    .sort((a, b) => a.title.localeCompare(b.title))
+    .map(d => ({ label: d.title, value: slugOf(d.path) })),
+])
+
 const filtered = computed(() => {
   const q = search.value.trim().toLowerCase()
   return list.value.filter(c =>
     (type.value === 'all' || labelsOf(c.creature!).includes(type.value))
     && (slayer.value === 'all' || (c.creature!.slayers ?? []).includes(slayer.value))
+    && (dungeon.value === 'all' || !!dungeonCreatures.value.get(dungeon.value)?.has(slugOf(c.path)))
     && (!q || c.title.toLowerCase().includes(q)),
   )
 })
@@ -63,17 +88,19 @@ const filtered = computed(() => {
 const filterQuery = () => ({
   type: type.value === 'all' ? undefined : type.value,
   slayer: slayer.value === 'all' ? undefined : slayer.value,
+  dungeon: dungeon.value === 'all' ? undefined : dungeon.value,
 })
 
-watch([type, slayer], () => {
+watch([type, slayer, dungeon], () => {
   if (!selectedSlug.value) router.replace({ query: { ...route.query, ...filterQuery() } })
 })
 
 // Follow the URL when it changes from outside (back/forward, a link to ?type=Undead).
-watch(() => [route.query.type, route.query.slayer], () => {
+watch(() => [route.query.type, route.query.slayer, route.query.dungeon], () => {
   if (selectedSlug.value) return
   type.value = fromQuery('type')
   slayer.value = fromQuery('slayer')
+  dungeon.value = fromQuery('dungeon')
 })
 
 const open = computed({
@@ -84,7 +111,7 @@ const open = computed({
 })
 
 function select(path: string) {
-  router.replace({ query: { ...route.query, type: undefined, slayer: undefined, creature: slugOf(path) } })
+  router.replace({ query: { ...route.query, type: undefined, slayer: undefined, dungeon: undefined, creature: slugOf(path) } })
 }
 
 const { data: selected } = useAsyncData(
@@ -114,6 +141,12 @@ const { data: selected } = useAsyncData(
         :items="slayerItems"
         icon="i-lucide-sword"
         class="w-48"
+      />
+      <USelect
+        v-model="dungeon"
+        :items="dungeonItems"
+        icon="i-lucide-castle"
+        class="w-44"
       />
       <span class="ml-auto text-sm text-muted tabular-nums">
         {{ filtered.length }} of {{ list.length }}

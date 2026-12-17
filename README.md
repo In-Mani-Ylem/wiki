@@ -295,6 +295,36 @@ any other page (see the
 [Formatting Guide](https://github.com/In-Mani-Ylem/wiki/blob/main/content/contribute/formatting-guide.md)),
 and replace the "No notes yet" line when you add the first note.
 
+### Dungeon pages
+
+Each dungeon has a page in
+[`content/gameplay/dungeons`](https://github.com/In-Mani-Ylem/wiki/tree/main/content/gameplay/dungeons),
+for example `shame.md`. Like a creature page, it has a `---` block at the top with
+its levels, and notes below. The site turns the block into a tab for each level,
+with a map and the creatures found there. The overview page and each creature's
+"Found in" line are built from the same lists.
+
+```yaml
+dungeon:
+  summary: One line for the dungeon's card on the overview page.
+  entrance: {x: 1296, y: 1083}       # the way in, on the world map
+  closest_gate: Britain Moongate
+  levels:
+  - name: "Level 1"
+    bounds: {x: 5376, y: 512, width: 143, height: 128}   # the level's part of the world map
+    spawn_source: stratics           # stratics = copied from UO Stratics, imy = checked here
+    spawn:                           # creature names; ones with a Bestiary page get a picture and link
+    - "Lizardman"
+    description: "What this level is like."
+```
+
+**Correcting the spawn.** Most lists started out as UO Stratics' lists for the
+official servers, which are often wrong for In Mani Ylem. Fix the names under
+`spawn:` for a level you know, and change `spawn_source: stratics` to
+`spawn_source: imy`. The "From Stratics, unverified" label then disappears
+from that level. Use each creature's name as it appears in the Bestiary, in
+the singular ("Lich Lord", not "Lich Lords"), so it gets linked.
+
 ### Not comfortable editing?
 
 You can still help. [Open an issue](https://github.com/In-Mani-Ylem/wiki/issues/new)
