@@ -18,6 +18,8 @@ dungeon:
     - "Harpy"
     - "Gazer"
     - "Corpser"
+    - "Headless One"
+    - "Gazer Larva"
     description: "The first level of Dungeon Covetous is a long winding cave with a few larger rooms inhabited by creatures like Harpies, Gazers and Headlesses. A: Exit from Dungeon. B: Passage to level 2."
   - name: "Level 2"
     bounds: {x: 5380, y: 1944, width: 242, height: 103}
