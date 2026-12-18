@@ -29,7 +29,7 @@ The short list of rules that keep skill gain, prices and the economy fair.
 :::
 
 :::card{title="Gameplay" icon="i-lucide-book-open" to="/gameplay"}
-Crafting, housing, towns, pets, boats and everything else that is different here.
+Crafting, housing, pets, boats and everything else that works differently here.
 :::
 
 :::card{title="Skills" icon="i-lucide-hammer" to="/skills"}
@@ -40,8 +40,8 @@ What each skill does on this shard and how to train it.
 How spells and the eight circles of magic work here.
 :::
 
-:::card{title="Bestiary" icon="i-lucide-rabbit" to="/tools/bestiary"}
-Bestiary of every creature in Britannia.
+:::card{title="World" icon="i-lucide-castle" to="/world"}
+The Bestiary of every creature, the dungeons level by level, and the towns.
 :::
 
 :::card{title="Map" icon="i-lucide-map" to="/map"}

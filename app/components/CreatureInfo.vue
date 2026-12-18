@@ -20,7 +20,7 @@ type Creature = {
 // Editors may write text instead of a number when unsure ("95?", "unknown"); it is shown as written.
 type Value = number | string;
 
-// `path` is the page's content path (/tools/bestiary/daemon), for the edit link.
+// `path` is the page's content path (/world/bestiary/daemon), for the edit link.
 const props = defineProps<{ creature: Creature; name: string; path: string }>();
 
 const editUrl = computed(
@@ -32,7 +32,7 @@ const editUrl = computed(
 const slug = computed(() => props.path.split("/").pop()!);
 const { data: bestiary } = useAsyncData("bestiary-rare-links", () =>
   queryCollection("content")
-    .where("path", "LIKE", "/tools/bestiary/%")
+    .where("path", "LIKE", "/world/bestiary/%")
     .select("path", "title", "creature")
     .all(),
 );

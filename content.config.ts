@@ -12,7 +12,7 @@ const mapMarker = z.object({
   content: z.string().optional(),
   // Short extra line shown under the name, e.g. "entrance".
   note: z.string().optional(),
-  // A wiki page about the place, e.g. "/gameplay/dungeons/despise", linked from the popup.
+  // A wiki page about the place, e.g. "/world/dungeons/despise", linked from the popup.
   link: z.string().optional(),
 });
 
@@ -60,7 +60,7 @@ export default defineContentConfig({
         // game ("Ophidian Justicar" for the Ophidian Archmage). The Bestiary and Dungeons searches
         // match them too.
         aliases: z.array(z.string()).optional(),
-        // Bestiary pages (content/tools/bestiary/*.md).
+        // Bestiary pages (content/world/bestiary/*.md).
         creature: z.object({
           // 'servuo' = values exported from ServUO's defaults (shows a disclaimer).
           // Set to 'edited' once the values are corrected for In Mani Ylem; the
@@ -97,7 +97,7 @@ export default defineContentConfig({
           treasure_map_level: value.optional(),
           servuo_class: z.string().optional(),
         }).optional(),
-        // Dungeon pages (content/gameplay/dungeons/*.md, except the index and spawn info).
+        // Dungeon pages (content/world/dungeons/*.md, except the index and spawn info).
         dungeon: z.object({
           // One line shown on the dungeon's card in the overview.
           summary: z.string().optional(),

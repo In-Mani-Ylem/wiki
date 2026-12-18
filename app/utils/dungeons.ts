@@ -1,6 +1,6 @@
-// Dungeon pages: content/gameplay/dungeons/<name>.md, with a `dungeon` block (content.config.ts).
+// Dungeon pages: content/world/dungeons/<name>.md, with a `dungeon` block (content.config.ts).
 
-export const DUNGEONS_PATH = '/gameplay/dungeons'
+export const DUNGEONS_PATH = '/world/dungeons'
 
 export interface DungeonBounds { x: number, y: number, width: number, height: number }
 

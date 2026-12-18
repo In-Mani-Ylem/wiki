@@ -77,7 +77,7 @@ useSeoMeta({
       <!-- Creature pages have a special header with the creature's image and stats. -->
       <template v-if="page.creature">
         <ULink
-          to="/tools/bestiary"
+          to="/world/bestiary"
           class="mb-6 inline-flex items-center gap-1 text-sm text-muted hover:text-primary"
         >
           <UIcon
@@ -106,7 +106,7 @@ useSeoMeta({
       <ContentRenderer :value="page" />
 
       <!-- No previous/next links in the bestiary: its pages aren't a reading order. -->
-      <template v-if="!page.path.startsWith('/tools/bestiary')">
+      <template v-if="!page.path.startsWith('/world/bestiary')">
         <USeparator v-if="surround?.some(Boolean)" />
         <UContentSurround :surround="surround ?? []" />
       </template>

@@ -16,7 +16,7 @@ const { data } = await useAsyncData('dungeon-browser', async () => {
       .select('path', 'title', 'dungeon')
       .all(),
     queryCollection('content')
-      .where('path', 'LIKE', '/tools/bestiary/%')
+      .where('path', 'LIKE', '/world/bestiary/%')
       .select('path', 'title', 'creature', 'aliases')
       .all(),
   ])

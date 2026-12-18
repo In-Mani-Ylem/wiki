@@ -27,7 +27,7 @@ const level = computed(() => props.dungeon.levels[levelIndex.value]!)
 // Bestiary pages, to give each creature its sprite and a link.
 const { data: bestiary } = await useAsyncData('bestiary-sprites', () =>
   queryCollection('content')
-    .where('path', 'LIKE', '/tools/bestiary/%')
+    .where('path', 'LIKE', '/world/bestiary/%')
     .select('path', 'title', 'creature')
     .all(),
 )

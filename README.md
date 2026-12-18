@@ -112,7 +112,7 @@ through a fork. If you've been added as a contributor:
 ### Adding a brand new page
 
 1. Open the folder where the page belongs (for example
-   [`content/gameplay/dungeons`](https://github.com/In-Mani-Ylem/wiki/tree/main/content/gameplay/dungeons)).
+   [`content/world/dungeons`](https://github.com/In-Mani-Ylem/wiki/tree/main/content/world/dungeons)).
 2. Click **Add file → Create new file**.
 3. Name it with a short lowercase name and `.md`, for example
    `my-dungeon.md`. Use dashes instead of spaces.
@@ -221,9 +221,9 @@ sentence under it is the caption. Readers can also open the video on YouTube.
 
 ### Bestiary pages
 
-The [Bestiary](https://github.com/In-Mani-Ylem/wiki/tree/main/content/tools/bestiary)
+The [Bestiary](https://github.com/In-Mani-Ylem/wiki/tree/main/content/world/bestiary)
 has one page per creature, for example
-[`content/tools/bestiary/daemon.md`](https://github.com/In-Mani-Ylem/wiki/blob/main/content/tools/bestiary/daemon.md). Creature
+[`content/world/bestiary/daemon.md`](https://github.com/In-Mani-Ylem/wiki/blob/main/content/world/bestiary/daemon.md). Creature
 pages don't appear in the menu. Readers find them through the searchable grid
 on the Bestiary page.
 
@@ -302,7 +302,7 @@ and replace the "No notes yet" line when you add the first note.
 ### Dungeon pages
 
 Each dungeon has a page in
-[`content/gameplay/dungeons`](https://github.com/In-Mani-Ylem/wiki/tree/main/content/gameplay/dungeons),
+[`content/world/dungeons`](https://github.com/In-Mani-Ylem/wiki/tree/main/content/world/dungeons),
 for example `shame.md`. Like a creature page, it has a `---` block at the top with
 its levels, and nothing below it. The site turns the block into a tab for each level,
 with a map and the creatures found there. The overview page and each creature's
