@@ -23,6 +23,12 @@
     {"type": "notable-location", "name": "Nujel'm Court", "x": 3721, "y": 1398},
     {"type": "notable-location", "name": "Debtor's Prison", "x": 3713, "y": 1380},
     {"type": "notable-location", "name": "Lycaeum", "x": 4310, "y": 973},
-    {"type": "notable-location", "name": "Prison", "x": 318, "y": 793}
+    {"type": "notable-location", "name": "Prison", "x": 318, "y": 793},
+    {"type": "notable-location", "name": "Yew Crypts", "x": 965, "y": 762},
+    {"type": "notable-location", "name": "The East Mines", "x": 2587, "y": 492},
+    {"type": "notable-location", "name": "Mining Camp", "x": 2590, "y": 532},
+    {"type": "notable-location", "name": "Gypsy Camp", "x": 2533, "y": 654},
+    {"type": "notable-location", "name": "Trappers' Huts", "x": 3342, "y": 576},
+    {"type": "notable-location", "name": "The Dueling Pit", "x": 1397, "y": 3744}
   ]
 }

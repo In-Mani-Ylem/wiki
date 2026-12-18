@@ -133,6 +133,11 @@ export default defineContentConfig({
           y: z.number(),
           // Lowest zoom it shows at: lower for big areas, which can be named from further out.
           zoom: z.number().optional(),
+          // What it names, for its lettering: water (seas, lakes, rivers) is blue, mountains are
+          // spaced capitals. Leave it out for anything else (regions, islands, forests).
+          kind: z.enum(["water", "mountain"]).optional(),
+          // "small" for small features (lakes, groves, single spots): smaller lettering.
+          size: z.enum(["small"]).optional(),
         })),
       }),
     }),

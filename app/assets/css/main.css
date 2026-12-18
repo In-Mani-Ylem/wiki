@@ -50,14 +50,15 @@
 }
 
 /* Place names on the map (content/map/labels/): centred on their point, light lettering with
-   a dark outline so it reads on both sea and land. */
+   a dark outline so it reads on both sea and land. Land names are upright; italic is kept for
+   water, as on old maps. */
 .map-label span {
   position: absolute;
   transform: translate(-50%, -50%);
   white-space: nowrap;
   font-family: Georgia, 'Times New Roman', serif;
   font-size: 13px;
-  font-style: italic;
+  font-style: normal;
   font-weight: 600;
   letter-spacing: 0.03em;
   color: #f5ecd4;
@@ -66,6 +67,39 @@
     0 0 4px rgb(0 0 0 / 0.8);
   pointer-events: none;
   user-select: none;
+}
+
+/* Seas, lakes and rivers: blue italic on a deep blue outline, lightly spaced, as water is
+   lettered on old maps. */
+.map-label span.map-label-water {
+  font-style: italic;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: #7cc4ff;
+  text-shadow:
+    -1px -1px 0 #0a2540, 1px -1px 0 #0a2540, -1px 1px 0 #0a2540, 1px 1px 0 #0a2540,
+    0 0 5px rgb(10 37 64 / 0.9);
+}
+
+/* Mountains: small spaced capitals in warm stone, upright. */
+.map-label span.map-label-mountain {
+  font-size: 11px;
+  font-style: normal;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: #e8d6b0;
+  text-shadow:
+    -1px -1px 0 #2a1c0c, 1px -1px 0 #2a1c0c, -1px 1px 0 #2a1c0c, 1px 1px 0 #2a1c0c,
+    0 0 4px rgb(0 0 0 / 0.8);
+}
+
+/* Small features (lakes, groves, single spots): smaller lettering. */
+.map-label span.map-label-small {
+  font-size: 11px;
+}
+.map-label span.map-label-mountain.map-label-small {
+  font-size: 10px;
 }
 
 /* The pin for a spot someone shared a link to. */

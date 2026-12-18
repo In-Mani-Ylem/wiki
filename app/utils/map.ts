@@ -20,6 +20,10 @@ export interface MapLabel {
   y: number
   /** Lowest zoom it shows at; LABEL_MIN_ZOOM if not given. */
   zoom?: number
+  /** What it names, for its lettering: water is blue, mountains are spaced capitals. */
+  kind?: 'water' | 'mountain'
+  /** "small" for small features (lakes, groves, single spots): smaller lettering. */
+  size?: 'small'
 }
 
 /**

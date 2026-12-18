@@ -283,6 +283,8 @@ function buildLabels() {
   labelLayers = props.labels.map((label) => {
     const text = document.createElement('span')
     text.textContent = label.name
+    if (label.kind) text.classList.add(`map-label-${label.kind}`)
+    if (label.size) text.classList.add(`map-label-${label.size}`)
     const layer = L.marker(toLatLng(label.x, label.y), {
       icon: L.divIcon({ className: 'map-label', html: text, iconSize: undefined }),
       interactive: false,
