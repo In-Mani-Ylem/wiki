@@ -1,0 +1,41 @@
+{
+  "note": "The stonemasonry table on the Carpentry page (components/content/CraftTable.vue). Edit freely. skill is the lowest Carpentry that can make the item, though masonry needs 100 Carpentry to unlock. colored: true means the item takes the colour of the granite it is made from (the granite picked beside the table). notes is text, or a list of texts in square brackets to show as bullet points. art is the item ID in the client (decimal); a piece of several tiles has parts instead, each [x, y, item ID]. After adding or changing art, or a granite's hue, run npm run uo -- crafting.",
+  "craft": "Carpentry",
+  "picker": "Granite",
+  "colors": [
+    {"name": "Plain", "hue": 0},
+    {"name": "Dull copper", "hue": 2419},
+    {"name": "Shadow iron", "hue": 2406},
+    {"name": "Copper", "hue": 2413},
+    {"name": "Bronze", "hue": 2418},
+    {"name": "Gold", "hue": 2213},
+    {"name": "Agapite", "hue": 2425},
+    {"name": "Verite", "hue": 2207},
+    {"name": "Valorite", "hue": 2219}
+  ],
+  "items": [
+    {"name": "Vase", "category": "Decorations", "art": 2886, "skill": 52.5, "materials": "1 granite", "colored": true, "notes": ""},
+    {"name": "Large vase", "category": "Decorations", "art": 2885, "skill": 52.5, "materials": "3 granite", "colored": true, "notes": ""},
+    {"name": "Stone chair", "category": "Furniture", "art": 4632, "skill": 55, "materials": "4 granite", "colored": true, "notes": ""},
+    {"name": "Medium stone table (east)", "category": "Furniture", "parts": [[0, 0, 4610], [0, 1, 4609]], "skill": 65, "materials": "6 granite", "colored": true, "notes": "Made as a deed."},
+    {"name": "Medium stone table (south)", "category": "Furniture", "parts": [[0, 0, 4613], [1, 0, 4612]], "skill": 65, "materials": "6 granite", "colored": true, "notes": "Made as a deed."},
+    {"name": "Large stone table (east)", "category": "Furniture", "parts": [[0, 0, 4610], [0, 1, 4611], [0, 2, 4609]], "skill": 75, "materials": "9 granite", "colored": true, "notes": "Made as a deed."},
+    {"name": "Large stone table (south)", "category": "Furniture", "parts": [[0, 0, 4613], [1, 0, 4614], [2, 0, 4612]], "skill": 75, "materials": "9 granite", "colored": true, "notes": "Made as a deed."},
+    {"name": "Small statue (south)", "category": "Statues", "art": 5018, "skill": 60, "materials": "3 granite", "colored": true, "notes": ""},
+    {"name": "Small statue (north)", "category": "Statues", "art": 5019, "skill": 60, "materials": "3 granite", "colored": true, "notes": ""},
+    {"name": "Small statue (east)", "category": "Statues", "art": 5020, "skill": 60, "materials": "3 granite", "colored": true, "notes": ""},
+    {"name": "Pegasus statuette", "category": "Statues", "art": 5021, "skill": 70, "materials": "4 granite", "colored": true, "notes": ""},
+    {"name": "Keep roof stairs", "category": "Roof stairs", "parts": [[0, 0, 1928, 0], [0, 0, 1928, -20], [0, 0, 1928, -40], [0, 0, 1930, -60], [1, 0, 1928, 0], [0, 1, 1928, 0], [1, 0, 1928, -20], [0, 1, 1928, -20], [1, 0, 1930, -40], [0, 1, 1928, -40], [0, 1, 1930, -60], [1, 1, 1928, 0], [2, 0, 1928, 0], [2, 0, 1930, -20], [1, 1, 1928, -20], [1, 1, 1930, -40], [3, 0, 1930, 0], [2, 1, 1928, 0], [2, 1, 1930, -20], [3, 1, 1930, 0]], "skill": 75, "materials": "25 granite", "colored": true, "notes": ["Added on IMY", "Picture not checked in game"]},
+    {"name": "Castle center roof stairs", "category": "Roof stairs", "parts": [[0, 0, 1928, 0], [0, 0, 1928, -20], [0, 0, 1928, -40], [0, 0, 1930, -60], [1, 0, 1928, 0], [0, 1, 1928, 0], [1, 0, 1928, -20], [0, 1, 1928, -20], [1, 0, 1930, -40], [0, 1, 1928, -40], [0, 1, 1930, -60], [1, 1, 1928, 0], [2, 0, 1928, 0], [2, 0, 1930, -20], [1, 1, 1928, -20], [1, 1, 1930, -40], [3, 0, 1930, 0], [2, 1, 1928, 0], [2, 1, 1930, -20], [3, 1, 1930, 0]], "skill": 75, "materials": "25 granite", "colored": true, "notes": ["Added on IMY", "Picture not checked in game"]},
+    {"name": "Castle SE roof stairs", "category": "Roof stairs", "parts": [[0, 0, 1928, 0], [0, 0, 1928, -20], [0, 0, 1928, -40], [0, 0, 1929, -60], [1, 0, 1928, 0], [0, 1, 1928, 0], [0, 1, 1928, -20], [1, 0, 1928, -20], [1, 0, 1928, -40], [0, 1, 1929, -40], [1, 0, 1929, -60], [1, 1, 1928, 0], [0, 2, 1928, 0], [0, 2, 1929, -20], [1, 1, 1928, -20], [1, 1, 1929, -40], [1, 2, 1928, 0], [0, 3, 1929, 0], [1, 2, 1929, -20], [1, 3, 1929, 0]], "skill": 75, "materials": "25 granite", "colored": true, "notes": ["Added on IMY", "Picture not checked in game"]},
+    {"name": "Castle SW roof stairs", "category": "Roof stairs", "parts": [[0, 0, 1928, 0], [0, 0, 1928, -20], [0, 0, 1928, -40], [0, 0, 1929, -60], [1, 0, 1928, 0], [0, 1, 1928, 0], [0, 1, 1928, -20], [1, 0, 1928, -20], [1, 0, 1928, -40], [0, 1, 1929, -40], [1, 0, 1929, -60], [1, 1, 1928, 0], [0, 2, 1928, 0], [0, 2, 1929, -20], [1, 1, 1928, -20], [1, 1, 1929, -40], [1, 2, 1928, 0], [0, 3, 1929, 0], [1, 2, 1929, -20], [1, 3, 1929, 0]], "skill": 75, "materials": "25 granite", "colored": true, "notes": ["Added on IMY", "Picture not checked in game"]},
+    {"name": "Castle NE roof stairs", "category": "Roof stairs", "parts": [[0, 0, 1928, 0], [0, 0, 1928, -20], [0, 0, 1928, -40], [0, 0, 1929, -60], [1, 0, 1928, 0], [0, 1, 1928, 0], [0, 1, 1928, -20], [1, 0, 1928, -20], [1, 0, 1928, -40], [0, 1, 1929, -40], [1, 0, 1929, -60], [1, 1, 1928, 0], [0, 2, 1928, 0], [0, 2, 1929, -20], [1, 1, 1928, -20], [1, 1, 1929, -40], [1, 2, 1928, 0], [0, 3, 1929, 0], [1, 2, 1929, -20], [1, 3, 1929, 0]], "skill": 75, "materials": "25 granite", "colored": true, "notes": ["Added on IMY", "Picture not checked in game"]},
+    {"name": "Castle NW roof stairs", "category": "Roof stairs", "parts": [[0, 0, 1928, 0], [0, 0, 1928, -20], [0, 0, 1928, -40], [0, 0, 1929, -60], [1, 0, 1928, 0], [0, 1, 1928, 0], [0, 1, 1928, -20], [1, 0, 1928, -20], [1, 0, 1928, -40], [0, 1, 1929, -40], [1, 0, 1929, -60], [1, 1, 1928, 0], [0, 2, 1928, 0], [0, 2, 1929, -20], [1, 1, 1928, -20], [1, 1, 1929, -40], [1, 2, 1928, 0], [0, 3, 1929, 0], [1, 2, 1929, -20], [1, 3, 1929, 0]], "skill": 75, "materials": "25 granite", "colored": true, "notes": ["Added on IMY", "Picture not checked in game"]},
+    {"name": "Sandstone fireplace (east)", "category": "Fireplaces", "parts": [[0, 0, 1161], [0, 1, 1141]], "skill": "?", "materials": "?", "notes": ["Made as a deed", "Added on IMY", "In the style of Trinsic"]},
+    {"name": "Sandstone fireplace (south)", "category": "Fireplaces", "parts": [[-1, 0, 1154], [0, 0, 1147]], "skill": "?", "materials": "?", "notes": ["Made as a deed", "Added on IMY", "In the style of Trinsic"]},
+    {"name": "Grey brick fireplace (east)", "category": "Fireplaces", "parts": [[0, 0, 2365], [0, 1, 2359]], "skill": "?", "materials": "?", "notes": ["Made as a deed", "Added on IMY", "In the style of Lord British's castle"]},
+    {"name": "Grey brick fireplace (south)", "category": "Fireplaces", "parts": [[-1, 0, 2379], [0, 0, 2373]], "skill": "?", "materials": "?", "notes": ["Made as a deed", "Added on IMY", "In the style of Lord British's castle"]},
+    {"name": "Stone fireplace (east)", "category": "Fireplaces", "parts": [[0, 0, 2393], [0, 1, 2387]], "skill": "?", "materials": "?", "notes": ["Made as a deed", "Added on IMY", "In the style of fieldstone houses and the Minoc bank"]},
+    {"name": "Stone fireplace (south)", "category": "Fireplaces", "parts": [[-1, 0, 2407], [0, 0, 2401]], "skill": "?", "materials": "?", "notes": ["Made as a deed", "Added on IMY", "In the style of fieldstone houses and the Minoc bank"]}
+  ]
+}

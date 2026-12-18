@@ -1,9 +1,7 @@
 ---
-title: "Carpentry"
+title: "Carpentry & Stonemasonry"
 sidebar_position: 11
 ---
-
-_Nothing here yet beyond what you can make. Add what you know about Carpentry._
 
 ## What you can make
 
@@ -14,3 +12,15 @@ _Nothing here yet beyond what you can make. Add what you know about Carpentry._
 ::
 
 The list is kept in [`content/data/crafting/carpentry.json`](https://github.com/In-Mani-Ylem/wiki/edit/main/content/data/crafting/carpentry.json). Edit it there to correct an item or add a note.
+
+## Stonemasonry
+
+At 100 Carpentry (GM) you can unlock stonemasonry with the stonemasonry book. It uses your Carpentry skill and turns granite from mining into vases, statues, stone furniture, roof stairs and fireplaces.
+
+- Vases, the stone chair, stone tables, statues and roof stairs take the colour of the granite they are made from. Pick a granite beside the table to see each one in it.
+- Fireplaces are made as deeds and keep their own colours.
+
+::craft-table{set="masonry" prefix="masonry"}
+::
+
+The list is kept in [`content/data/crafting/masonry.json`](https://github.com/In-Mani-Ylem/wiki/edit/main/content/data/crafting/masonry.json). Edit it there to correct an item or add a note.

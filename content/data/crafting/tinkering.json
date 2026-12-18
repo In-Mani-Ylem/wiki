@@ -75,7 +75,6 @@
     {"name": "Large candle", "category": "Miscellaneous", "art": 2598, "skill": 70, "materials": "4 ingots", "colored": true, "notes": "Added on In Mani Ylem."},
     {"name": "Scales", "category": "Miscellaneous", "art": 6226, "skill": 60, "materials": "4 ingots", "colored": true, "notes": ""},
     {"name": "Iron key", "category": "Miscellaneous", "art": 4112, "skill": 20, "materials": "3 ingots", "colored": true, "notes": ""},
-    {"name": "Globe", "category": "Miscellaneous", "art": 4167, "skill": 55, "materials": "4 ingots", "colored": true, "notes": ""},
     {"name": "Spyglass", "category": "Miscellaneous", "art": 5365, "skill": 60, "materials": "4 ingots", "colored": true, "notes": ""},
     {"name": "Lantern", "category": "Miscellaneous", "art": 2597, "skill": 30, "materials": "2 ingots", "colored": true, "notes": ""},
     {"name": "Heating stand", "category": "Miscellaneous", "art": 6217, "skill": 60, "materials": "4 ingots", "colored": true, "notes": ""},

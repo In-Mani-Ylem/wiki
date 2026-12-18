@@ -3,17 +3,18 @@
 // recolours every item that takes its material's colour. Used in a skill's page as
 // ::craft-table{set="tinkering"}.
 // The items are in content/data/crafting/<set>.json. The pictures are the plain art
-// (public/images/items/<key>.png: the item ID, or the tiles of a piece made of several), coloured in the browser the way the client does it, from
+// (public/images/items/<set>/<item name>.png, found by its item ID or tiles in item-art.json), coloured in the browser the way the client does it, from
 // the hue tables in app/data/item-art.json; `npm run uo -- crafting` makes both.
 // The picked colour, category and sort are kept in the address (?metal=, ?wood=: the picker's
-// name, ?category= and ?sort=), so a view can be linked to.
+// name, ?category= and ?sort=), so a view can be linked to. A page with two tables gives the second
+// a prefix, as ::craft-table{set="masonry" prefix="masonry"}, so its keys (?masonry-sort=) are its own.
 
 import { joinURL } from 'ufo'
 import itemArt from '~/data/item-art.json'
 
-const props = defineProps<{ set: string }>()
+const props = defineProps<{ set: string, prefix?: string }>()
 
-interface ArtInfo { w: number, h: number, partial?: boolean }
+interface ArtInfo { file: string, w: number, h: number, partial?: boolean }
 const ART = itemArt.art as Record<string, ArtInfo>
 const HUES = itemArt.hues as Record<string, number[][]>
 
@@ -32,14 +33,18 @@ const categories = computed(() => [...new Set(items.value.map(i => i.category))]
 const route = useRoute()
 const router = useRouter()
 const slug = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-')
-const query = (key: string) => (typeof route.query[key] === 'string' ? route.query[key] : '')
+const keyName = (key: string) => (props.prefix ? `${props.prefix}-${key}` : key)
+const query = (key: string) => {
+  const v = route.query[keyName(key)]
+  return typeof v === 'string' ? v : ''
+}
 
 const colorKey = computed(() => slug(picker.value))
 const color = computed(() => colors.value.find(c => slug(c.name) === query(colorKey.value)) ?? colors.value[0])
 const category = computed(() => categories.value.find(c => slug(c) === query('category')) ?? null)
 
 function setQuery(key: string, value: string | null) {
-  router.replace({ query: { ...route.query, [key]: value || undefined }, hash: route.hash })
+  router.replace({ query: { ...route.query, [keyName(key)]: value || undefined }, hash: route.hash })
 }
 const pickColor = (name: string) => setQuery(colorKey.value, name === colors.value[0]?.name ? null : slug(name))
 const pickCategory = (name: string | null) => setQuery('category', name && slug(name))
@@ -109,7 +114,8 @@ const loaded = ref(false)
 const failed = ref(false)
 
 async function loadArt() {
-  const keys = [...new Set(items.value.map(keyOf).filter((k): k is string => k !== undefined))]
+  // Only pictures the export has made: an item added since has none until it is run again.
+  const keys = [...new Set(items.value.map(keyOf).filter((k): k is string => k !== undefined && !!ART[k]))]
   await Promise.all(keys.map(id => new Promise<void>((resolve, reject) => {
     const img = new Image()
     img.onload = () => {
@@ -122,7 +128,7 @@ async function loadArt() {
       resolve()
     }
     img.onerror = () => reject(new Error(`Missing art ${id}`))
-    img.src = joinURL(app.baseURL, 'images/items', `${id}.png`)
+    img.src = joinURL(app.baseURL, 'images/items', `${ART[id]!.file}.png`)
   })))
 }
 

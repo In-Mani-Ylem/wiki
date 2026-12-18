@@ -76,9 +76,9 @@ After adding an item, changing an item's art, or changing a colour's hue, run:
 npm run uo -- crafting
 ```
 
-A piece made of several tiles, such as a bed, has `"parts"` in place of `"art"`: each tile as `[x, y, item ID]`, laid out as in the Manifests section below. Its picture is saved as `<x>.<y>.<id>_<x>.<y>.<id>….png`.
+A piece made of several tiles, such as a bed, has `"parts"` in place of `"art"`: each tile as `[x, y, item ID]`, laid out as in the Manifests section below.
 
-It writes each item's plain art to `public/images/items/<item ID>.png`, and the pickers' colours and the art sizes to `app/data/item-art.json`, and removes pictures no item uses any more. Editing names, skills, materials or notes needs no export.
+It writes each item's plain art to `public/images/items/<set>/<item name>.png` (such as `carpentry/small-bed-south.png`), and the pickers' colours, the art sizes and which file shows which item to `app/data/item-art.json`, and removes pictures no item uses any more. Items that share a picture, such as the ring and the gold wedding band, share the file named after the first of them. Editing skills, materials or notes needs no export. After renaming an item the table still finds its picture, and the next export renames the file to match.
 
 To add an item to a table:
 
@@ -88,7 +88,7 @@ To add an item to a table:
 4. Run `npm run uo -- crafting`, then look at the page with `npm run dev`.
 5. Commit the JSON together with the new files in `public/images/items/` and `app/data/item-art.json`.
 
-To add a table for another skill, copy an existing set file, write its `craft`, `picker` and `colors`, and put `::craft-table{set="<file name>"}` and `::` in the skill's page.
+To add a table for another skill, copy an existing set file, write its `craft`, `picker` and `colors`, and put `::craft-table{set="<file name>"}` and `::` in the skill's page. A second table on the same page needs a `prefix`, so its choices are kept apart in the address: the Carpentry page's stonemasonry table is `::craft-table{set="masonry" prefix="masonry"}`, which uses `?masonry-sort=` and so on.
 
 ## Hues
 

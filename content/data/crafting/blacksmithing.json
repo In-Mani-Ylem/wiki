@@ -25,7 +25,7 @@
     {"name": "Platemail gloves", "category": "Platemail", "art": 5140, "skill": 78.9, "materials": "12 ingots", "colored": true, "notes": ""},
     {"name": "Platemail gorget", "category": "Platemail", "art": 5139, "skill": 76.4, "materials": "10 ingots", "colored": true, "notes": ""},
     {"name": "Platemail leggings", "category": "Platemail", "art": 5137, "skill": 91.8, "materials": "20 ingots", "colored": true, "notes": ""},
-    {"name": "Platemail tunic", "category": "Platemail", "art": 5141, "skill": 75, "materials": "25 ingots", "colored": true, "notes": ""},
+    {"name": "Platemail tunic", "category": "Platemail", "art": 5141, "skill": 96, "materials": "25 ingots", "colored": true, "notes": ""},
     {"name": "Female platemail", "category": "Platemail", "art": 7172, "skill": 64.1, "materials": "20 ingots", "colored": true, "notes": ""},
     {"name": "Bascinet", "category": "Helmets", "art": 5132, "skill": 8.3, "materials": "15 ingots", "colored": true, "notes": ""},
     {"name": "Close helmet", "category": "Helmets", "art": 5128, "skill": 37.9, "materials": "15 ingots", "colored": true, "notes": ""},
