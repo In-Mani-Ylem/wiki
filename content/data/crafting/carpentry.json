@@ -49,7 +49,7 @@
     {"name": "Quarter staff", "category": "Weapons and armor", "art": 3721, "skill": 73.6, "materials": "6 boards", "colored": true, "notes": ""},
     {"name": "Gnarled staff", "category": "Weapons and armor", "art": 5112, "skill": 78.9, "materials": "7 boards", "colored": true, "notes": ""},
     {"name": "Wooden shield", "category": "Weapons and armor", "art": 7034, "skill": 52.6, "materials": "9 boards", "colored": true, "notes": ""},
-    {"name": "Club", "category": "Weapons and armor", "art": 5044, "skill": 0, "materials": "?", "colored": true, "notes": "Added on IMY."},
+    {"name": "Club", "category": "Weapons and armor", "art": 5044, "skill": 0, "materials": "2 boards", "colored": true, "notes": "Added on IMY."},
     {"name": "Fishing pole", "category": "Weapons and armor", "art": 3520, "skill": 68.4, "requires": {"Tailoring": 40}, "materials": "5 boards, 5 cloth", "notes": ""},
     {"name": "Lap harp", "category": "Instruments", "art": 3762, "skill": 63.1, "requires": {"Musicianship": 45}, "materials": "20 boards, 10 cloth", "notes": ""},
     {"name": "Standing harp", "category": "Instruments", "art": 3761, "skill": 78.9, "requires": {"Musicianship": 45}, "materials": "35 boards, 15 cloth", "notes": ""},
