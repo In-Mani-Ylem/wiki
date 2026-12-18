@@ -25,5 +25,6 @@ dungeon:
     - "Bull Frog"
     - "Sewer Rat"
     - "Giant Rat"
+    - "Ratman"
     description: "A large city like Britain of course needs somewhere to get rid of all their sewage, that is where the Britain Sewers come into the picture. Besides their function as a sewer the sewers also provide passage from Britannia and into the Lost Lands."
 ---
