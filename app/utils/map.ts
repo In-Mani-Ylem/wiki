@@ -8,6 +8,8 @@ export interface MapMarker {
   /** Popup page: the name of a file in content/map/, without ".md". */
   content?: string
   note?: string
+  /** A wiki page about the place, linked from the popup. */
+  link?: string
 }
 
 /** A place name written on the map, from the labels list of a JSON file in content/map/labels/. */

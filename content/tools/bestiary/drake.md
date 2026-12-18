@@ -51,4 +51,6 @@ creature:
 
 ## Notes
 
-_No notes yet. Know something about this creature? [Edit this page on GitHub](https://github.com/In-Mani-Ylem/wiki/edit/main/content/tools/bestiary/drake.md) and add it here._
+Drakes on In Mani Ylem come in several colours: red, gray, golden, blue and black.
+
+_Know more about this creature? [Edit this page on GitHub](https://github.com/In-Mani-Ylem/wiki/edit/main/content/tools/bestiary/drake.md) and add it here._

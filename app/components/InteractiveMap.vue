@@ -514,6 +514,17 @@ onBeforeUnmount(() => {
           <!-- Where it is, and a link to it. -->
           <div class="map-popup-foot flex items-center gap-1">
             <span class="mr-auto font-mono">{{ activeTile?.x }}, {{ activeTile?.y }}</span>
+            <NuxtLink
+              v-if="activeMarker?.link"
+              :to="activeMarker.link"
+              class="map-popup-button"
+            >
+              <UIcon
+                name="i-lucide-book-open"
+                class="size-3"
+              />
+              Open page
+            </NuxtLink>
             <button
               v-if="isDev && active.kind === 'spot'"
               type="button"

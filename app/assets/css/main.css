@@ -122,6 +122,11 @@
   border-radius: 2px;
   cursor: pointer;
 }
+/* A link styled as a popup button (a marker's wiki page): the popup's colours, not Leaflet's blue. */
+.leaflet-container .map-popup a.map-popup-button {
+  color: inherit;
+  text-decoration: none;
+}
 .map-popup .map-popup-button:focus-visible {
   outline: 2px solid currentColor;
 }

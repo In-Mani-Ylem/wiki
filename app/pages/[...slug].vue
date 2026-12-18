@@ -94,6 +94,15 @@ useSeoMeta({
         />
       </template>
 
+      <!-- Dungeon pages: levels with their maps and creatures, above the notes. -->
+      <DungeonInfo
+        v-if="page.dungeon"
+        :dungeon="page.dungeon"
+        :name="page.title"
+        :path="page.path"
+        class="mb-10"
+      />
+
       <ContentRenderer :value="page" />
 
       <!-- No previous/next links in the bestiary: its pages aren't a reading order. -->

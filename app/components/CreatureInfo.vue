@@ -49,6 +49,26 @@ const rares = computed(() =>
     .map(linkOf),
 );
 
+// The dungeon levels this creature spawns on, from the dungeon pages (app/utils/dungeons.ts).
+const { data: dungeonPages } = useAsyncData("dungeon-spawns", () =>
+  queryCollection("content")
+    .where("path", "LIKE", `${DUNGEONS_PATH}/%`)
+    .select("path", "title", "dungeon")
+    .all(),
+);
+const foundIn = computed(() => {
+  const spots = spawnIndex((dungeonPages.value ?? []) as { path: string; title: string; dungeon?: Dungeon | null }[]).get(slug.value) ?? [];
+  // One entry per dungeon, with its levels.
+  const byDungeon = new Map<string, { path: string; dungeon: string; levels: { name: string; index: number }[]; unverified: boolean }>();
+  for (const s of spots) {
+    const d = byDungeon.get(s.path) ?? { path: s.path, dungeon: s.dungeon, levels: [], unverified: false };
+    d.levels.push({ name: s.level, index: s.levelIndex });
+    if (s.source !== "imy") d.unverified = true;
+    byDungeon.set(s.path, d);
+  }
+  return [...byDungeon.values()];
+});
+
 const fmtChance = (c: Value) =>
   typeof c === "string"
     ? c
@@ -162,6 +182,31 @@ const hasLoot = computed(
             skill
           </span>
         </p>
+        <div v-if="foundIn.length" class="flex items-start gap-2">
+          <UIcon name="i-lucide-castle" class="mt-0.5 size-4 shrink-0 text-primary" />
+          <div class="flex flex-wrap items-center gap-1.5">
+            <span>Found in</span>
+            <span
+              v-for="d in foundIn"
+              :key="d.path"
+              class="inline-flex flex-wrap items-center gap-x-1 rounded-md border border-default bg-elevated/60 px-2 py-0.5"
+            >
+              <ULink :to="d.path" class="font-semibold hover:text-primary">{{ d.dungeon }}</ULink>
+              <template v-for="l in d.levels.filter(l => l.name !== d.dungeon)" :key="l.index">
+                <ULink
+                  :to="{ path: d.path, query: { level: levelParam(l.index) } }"
+                  class="text-xs text-muted underline underline-offset-2 hover:text-primary"
+                >{{ l.name.replace(/^Level /, "L") }}</ULink>
+              </template>
+              <UIcon
+                v-if="d.unverified"
+                name="i-lucide-circle-help"
+                class="size-3.5 text-warning"
+                title="Spawn copied from Stratics, not yet checked for In Mani Ylem"
+              />
+            </span>
+          </div>
+        </div>
         <div v-if="creature.appearances?.length" class="space-y-1">
           <p class="text-muted">Other looks</p>
           <div class="flex flex-wrap gap-2">
