@@ -3,6 +3,9 @@
 # To correct the creature values here, edit them and set data_source: edited,
 # so the export keeps your values instead of overwriting them.
 title: Ophidian Mage
+aliases:
+- Ophidian Apprentice Mage
+- Ophidian Shaman
 navigation: false
 creature:
   data_source: servuo

@@ -59,6 +59,10 @@ export default defineContentConfig({
         source: z.string().optional(),
         // Menu order, lower first.
         sidebar_position: z.number().optional(),
+        // Bestiary pages: other names players know the creature by, such as the names it has in
+        // game ("Ophidian Justicar" for the Ophidian Archmage). The Bestiary and Dungeons searches
+        // match them too.
+        aliases: z.array(z.string()).optional(),
         // Bestiary pages (content/tools/bestiary/*.md).
         creature: z.object({
           // 'servuo' = values exported from ServUO's defaults (shows a disclaimer).

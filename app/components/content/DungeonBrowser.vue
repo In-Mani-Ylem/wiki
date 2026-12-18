@@ -17,7 +17,7 @@ const { data } = await useAsyncData('dungeon-browser', async () => {
       .all(),
     queryCollection('content')
       .where('path', 'LIKE', '/tools/bestiary/%')
-      .select('path', 'title', 'creature')
+      .select('path', 'title', 'creature', 'aliases')
       .all(),
   ])
   return { dungeons, creatures }
@@ -62,13 +62,19 @@ const search = ref(typeof route.query.q === 'string' ? route.query.q : '')
 watch(search, q => router.replace({ query: { ...route.query, q: q.trim() || undefined } }))
 const query = computed(() => search.value.trim().toLowerCase())
 
+// A creature's other names (its Bestiary page's aliases, e.g. in-game names), lowercased.
+const aliases = computed(() => new Map((data.value?.creatures ?? [])
+  .map(c => [c.path.split('/').pop()!, (c.aliases ?? []).map(a => a.toLowerCase())])))
+const creatureMatches = (name: string, q: string) =>
+  name.toLowerCase().includes(q) || (aliases.value.get(creatureSlug(name)) ?? []).some(a => a.includes(q))
+
 // For each dungeon, the levels whose creatures match the search.
 const results = computed(() => dungeons.value.map((d) => {
   const q = query.value
   const nameMatch = !q || d.title.toLowerCase().includes(q)
   const levels = q
     ? d.dungeon!.levels
-        .map((l, i) => ({ level: l, index: i, matches: (l.spawn ?? []).filter(s => s.toLowerCase().includes(q)) }))
+        .map((l, i) => ({ level: l, index: i, matches: (l.spawn ?? []).filter(s => creatureMatches(s, q)) }))
         .filter(m => m.matches.length)
     : []
   return { page: d, nameMatch, levels }

@@ -283,6 +283,10 @@ careful with indentation and dashes: the `---` block is strict, and a broken
 one stops the site from building. If you're unsure, put the correction in the
 Notes instead.
 
+**Other names.** If players know a creature by another name, such as its name in game, list
+it under `aliases:` near the top of the page (next to `title:`, not inside `creature:`). The
+Bestiary and Dungeons search boxes then find the page under that name too.
+
 **Not sure of a number?** Write it with a `?` (`min_skill: 95?`), or as a
 range (`90-100`) or a word (`unknown`). The page shows it exactly as written.
 

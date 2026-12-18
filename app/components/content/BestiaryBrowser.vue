@@ -12,7 +12,7 @@ const router = useRouter()
 const { data: creatures } = await useAsyncData('bestiary-list', () =>
   queryCollection('content')
     .where('path', 'LIKE', '/tools/bestiary/%')
-    .select('path', 'title', 'creature')
+    .select('path', 'title', 'creature', 'aliases')
     .all(),
 )
 
@@ -80,7 +80,7 @@ const filtered = computed(() => {
     (type.value === 'all' || labelsOf(c.creature!).includes(type.value))
     && (slayer.value === 'all' || (c.creature!.slayers ?? []).includes(slayer.value))
     && (dungeon.value === 'all' || !!dungeonCreatures.value.get(dungeon.value)?.has(slugOf(c.path)))
-    && (!q || c.title.toLowerCase().includes(q)),
+    && (!q || c.title.toLowerCase().includes(q) || (c.aliases ?? []).some(a => a.toLowerCase().includes(q))),
   )
 })
 
