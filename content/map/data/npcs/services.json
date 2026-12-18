@@ -20,6 +20,7 @@
     {"type": "bank", "name": "Bank of Nujel'm", "x": 3764, "y": 1319},
     {"type": "bank", "name": "Serpent Isle Bank", "x": 2880, "y": 3472},
     {"type": "bank", "name": "Orc Cave Bank", "x": 5348, "y": 2002, "note": "for Orc players only"},
+    {"type": "bank", "name": "Bank", "x": 809, "y": 2185},
 
     {"type": "inn-keeper", "name": "The Scholar's Inn", "x": 4394, "y": 1163},
     {"type": "inn-keeper", "name": "Empath Abbey Inn", "x": 608, "y": 818},
@@ -63,6 +64,7 @@
     {"type": "stable", "name": "Southside Stables", "x": 5668, "y": 3285},
     {"type": "stable", "name": "Serpents Hold Stablery", "x": 2904, "y": 3516},
     {"type": "stable", "name": "Yew Stables", "x": 649, "y": 944},
+    {"type": "stable", "name": "Stables", "x": 868, "y": 2315},
 
     {"type": "tavern", "name": "The Mage's Mug", "x": 4480, "y": 1062},
     {"type": "tavern", "name": "The Shattered Skull", "x": 556, "y": 2178},

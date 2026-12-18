@@ -47,6 +47,7 @@
     {"type": "blacksmith", "name": "Cutlass Smithing", "x": 2635, "y": 2082},
     {"type": "blacksmith", "name": "Public Smithing", "x": 3556, "y": 1203},
     {"type": "blacksmith", "name": "Nujel'm Blacksmith", "x": 3548, "y": 1187},
+    {"type": "blacksmith", "name": "Blacksmith", "x": 748, "y": 2268},
 
     {"type": "bowyer", "name": "The Sturdy Bow", "x": 565, "y": 966},
     {"type": "bowyer", "name": "Great Oak Bowyer", "x": 621, "y": 1148},
@@ -54,6 +55,7 @@
     {"type": "bowyer", "name": "Trinsic Fine Skins", "x": 1987, "y": 2865},
     {"type": "bowyer", "name": "Silver Serpent Bows", "x": 3048, "y": 3366},
     {"type": "bowyer", "name": "Nujel'm Bowyer", "x": 3548, "y": 1194},
+    {"type": "bowyer", "name": "Not Ragnar's Hideout", "x": 748, "y": 2142},
 
     {"type": "butcher", "name": "The Fatted Calf", "x": 4392, "y": 1132},
     {"type": "butcher", "name": "Yew's Finest Cuts", "x": 532, "y": 1011},
@@ -78,6 +80,7 @@
     {"type": "carpenter", "name": "The Saw Horse", "x": 1429, "y": 1594},
     {"type": "carpenter", "name": "The Carpentry House", "x": 5691, "y": 3208},
     {"type": "carpenter", "name": "Violente Woodworks", "x": 2626, "y": 2098},
+    {"type": "carpenter", "name": "Carpenter & Tinker", "x": 740, "y": 2347},
 
     {"type": "farmer", "name": "Farmer's Market", "x": 4476, "y": 1082},
     {"type": "farmer", "name": "Farmer's Market", "x": 3021, "y": 763},
@@ -103,6 +106,7 @@
     {"type": "healer", "name": "The Healing Hand", "x": 5732, "y": 3220},
     {"type": "healer", "name": "Healer of Buccaneer's Den", "x": 2707, "y": 2140},
     {"type": "healer", "name": "Healer of Magincia", "x": 3688, "y": 2229},
+    {"type": "healer", "name": "Healer", "x": 788, "y": 2219},
 
     {"type": "real-estate", "name": "Real Estate Office", "x": 4478, "y": 1126},
     {"type": "real-estate", "name": "Real Estate Office", "x": 1849, "y": 2827},
@@ -118,6 +122,7 @@
     {"type": "jeweler", "name": "Jewel of the Isle", "x": 3776, "y": 1167},
     {"type": "jeweler", "name": "The Family Jewels", "x": 3662, "y": 2187},
     {"type": "jeweler", "name": "Ill Gotten Jewels", "x": 2715, "y": 2213},
+    {"type": "jeweler", "name": "Blood Diamonds", "x": 893, "y": 2393},
 
     {"type": "mage", "name": "The Lycaeum", "note": "6 inscriptionists", "x": 4310, "y": 982},
     {"type": "mage", "name": "Masters of Illusion", "x": 4623, "y": 1205},
@@ -137,6 +142,7 @@
     {"type": "mage", "name": "Encyclopedia Magicka", "note": "3 vendors, runes/reagents", "x": 4546, "y": 862},
     {"type": "mage", "name": "Magincia's Magica", "note": "3 vendors, runes/reagents", "x": 3701, "y": 2219},
     {"type": "mage", "name": "Blood Red Reagents", "x": 2748, "y": 2116},
+    {"type": "mage", "name": "Skara Brae Sorcerer's Guild", "x": 801, "y": 2268},
 
     {"type": "musical-instrument", "name": "The Mystical Lute", "x": 2419, "y": 553},
     {"type": "musical-instrument", "name": "The Bardic Guild", "x": 3664, "y": 2531},
@@ -166,6 +172,7 @@
     {"type": "provisioner", "name": "The Supply Depot", "x": 5212, "y": 4008},
     {"type": "provisioner", "name": "Adventure Outfitters", "x": 5733, "y": 3262},
     {"type": "provisioner", "name": "Pirate's Provisioner", "x": 2733, "y": 2251},
+    {"type": "provisioner", "name": "Murderer's Provisions", "x": 821, "y": 2195},
 
     {"type": "reagents", "name": "Moonglow's Finest Alchemy", "x": 4453, "y": 1083},
     {"type": "reagents", "name": "Moonglow Reagent Shop", "x": 4413, "y": 1111},
@@ -227,6 +234,7 @@
     {"type": "tinker", "name": "Tinker's Guild", "x": 1423, "y": 1654},
     {"type": "tinker", "name": "Tinker's Paradise", "x": 5723, "y": 3242},
     {"type": "tinker", "name": "Tinker of the Isle", "x": 2937, "y": 3507},
-    {"type": "tinker", "name": "Terrible Tools", "x": 2756, "y": 2221}
+    {"type": "tinker", "name": "Terrible Tools", "x": 2756, "y": 2221},
+    {"type": "tinker", "name": "Carpenter & Tinker", "x": 740, "y": 2347}
   ]
 }
