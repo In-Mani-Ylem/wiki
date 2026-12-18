@@ -9,7 +9,7 @@ description: "Every dungeon in Felucca, level by level: maps, coordinates and wh
 Every dungeon on In Mani Ylem, level by level. Search for a dungeon, or for a creature to see every level it spawns on. Open a dungeon for maps of each level with in-game coordinates, and the creatures there.
 
 :::note
-The creature lists have been checked on In Mani Ylem, unless a level is marked **From Stratics, unverified**. Not checked yet: Wind, and level 3 of Wrong. The level descriptions come from [UO Stratics](https://uo.stratics.com/).
+The creature lists have been checked on In Mani Ylem, unless a level is marked **From Stratics, unverified**. Not checked yet: level 3 of Wrong. The level descriptions come from [UO Stratics](https://uo.stratics.com/).
 :::
 
 ::dungeon-browser
