@@ -8,14 +8,12 @@ dungeon:
   levels:
   - name: "Entrance"
     bounds: {x: 2834, y: 3336, width: 180, height: 140}
-    spawn_source: imy
     spawn: []
     description: "The Britannian entrance to the Fire Dungeon can be found in the cliffs just next to the north docks of Serpent's Hold."
     points:
     - {name: "Entrance", x: 2924, y: 3406}
   - name: "Lost Lands entrance"
     bounds: {x: 5667, y: 2839, width: 180, height: 140}
-    spawn_source: imy
     spawn: []
     description: "The Entrance to the Fire Dungeon in the Lost Lands can be found in Sak Teb, which is the volcanic region of the desert just north of the village of Papua."
     points:
@@ -24,7 +22,6 @@ dungeon:
     bounds: {x: 5661, y: 1280, width: 227, height: 243}
     hide:
     - {x: 5661, y: 1280, width: 103, height: 122}
-    spawn_source: imy
     spawn:
     - "Lava Lizard"
     - "Fire Elemental"
@@ -45,7 +42,6 @@ dungeon:
     bounds: {x: 5630, y: 1280, width: 137, height: 177}
     hide:
     - {x: 5662, y: 1402, width: 105, height: 55}
-    spawn_source: imy
     spawn:
     - "Fire Elemental"
     - "Hell Hound"

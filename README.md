@@ -316,20 +316,16 @@ dungeon:
   levels:
   - name: "Level 1"
     bounds: {x: 5376, y: 512, width: 143, height: 128}   # the level's part of the world map
-    spawn_source: stratics           # stratics = copied from UO Stratics, imy = checked here
     spawn:                           # creature names; ones with a Bestiary page get a picture and link
     - "Lizardman"
     description: "What this level is like."
 ```
 
-**Correcting the spawn.** Most lists started out as UO Stratics' lists for the
-official servers, which are often wrong for In Mani Ylem. Fix the names under
-`spawn:` for a level you know, and change `spawn_source: stratics` to
-`spawn_source: imy`. The "From Stratics, unverified" label then disappears
-from that level. Use each creature's name as it appears in the Bestiary, in
-the singular ("Lich Lord", not "Lich Lords"), so it gets linked.
-If you've checked that nothing spawns on a level, write `spawn: []` with
-`spawn_source: imy`. The page then says "Nothing spawns here."
+**Correcting the spawn.** The lists have been checked on In Mani Ylem. If one is
+wrong, fix the names under `spawn:`. Use each creature's name as it appears in
+the Bestiary, in the singular ("Lich Lord", not "Lich Lords"), so it gets linked.
+If nothing spawns on a level, write `spawn: []`. The page then says "Nothing
+spawns here."
 
 ### Not comfortable editing?
 

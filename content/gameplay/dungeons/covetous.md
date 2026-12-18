@@ -8,7 +8,6 @@ dungeon:
   levels:
     - name: "Entrance"
       bounds: { x: 2408, y: 847, width: 180, height: 140 }
-      spawn_source: imy
       spawn: []
       description: "This cave entrance in the mountains of Avarice leads to what was once the richest mines in the land, but that all changed when the miners got too deep into the mountain and uncovered the horrors that inhabited them."
       points:
@@ -17,7 +16,6 @@ dungeon:
       bounds: { x: 5376, y: 1843, width: 136, height: 123 }
       hide:
         - {x: 5430, y: 1951, width: 54, height: 15}
-      spawn_source: imy
       spawn:
         - "Harpy"
         - "Gazer"
@@ -29,7 +27,6 @@ dungeon:
       bounds: { x: 5380, y: 1944, width: 242, height: 103 }
       hide:
         - {x: 5391, y: 1944, width: 11, height: 16}
-      spawn_source: imy
       spawn:
         - "Giant Black Widow"
         - "Headless One"
@@ -44,7 +41,6 @@ dungeon:
       bounds: { x: 5528, y: 1816, width: 106, height: 118 }
       hide:
         - {x: 5528, y: 1816, width: 16, height: 4}
-      spawn_source: imy
       spawn:
         - "Shade"
         - "Wraith"
@@ -60,7 +56,6 @@ dungeon:
       bounds: { x: 5493, y: 1792, width: 69, height: 34 }
       hide:
         - {x: 5555, y: 1823, width: 7, height: 3}
-      spawn_source: imy
       spawn:
         - "Mummy"
         - "Rotting Corpse"
@@ -71,7 +66,6 @@ dungeon:
       description: "The fourth level of Dungeon Covetous is often referred to as the prison level. It looks as though it once served as a prison for the upstairs keep. Ways on: stairs up to level 3."
     - name: "Level 5"
       bounds: { x: 5397, y: 1787, width: 89, height: 48 }
-      spawn_source: imy
       spawn:
         - "Drake"
         - "Dragon"

@@ -8,7 +8,6 @@ dungeon:
   levels:
   - name: "Entrance"
     bounds: {x: 929, y: 1378, width: 180, height: 140}
-    spawn_source: imy
     spawn:
     - "Gazer"
     - "Ettin"
@@ -20,7 +19,6 @@ dungeon:
     - {name: "Entrance", x: 1019, y: 1448}
   - name: "Level 1"
     bounds: {x: 5124, y: 1938, width: 44, height: 89}
-    spawn_source: imy
     spawn:
     - "Orc"
     - "Orcish Lord"
@@ -28,7 +26,6 @@ dungeon:
     description: "On the first level of the Orc Cave, the Orcs have made an extra barricade to stop those enemies who make it past the many Orcs patrolling the woods outside. Ways on: exit from the cave, down to level 2."
   - name: "Level 2"
     bounds: {x: 5280, y: 1280, width: 95, height: 111}
-    spawn_source: imy
     spawn:
     - "Orc"
     - "Cow"
@@ -43,7 +40,6 @@ dungeon:
     hide:
     - {x: 5262, y: 1963, width: 4, height: 16}
     - {x: 5262, y: 2048, width: 107, height: 3}
-    spawn_source: imy
     spawn:
     - "Orc"
     - "Orcish Lord"

@@ -148,12 +148,6 @@ const levelLink = (path: string, index: number) => ({ path, query: { level: leve
               >
                 <span class="font-semibold text-primary">{{ m.level.name }}</span>
                 <span class="truncate text-muted">{{ m.matches.join(', ') }}</span>
-                <UIcon
-                  v-if="m.level.spawn_source === 'stratics'"
-                  name="i-lucide-circle-help"
-                  class="ml-auto size-3.5 shrink-0 text-warning"
-                  title="From Stratics, unverified"
-                />
               </NuxtLink>
             </li>
           </ul>

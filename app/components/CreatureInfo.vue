@@ -59,11 +59,10 @@ const { data: dungeonPages } = useAsyncData("dungeon-spawns", () =>
 const foundIn = computed(() => {
   const spots = spawnIndex((dungeonPages.value ?? []) as { path: string; title: string; dungeon?: Dungeon | null }[]).get(slug.value) ?? [];
   // One entry per dungeon, with its levels.
-  const byDungeon = new Map<string, { path: string; dungeon: string; levels: { name: string; index: number }[]; unverified: boolean }>();
+  const byDungeon = new Map<string, { path: string; dungeon: string; levels: { name: string; index: number }[] }>();
   for (const s of spots) {
-    const d = byDungeon.get(s.path) ?? { path: s.path, dungeon: s.dungeon, levels: [], unverified: false };
+    const d = byDungeon.get(s.path) ?? { path: s.path, dungeon: s.dungeon, levels: [] };
     d.levels.push({ name: s.level, index: s.levelIndex });
-    if (s.source !== "imy") d.unverified = true;
     byDungeon.set(s.path, d);
   }
   return [...byDungeon.values()];
@@ -198,12 +197,6 @@ const hasLoot = computed(
                   class="text-xs text-muted underline underline-offset-2 hover:text-primary"
                 >{{ l.name.replace(/^Level /, "L") }}</ULink>
               </template>
-              <UIcon
-                v-if="d.unverified"
-                name="i-lucide-circle-help"
-                class="size-3.5 text-warning"
-                title="Spawn copied from Stratics, not yet checked for In Mani Ylem"
-              />
             </span>
           </div>
         </div>

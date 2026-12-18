@@ -8,7 +8,6 @@ dungeon:
   levels:
   - name: "Entrance"
     bounds: {x: 1085, y: 2567, width: 180, height: 140}
-    spawn_source: imy
     spawn: []
     description: "On the southwestern side of the Dragonhame Mountains west of Trinsic lies the entrance to one of the most dangerous places in Britannia, Dungeon Destard. Dungeon Destard would probably best be described as a Dragon lair, but the sheer number of Dragons in there makes the word lair a bit too small really."
     points:
@@ -21,7 +20,6 @@ dungeon:
     - {x: 5114, y: 764, width: 6, height: 250}
     - {x: 5114, y: 923, width: 41, height: 91}
     - {x: 5114, y: 987, width: 81, height: 27}
-    spawn_source: imy
     spawn:
     - "Drake"
     - "Dragon"
@@ -33,7 +31,6 @@ dungeon:
     bounds: {x: 5116, y: 789, width: 72, height: 100}
     hide:
     - {x: 5116, y: 789, width: 4, height: 100}
-    spawn_source: imy
     spawn:
     - "Drake"
     - "Daemon"
@@ -44,7 +41,6 @@ dungeon:
     hide:
     - {x: 5156, y: 950, width: 45, height: 27}
     - {x: 5175, y: 950, width: 26, height: 36}
-    spawn_source: imy
     spawn:
     - "Ancient Wyrm"
     - "Wyvern"

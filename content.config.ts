@@ -35,9 +35,6 @@ const dungeonLevel = z.object({
   // Rectangles inside `bounds` that belong to another level (levels sit close together on the
   // world map), darkened like everything outside the level.
   hide: z.array(z.object({ x: z.number(), y: z.number(), width: z.number(), height: z.number() })).optional(),
-  // Where the spawn list comes from: 'imy' = checked for In Mani Ylem, 'stratics' = copied
-  // from UO Stratics (Felucca on the official servers), which may well differ here.
-  spawn_source: z.enum(["imy", "stratics"]).optional(),
   // Creature names. Names that match a Bestiary page link to it.
   spawn: z.array(z.string()).optional(),
   description: z.string().optional(),

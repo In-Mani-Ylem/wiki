@@ -7,7 +7,6 @@ dungeon:
   levels:
   - name: "Keep"
     bounds: {x: 5336, y: 3050, width: 180, height: 140}
-    spawn_source: imy
     spawn:
     - "Terathan Warrior"
     - "Terathan Drone"
@@ -19,7 +18,6 @@ dungeon:
     hide:
     - {x: 5376, y: 1536, width: 1, height: 240}
     - {x: 5119, y: 1525, width: 1, height: 273}
-    spawn_source: imy
     spawn:
     - "Ophidian Mage"
     - "Ophidian Warrior"

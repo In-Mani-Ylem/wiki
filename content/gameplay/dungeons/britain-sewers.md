@@ -7,20 +7,17 @@ dungeon:
   levels:
   - name: "Entrance"
     bounds: {x: 1400, y: 1569, width: 180, height: 140}
-    spawn_source: imy
     spawn: []
     points:
     - {name: "Entrance", x: 1490, y: 1639}
   - name: "Lost Lands entrance"
     bounds: {x: 5985, y: 3260, width: 180, height: 140}
-    spawn_source: imy
     spawn: []
     description: "The entrance to the Britain Sewers in the Lost Lands can be found in the cliffs in the northeast corner of Hoppers Bog, the massive swamp east of Papua. Ways on: ladder up to the streets of Britain, cave exit to Hoppers Bog."
     points:
     - {name: "Entrance", x: 6075, y: 3330}
   - name: "Sewers"
     bounds: {x: 6022, y: 1422, width: 127, height: 92}
-    spawn_source: imy
     spawn:
     - "Bull Frog"
     - "Sewer Rat"

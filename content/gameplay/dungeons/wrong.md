@@ -9,7 +9,6 @@ dungeon:
   - name: "Entrance"
     bounds: {x: 1950, y: 147, width: 180, height: 140}
     description: "Hidden within a valley in the Prison Peaks lies the entrance to the ancient prisons of Dungeon Wrong. Once, in the distant past, the dungeon was used as a prison for Britannian criminals - but since then it has been a home to first a tribe of Ogres, then a large band of Brigands."
-    spawn_source: imy
     spawn:
     - "Corpser"
     points:
@@ -19,7 +18,6 @@ dungeon:
     hide:
     - {x: 5888, y: 512, width: 2, height: 14}
     - {x: 5888, y: 576, width: 2, height: 63}
-    spawn_source: imy
     spawn:
     - "Giant Rat"
     - "Orc"
@@ -30,7 +28,6 @@ dungeon:
     description: "The first level of Dungeon Wrong holds the main prison cells and a torture chamber for the more troublesome prisoners. The entrance to the second level is a teleporter at the end of the entry hallway."
   - name: "Level 2"
     bounds: {x: 5636, y: 510, width: 112, height: 81}
-    spawn_source: imy
     spawn:
     - "Ogre"
     - "Ogre Lord"

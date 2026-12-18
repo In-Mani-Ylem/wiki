@@ -8,7 +8,6 @@ dungeon:
   levels:
   - name: "Entrance"
     bounds: {x: 1271, y: 820, width: 180, height: 140}
-    spawn_source: imy
     spawn: []
     description: "At the end of a series of winding paths going up the side of the mountains near the Chaos Shrine, one can find the entrance to Wind, the combined city and dungeon."
     points:
@@ -17,7 +16,6 @@ dungeon:
     bounds: {x: 5116, y: 2, width: 257, height: 254}
     hide:
     - {x: 5116, y: 2, width: 4, height: 254}
-    spawn_source: imy
     spawn:
     - "Lich"
     - "Ancient Lich"

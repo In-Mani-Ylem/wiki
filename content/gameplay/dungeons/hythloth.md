@@ -7,14 +7,12 @@ dungeon:
   levels:
   - name: "Entrance"
     bounds: {x: 4630, y: 3747, width: 180, height: 140}
-    spawn_source: imy
     spawn: []
     description: "Hidden far away from civilization on Fire Isle lies the entrance to Dungeon Hythloth, a place of unspeakable horrors and probably the closest thing to hell you can get without actually going there."
     points:
     - {name: "Entrance", x: 4720, y: 3817}
   - name: "Level 1"
     bounds: {x: 5896, y: 8, width: 111, height: 111}
-    spawn_source: imy
     spawn:
     - "Hell Hound"
     - "Imp"
@@ -23,7 +21,6 @@ dungeon:
     description: "The first level of Dungeon Hythloth gives a little taste of what is to come deeper down in the dungeon. The inhabitants are mostly lesser creatures usually associated with the abyss."
   - name: "Level 2"
     bounds: {x: 5904, y: 136, width: 103, height: 111}
-    spawn_source: imy
     spawn:
     - "Hell Hound"
     - "Hell Cat"
@@ -35,7 +32,6 @@ dungeon:
     description: "On the second level of Dungeon Hythloth it becomes even more apparent that it is a bad place to be. The creatures inhabiting this place are mostly Daemons and other abysmal creations."
   - name: "Level 3"
     bounds: {x: 6018, y: 136, width: 117, height: 103}
-    spawn_source: imy
     spawn:
     - "Gargoyle"
     - "Imp"
@@ -47,7 +43,6 @@ dungeon:
     description: "The third level of Dungeon Hythloth is the home of one of the most feared creatures in Sosaria, the Balron. In the center of the level is a large pentagram that has probably been used to summon this hellish creature from the abyss."
   - name: "Level 4"
     bounds: {x: 6040, y: 24, width: 87, height: 87}
-    spawn_source: imy
     spawn:
     - "Gargoyle"
     - "Fire Gargoyle"
