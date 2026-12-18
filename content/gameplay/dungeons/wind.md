@@ -25,5 +25,5 @@ dungeon:
     - "Bull Frog"
     - "Silver Dolphin"
     - "Silver Serpent"
-    description: "Wind is a strange mixture of a monster infested dungeon and a peaceful town. As you enter the dungeon you might encounter creatures like Liches or Daemons, but if you venture further in you will come across the beautiful marble streets of the city of Wind. Wind is a city of mages who believe in balance in the world, these mages who built the city also used magic to make sure that the monsters around it couldn't enter to harm them. Deep inside the city is a teleporter that will take you to a small park-like area, unfortunately it doesn't seem like the mages power is able to protect it, because it is completely overrun by monsters."
+    description: "Wind is a strange mixture of a monster infested dungeon and a peaceful town. As you enter the dungeon you might encounter creatures like Liches, but if you venture further in you will come across the beautiful marble streets of the city of Wind. Wind is a city of mages who believe in balance in the world, these mages who built the city also used magic to make sure that the monsters around it couldn't enter to harm them. Deep inside the city is a teleporter that will take you to a small park-like area."
 ---
