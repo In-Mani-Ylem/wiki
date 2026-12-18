@@ -16,8 +16,11 @@ dungeon:
   - name: "Level 1"
     bounds: {x: 5114, y: 764, width: 258, height: 250}
     hide:
+    - {x: 5114, y: 764, width: 68, height: 128}
     - {x: 5114, y: 764, width: 111, height: 6}
     - {x: 5114, y: 764, width: 6, height: 250}
+    - {x: 5114, y: 923, width: 41, height: 91}
+    - {x: 5114, y: 987, width: 81, height: 27}
     spawn_source: imy
     spawn:
     - "Drake"
