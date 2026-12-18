@@ -1,0 +1,21 @@
+{
+  "source": "Players' reports, UO Stratics atlas, and the dungeon entrances on the dungeon pages, 2026-12-17",
+  "markers": [
+    {"type": "lost-lands-passage", "name": "Temple Island", "x": 2494, "y": 3575, "note": "the temple in the middle of the island teleports to the Lost Lands"},
+    {"type": "lost-lands-passage", "name": "Temple Teleport", "x": 5905, "y": 4069, "note": "the marble platform teleports to Temple Island"},
+    {"type": "lost-lands-passage", "name": "North Mines", "x": 2404, "y": 218, "note": "in the mountains north of Minoc, to the Lost Lands"},
+    {"type": "lost-lands-passage", "name": "North Mines", "x": 6084, "y": 3674, "note": "to the mines north of Minoc"},
+    {"type": "lost-lands-passage", "name": "Marble Passage", "x": 1964, "y": 2066, "note": "in a basement on Marble Island, to the Lost Lands"},
+    {"type": "lost-lands-passage", "name": "Marble Passage", "x": 5126, "y": 3144, "note": "to a basement on Marble Island"},
+    {"type": "lost-lands-passage", "name": "Moonglow Mage Shop", "x": 4546, "y": 851, "note": "say \"Recdu\" to go to Papua"},
+    {"type": "lost-lands-passage", "name": "Papua Mage Shop", "x": 5734, "y": 3193, "note": "say \"Recsu\" to go to Moonglow"},
+    {"type": "lost-lands-passage", "name": "Delucia Passage", "x": 1628, "y": 3318, "note": "to the Lost Lands"},
+    {"type": "lost-lands-passage", "name": "Delucia Passage", "x": 5138, "y": 3665, "note": "to Britannia"},
+    {"type": "lost-lands-passage", "name": "Britain Sewers", "x": 1490, "y": 1639, "note": "through the sewers to the Lost Lands", "link": "/gameplay/dungeons/britain-sewers"},
+    {"type": "lost-lands-passage", "name": "Britain Sewers", "x": 6075, "y": 3330, "note": "through the sewers to Britain", "link": "/gameplay/dungeons/britain-sewers"},
+    {"type": "lost-lands-passage", "name": "Fire Dungeon", "x": 2924, "y": 3406, "note": "through the dungeon to the Lost Lands", "link": "/gameplay/dungeons/fire"},
+    {"type": "lost-lands-passage", "name": "Fire Dungeon", "x": 5757, "y": 2909, "note": "through the dungeon to Britannia", "link": "/gameplay/dungeons/fire"},
+    {"type": "lost-lands-passage", "name": "Ice Dungeon", "x": 1997, "y": 80, "note": "through the dungeon to the Lost Lands", "link": "/gameplay/dungeons/ice"},
+    {"type": "lost-lands-passage", "name": "Ice Dungeon", "x": 5203, "y": 2328, "note": "through the dungeon to Britannia", "link": "/gameplay/dungeons/ice"}
+  ]
+}
