@@ -38,5 +38,5 @@ dungeon:
     description: "The second level of Dungeon Wrong holds a few more prison cells, reserved for the more important prisoners, it also holds the kitchen, dining room and another torture chamber containing a level 10 artifact, a torture rack."
   - name: "Level 3"
     bounds: {x: 5680, y: 616, width: 46, height: 57}
-    description: "Mysterious tunnels in levels 1 and 2 randomly lead the traveller to the Demonic Jailer, should he capture you he will transport you to this Prison of Nightmares. A puzzle with moving walls that will hinder your escape."
+    description: "Mysterious tunnels in levels 1 and 2 randomly lead the traveller to the Demonic Jailer, should he capture you he will transport you to this Prison of Nightmares. A puzzle with moving walls that will hinder your escape. It is not known whether this area can be reached on In Mani Ylem."
 ---
