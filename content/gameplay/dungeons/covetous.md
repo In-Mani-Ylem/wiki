@@ -36,6 +36,9 @@ dungeon:
         - "Gazer Larva"
         - "Slime"
         - "Corpser"
+        - "Harpy"
+        - "Stone Harpy"
+        - "Dread Spider"
       description: "The second level of Dungeon Covetous is much like the first level, a long winding cave carved by the miners in the distant past. The creatures found here are a little bit more dangerous though. Ways on: passage to level 1, passage to level 3."
     - name: "Level 3"
       bounds: { x: 5528, y: 1816, width: 106, height: 118 }

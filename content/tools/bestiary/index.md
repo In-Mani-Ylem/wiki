@@ -19,12 +19,9 @@ These creatures are in In Mani Ylem but don't have a page yet. They aren't in th
 
 - Albino Giant Rat
 - Ancient Gorilla
-- Baby Ice Serpent
 - Baby Silver Serpent
 - Blazing Gargoyle
 - Giant Black Scorpion
-- Hell Kitten
-- Lizardman Chieftain
 - White Hare
 - White Stag
 - Wild Horse

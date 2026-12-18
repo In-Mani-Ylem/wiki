@@ -22,6 +22,7 @@ dungeon:
     - "Lizardman Chieftain"
     - "Giant Rat"
     - "Slime"
+    - "Giant Spider"
     description: "Home of Lizardmen."
   - name: "Level 2"
     bounds: {x: 5561, y: 617, width: 34, height: 30}

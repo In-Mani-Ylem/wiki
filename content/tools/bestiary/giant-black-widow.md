@@ -7,6 +7,7 @@ navigation: false
 creature:
   data_source: servuo
   type: Monster
+  rare_of: giant-spider
   bodies:
   - 157
   image: /images/bestiary/giant-black-widow.png

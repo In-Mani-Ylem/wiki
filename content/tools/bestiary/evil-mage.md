@@ -8,7 +8,7 @@ creature:
   data_source: servuo
   type: Monster
   bodies:
-  - 124
+  - 400
   image: /images/bestiary/evil-mage.png
   tags:
   - Humanoid
