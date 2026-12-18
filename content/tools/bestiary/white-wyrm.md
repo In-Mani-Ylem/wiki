@@ -5,14 +5,14 @@
 title: White Wyrm
 navigation: false
 creature:
-  data_source: servuo
+  data_source: edited
   type: Monster
   bodies:
   - 49
   - 180
   image: /images/bestiary/white-wyrm.png
   taming:
-    min_skill: 96.3
+    min_skill: 105.3?
   tags:
   - Tameable
   appearances:
@@ -48,4 +48,6 @@ creature:
 
 ## Notes
 
-_No notes yet. Know something about this creature? [Edit this page on GitHub](https://github.com/In-Mani-Ylem/wiki/edit/main/content/tools/bestiary/white-wyrm.md) and add it here._
+Taming a white wyrm reportedly needs about 105.3 Animal Taming (not confirmed yet). That is above 100, so you need a power scroll to get there.
+
+_Know more about this creature? [Edit this page on GitHub](https://github.com/In-Mani-Ylem/wiki/edit/main/content/tools/bestiary/white-wyrm.md) and add it here._

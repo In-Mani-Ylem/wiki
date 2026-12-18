@@ -51,6 +51,15 @@ creature:
 
 ## Notes
 
-Drakes on In Mani Ylem come in several colours: red, gray, golden, blue and black.
+Drakes on In Mani Ylem come in several colours: red, gray, golden, silver, blue, green, metallic and black.
+
+The Animal Taming needed depends on the colour (first reports, still being confirmed):
+
+- Red and gray: 84.3
+- Blue and green: 85.3
+- Metallic: 86.3
+- Black: 87.3
+
+For what each colour does in a fight, see [Dragon](/tools/bestiary/dragon).
 
 _Know more about this creature? [Edit this page on GitHub](https://github.com/In-Mani-Ylem/wiki/edit/main/content/tools/bestiary/drake.md) and add it here._

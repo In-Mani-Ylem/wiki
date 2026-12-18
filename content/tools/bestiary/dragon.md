@@ -48,6 +48,14 @@ creature:
 
 ## Notes
 
-Dragons on In Mani Ylem come in several colours: red, gray, golden, blue and black.
+Dragons on In Mani Ylem come in several colours: red, gray, golden, silver, blue, green and black.
+
+Most colours give the dragon's melee attacks (not its breath) a slayer-like bonus, so a tamed dragon's colour matters:
+
+- **Silver:** double damage against undead, like a silver weapon.
+- **Golden:** Elemental Bane, double damage against elementals.
+- **Blue:** Repond, double damage against humanoid creatures such as orcs and ogres, but not players.
+- **Green:** snake and ophidian slayer, and immune to poison.
+- **Black:** Reptilian Death, double damage against other dragons, drakes and reptiles. Black wyrms have it too.
 
 _Know more about this creature? [Edit this page on GitHub](https://github.com/In-Mani-Ylem/wiki/edit/main/content/tools/bestiary/dragon.md) and add it here._
