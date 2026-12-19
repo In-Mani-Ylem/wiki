@@ -1,6 +1,7 @@
 ---
 title: "Taste Identification"
 sidebar_position: 44
+anti_macro: true
 ---
 
 - Allows the user to attempt identifying whether a food item has been poisoned.

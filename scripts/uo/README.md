@@ -68,9 +68,9 @@ Images are the raw art, as UOFiddler exports it. `--lit` brightens them the way 
 
 ## Crafting tables on the wiki
 
-A skill's page can show everything the skill makes in one table, with a colour picker (metals for Tinkering and Blacksmithing, woods for Bowcraft/Fletching and Carpentry, leathers for Tailoring) that recolours the items in the browser, as the wood viewer does. Write `::craft-table{set="tinkering"}` and `::` in the page. The items are in `content/data/crafting/<set>.json`: each has a name, category, art ID, the lowest skill that makes it, materials, notes, and `colored: true` if it takes the colour of its material. The file's `picker` names the picker ("Metal") and `colors` lists its materials, each with a hue and, if known, the skill to work it.
+A skill's page can show everything the skill makes in one table, with a colour picker (metals for Tinkering and Blacksmithing, woods for Bowcraft/Fletching and Carpentry, leathers for Tailoring) that recolours the items in the browser, as the wood viewer does. Write `::craft-table{set="tinkering"}` and `::` in the page. The items are in `content/data/crafting/<set>.json`: each has a name, category, art ID, the lowest skill that makes it, materials, notes, and `colored: true` if it takes the colour of its material. The file's `picker` names the picker ("Metal") and `colors` lists its materials, each with a hue and, if known, the skill to work it. A table without a picker (Alchemy, Inscription) leaves both out. An item that always has the same colour, such as the runebook, has `"hue"` with its hue number in decimal.
 
-After adding an item, changing an item's art, or changing a colour's hue, run:
+After adding an item, changing an item's art, or changing a hue, run:
 
 ```sh
 npm run uo -- crafting

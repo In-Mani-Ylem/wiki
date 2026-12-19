@@ -56,6 +56,10 @@ export default defineContentConfig({
         source: z.string().optional(),
         // Menu order, lower first.
         sidebar_position: z.number().optional(),
+        // Skill pages: true if the skill has the shard's anti-macro code, which stops gains from
+        // using it on the same target again and again. Shows an "Anti-macro" badge by the title;
+        // leave it out for skills without it.
+        anti_macro: z.boolean().optional(),
         // Bestiary pages: other names players know the creature by, such as the names it has in
         // game ("Ophidian Justicar" for the Ophidian Archmage). The Bestiary and Dungeons searches
         // match them too.
@@ -173,6 +177,8 @@ export default defineContentConfig({
           materials: z.string(),
           // Takes the colour of the material it is made from (the picker's choice).
           colored: z.boolean().optional(),
+          // The hue it always has, whatever it is made from, such as a runebook's 1121.
+          hue: z.number().optional(),
           // Text, or a list of points shown as bullets.
           notes: z.union([z.string(), z.array(z.string())]).optional(),
         })),

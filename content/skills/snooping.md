@@ -1,6 +1,7 @@
 ---
 title: "Snooping"
 sidebar_position: 37
+anti_macro: true
 status: current
 source: "https://web.archive.org/web/20071205084241/http://www.inmaniylem.com/index.php?title=Server_Information#Snoop/Stealing"
 ---

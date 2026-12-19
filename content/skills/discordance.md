@@ -1,6 +1,7 @@
 ---
 title: "Discordance"
 sidebar_position: 15
+anti_macro: true
 ---
 
 Discordance is a bardic skill that lowers the opponents stats temporarily, this can have significant impact on the target's ability to deal melee damage, chance to hit (and be hit) as well as resist spells. 

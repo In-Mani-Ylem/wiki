@@ -175,7 +175,8 @@ function paint() {
     const item = items.value[index]
     const key = item && keyOf(item)
     if (key === undefined || !base.has(key)) continue
-    c.getContext('2d')!.putImageData(inHue(key, item!.colored ? hue : 0), 0, 0)
+    // A coloured item in the picked colour; anything else in its own hue, if it has one.
+    c.getContext('2d')!.putImageData(inHue(key, item!.colored ? hue : (item!.hue ?? 0)), 0, 0)
   }
 }
 // Redraws when the colour changes, the art arrives, or the filter brings rows back.

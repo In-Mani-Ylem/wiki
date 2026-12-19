@@ -52,6 +52,28 @@ useSeoMeta({
       >
         <UBreadcrumb :items="breadcrumb" />
       </template>
+      <!-- Under the title: skills with anti-macro code (anti_macro: true in the page's frontmatter). Links to the
+           Macroing page, which explains it, since the tooltip doesn't show on touch screens. -->
+      <div
+        v-if="page.anti_macro"
+        class="mt-3"
+      >
+        <UTooltip text="Using this skill on the same target repeatedly limits gains. Vary your targets.">
+          <ULink
+            to="/server/macroing"
+            class="inline-flex"
+          >
+            <UBadge
+              label="Anti-macro"
+              icon="i-lucide-repeat"
+              color="neutral"
+              variant="subtle"
+              size="lg"
+              :ui="{ leadingIcon: 'text-error' }"
+            />
+          </ULink>
+        </UTooltip>
+      </div>
     </UPageHeader>
 
     <UPageBody>

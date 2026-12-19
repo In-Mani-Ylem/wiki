@@ -11,7 +11,7 @@ import { encodePng } from './png.ts'
 import { compose, to8, toRgba, trim } from './render.ts'
 
 type Parts = [number, number, number, number?][]
-interface CraftData { colors?: { hue: number }[], items: { name: string, art?: number, parts?: Parts }[] }
+interface CraftData { colors?: { hue: number }[], items: { name: string, art?: number, parts?: Parts, hue?: number }[] }
 
 /**
  * The key a picture is looked up under in item-art.json: the item ID, or for a piece made of
@@ -35,6 +35,7 @@ export function exportCrafting(client: Client) {
     const data = JSON.parse(fs.readFileSync(path.join(DATA_DIR, file), 'utf8')) as CraftData
     for (const c of data.colors ?? []) if (c.hue) hues.add(c.hue)
     for (const it of data.items) {
+      if (it.hue) hues.add(it.hue)
       const parts: Parts | undefined = it.parts ?? (it.art === undefined ? undefined : [[0, 0, it.art]])
       if (!parts) continue
       for (const [, , id] of parts) if (!client.art(id)) throw new Error(`${file}: the client has no art ${id} for ${it.name}`)
