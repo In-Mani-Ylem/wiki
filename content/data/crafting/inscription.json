@@ -66,6 +66,12 @@
     {"name": "Summon earth elemental", "category": "Eighth Circle", "art": 8042, "skill": 75, "materials": "1 blank scroll, 1 blood moss, 1 mandrake root, 1 spiders' silk", "notes": ""},
     {"name": "Summon fire elemental", "category": "Eighth Circle", "art": 8043, "skill": 75, "materials": "1 blank scroll, 1 blood moss, 1 mandrake root, 1 spiders' silk, 1 sulfurous ash", "notes": ""},
     {"name": "Summon water elemental", "category": "Eighth Circle", "art": 8044, "skill": 75, "materials": "1 blank scroll, 1 blood moss, 1 mandrake root, 1 spiders' silk", "notes": ""},
-    {"name": "Runebook", "category": "Other", "art": 3834, "hue": 1121, "skill": 45, "materials": "8 blank scrolls, 1 recall scroll, 1 gate travel scroll", "notes": ""}
+    {"name": "Runebook", "category": "Other", "art": 3834, "hue": 1121, "skill": 45, "materials": "8 blank scrolls, 8 recall scroll, 8 gate travel scroll", "notes": ""},
+    {"name": "Red book", "category": "Other", "art": 4081, "skill": 45, "materials": "10 blank scrolls", "notes": "Added on IMY."},
+    {"name": "Tan book", "category": "Other", "art": 4080, "skill": 45, "materials": "10 blank scrolls", "notes": "Added on IMY."},
+    {"name": "Blue book", "category": "Other", "art": 4082, "skill": 45, "materials": "10 blank scrolls", "notes": "Added on IMY."},
+    {"name": "Brown book", "category": "Other", "art": 4079, "skill": 45, "materials": "10 blank scrolls", "notes": "Added on IMY."},
+    {"name": "Bulk order book (smithing and tailoring)", "category": "Other", "art": 8793, "skill": 75, "materials": "100 blank scrolls, 10 small smithing bulk orders, 10 small tailoring bulk orders", "notes": ["Added on IMY", "Holds both smithing and tailoring bulk orders"]},
+    {"name": "Bulk order book (taming)", "category": "Other", "art": 8793, "skill": 75, "materials": "100 blank scrolls, 10 small taming bulk orders", "notes": ["Added on IMY", "Holds taming bulk orders", "Picture not checked in game"]}
   ]
 }
