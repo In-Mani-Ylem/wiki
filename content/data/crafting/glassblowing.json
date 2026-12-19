@@ -1,0 +1,18 @@
+{
+  "note": "The glassblowing table on the Alchemy page (components/content/CraftTable.vue). Edit freely. skill is the lowest Alchemy that can make the item, though glassblowing must be unlocked first. notes is text, or a list of texts in square brackets to show as bullet points. art is the item ID in the client (decimal); after adding or changing one, run npm run uo -- crafting.",
+  "craft": "Alchemy",
+  "items": [
+    {"name": "Empty bottle", "category": "Miscellaneous", "art": 3854, "skill": 52.5, "materials": "1 sand", "notes": ""},
+    {"name": "Flask (small)", "category": "Miscellaneous", "art": 6190, "skill": 52.5, "materials": "2 sand", "notes": ""},
+    {"name": "Flask (medium)", "category": "Miscellaneous", "art": 6186, "skill": 52.5, "materials": "3 sand", "notes": ""},
+    {"name": "Flask (curved)", "category": "Miscellaneous", "art": 6194, "skill": 55, "materials": "2 sand", "notes": ""},
+    {"name": "Flask (large #1)", "category": "Miscellaneous", "art": 6200, "skill": 57.5, "materials": "4 sand", "notes": ""},
+    {"name": "Flask (large #2)", "category": "Miscellaneous", "art": 6203, "skill": 60, "materials": "5 sand", "notes": ""},
+    {"name": "Flask (bubbling blue)", "category": "Miscellaneous", "art": 6212, "skill": 60, "materials": "5 sand", "notes": ""},
+    {"name": "Flask (bubbling purple)", "category": "Miscellaneous", "art": 6209, "skill": 60, "materials": "5 sand", "notes": ""},
+    {"name": "Flask (bubbling red)", "category": "Miscellaneous", "art": 6206, "skill": 60, "materials": "7 sand", "notes": ""},
+    {"name": "Empty vials", "category": "Miscellaneous", "art": 6235, "skill": 65, "materials": "8 sand", "notes": ""},
+    {"name": "Full vials", "category": "Miscellaneous", "art": 6237, "skill": 65, "materials": "9 sand", "notes": ""},
+    {"name": "Spinning hourglass", "category": "Miscellaneous", "art": 6160, "skill": 75, "materials": "10 sand", "notes": ""}
+  ]
+}

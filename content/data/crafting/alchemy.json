@@ -1,0 +1,26 @@
+{
+  "note": "The potions table on the Alchemy page (components/content/CraftTable.vue). Edit freely. skill is the lowest skill that can make the item. Every potion of a kind looks the same in game, so they share a picture. notes is text, or a list of texts in square brackets to show as bullet points. art is the item ID in the client (decimal); after adding or changing one, run npm run uo -- crafting.",
+  "craft": "Alchemy",
+  "items": [
+    {"name": "Refresh", "category": "Refresh", "art": 3851, "skill": 0, "materials": "1 black pearl, 1 empty bottle", "notes": ""},
+    {"name": "Total refreshment", "category": "Refresh", "art": 3851, "skill": 25, "materials": "5 black pearl, 1 empty bottle", "notes": ""},
+    {"name": "Agility", "category": "Agility", "art": 3848, "skill": 15, "materials": "1 blood moss, 1 empty bottle", "notes": ""},
+    {"name": "Greater agility", "category": "Agility", "art": 3848, "skill": 35, "materials": "3 blood moss, 1 empty bottle", "notes": ""},
+    {"name": "Night sight", "category": "Night Sight", "art": 3846, "skill": 0, "materials": "1 spiders' silk, 1 empty bottle", "notes": ""},
+    {"name": "Lesser heal", "category": "Heal", "art": 3852, "skill": 0, "materials": "1 ginseng, 1 empty bottle", "notes": ""},
+    {"name": "Heal", "category": "Heal", "art": 3852, "skill": 15, "materials": "3 ginseng, 1 empty bottle", "notes": ""},
+    {"name": "Greater heal", "category": "Heal", "art": 3852, "skill": 55, "materials": "7 ginseng, 1 empty bottle", "notes": ""},
+    {"name": "Strength", "category": "Strength", "art": 3849, "skill": 25, "materials": "2 mandrake root, 1 empty bottle", "notes": ""},
+    {"name": "Greater strength", "category": "Strength", "art": 3849, "skill": 45, "materials": "5 mandrake root, 1 empty bottle", "notes": ""},
+    {"name": "Lesser poison", "category": "Poison", "art": 3850, "skill": 0, "materials": "1 nightshade, 1 empty bottle", "notes": ""},
+    {"name": "Poison", "category": "Poison", "art": 3850, "skill": 15, "materials": "2 nightshade, 1 empty bottle", "notes": ""},
+    {"name": "Greater poison", "category": "Poison", "art": 3850, "skill": 55, "materials": "4 nightshade, 1 empty bottle", "notes": ""},
+    {"name": "Deadly poison", "category": "Poison", "art": 3850, "skill": 90, "materials": "8 nightshade, 1 empty bottle", "notes": ""},
+    {"name": "Lesser cure", "category": "Cure", "art": 3847, "skill": 0, "materials": "1 garlic, 1 empty bottle", "notes": ""},
+    {"name": "Cure", "category": "Cure", "art": 3847, "skill": 25, "materials": "3 garlic, 1 empty bottle", "notes": ""},
+    {"name": "Greater cure", "category": "Cure", "art": 3847, "skill": 65, "materials": "6 garlic, 1 empty bottle", "notes": ""},
+    {"name": "Lesser explosion", "category": "Explosion", "art": 3853, "skill": 5, "materials": "3 sulfurous ash, 1 empty bottle", "notes": ""},
+    {"name": "Explosion", "category": "Explosion", "art": 3853, "skill": 35, "materials": "5 sulfurous ash, 1 empty bottle", "notes": ""},
+    {"name": "Greater explosion", "category": "Explosion", "art": 3853, "skill": 65, "materials": "10 sulfurous ash, 1 empty bottle", "notes": ""}
+  ]
+}
