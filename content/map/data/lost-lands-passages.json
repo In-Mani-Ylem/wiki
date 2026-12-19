@@ -16,6 +16,10 @@
     {"type": "lost-lands-passage", "name": "Fire Dungeon", "x": 2924, "y": 3406, "note": "through the dungeon to the Lost Lands", "link": "/world/dungeons/fire"},
     {"type": "lost-lands-passage", "name": "Fire Dungeon", "x": 5757, "y": 2909, "note": "through the dungeon to Britannia", "link": "/world/dungeons/fire"},
     {"type": "lost-lands-passage", "name": "Ice Dungeon", "x": 1997, "y": 80, "note": "through the dungeon to the Lost Lands", "link": "/world/dungeons/ice"},
-    {"type": "lost-lands-passage", "name": "Ice Dungeon", "x": 5203, "y": 2328, "note": "through the dungeon to Britannia", "link": "/world/dungeons/ice"}
+    {"type": "lost-lands-passage", "name": "Ice Dungeon", "x": 5203, "y": 2328, "note": "through the dungeon to Britannia", "link": "/world/dungeons/ice"},
+    {"type": "lost-lands-passage", "name": "Serpent Pillar", "x": 425, "y": 3284, "note": "say \"doracron\" to pass to the Lost Lands"},
+    {"type": "lost-lands-passage", "name": "Serpent Pillar", "x": 2985, "y": 2891, "note": "say \"doracron\" to pass to the Lost Lands"},
+    {"type": "lost-lands-passage", "name": "Serpent Pillar", "x": 5267, "y": 2758, "note": "say \"sueacron\" to pass to Britannia"},
+    {"type": "lost-lands-passage", "name": "Serpent Pillar", "x": 5975, "y": 2698, "note": "say \"sueacron\" to pass to Britannia"}
   ]
 }
