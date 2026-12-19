@@ -297,6 +297,16 @@ function buildLabels() {
   syncLabels()
 }
 
+// A hint to zoom in while no place names show yet. Once someone has zoomed in far enough to see
+// them, it stays gone, even if they zoom back out.
+const labelsFrom = computed(() => Math.min(...props.labels.map(l => l.zoom ?? LABEL_MIN_ZOOM)))
+const sawLabels = ref(false)
+watch(zoom, (z) => {
+  if (z >= labelsFrom.value) sawLabels.value = true
+})
+const mapReady = ref(false)
+const showZoomHint = computed(() => mapReady.value && props.labels.length > 0 && !sawLabels.value)
+
 let resizeObserver: ResizeObserver | undefined
 
 onMounted(async () => {
@@ -394,6 +404,8 @@ onMounted(async () => {
       openSpot(start.x, start.y, start.name)
     }
   }
+  zoom.value = map.getZoom()
+  mapReady.value = true
 })
 
 watch(() => props.hiddenTypes, syncLayers, { deep: true })
@@ -431,6 +443,26 @@ onBeforeUnmount(() => {
     >
       {{ cursor.x }}, {{ cursor.y }}
     </div>
+
+    <!-- Centred in the part of the map the panel doesn't cover. -->
+    <Transition
+      enter-from-class="opacity-0"
+      leave-to-class="opacity-0"
+      enter-active-class="transition-opacity duration-500"
+      leave-active-class="transition-opacity duration-500"
+    >
+      <div
+        v-if="showZoomHint"
+        class="pointer-events-none absolute bottom-4 z-[1000] flex -translate-x-1/2 items-center gap-1.5 rounded-full bg-default/80 px-3 py-1 text-xs text-muted shadow backdrop-blur-sm"
+        :style="{ left: `calc(${coveredLeft}px + (100% - ${coveredLeft}px) / 2)` }"
+      >
+        <UIcon
+          name="i-lucide-zoom-in"
+          class="size-3.5"
+        />
+        Zoom in to see place names
+      </div>
+    </Transition>
 
     <!-- Popup contents: a parchment scroll for markers with a popup page, a stone plaque for
          the rest (styles in assets/css/main.css). Both have the name at the top (the scroll's top
