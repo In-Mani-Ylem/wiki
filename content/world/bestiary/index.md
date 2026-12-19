@@ -23,6 +23,7 @@ These creatures are in In Mani Ylem but don't have a page yet. They aren't in th
 - Giant Black Scorpion
 - White Hare
 - White Stag
+- Wild Horse
 
 ## In Mani Ylem notes
 
