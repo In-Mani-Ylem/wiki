@@ -28,6 +28,10 @@ const craft = computed(() => data.value?.craft ?? 'skill')
 // What the picker is called, such as Metal; lower case in sentences ("the metal's colour").
 const picker = computed(() => data.value?.picker ?? 'Colour')
 const categories = computed(() => [...new Set(items.value.map(i => i.category))])
+// A table with one category (glassblowing) has nothing to filter by, so it gets no category
+// buttons or column; with no picker either, it gets no side panel at all.
+const filterable = computed(() => categories.value.length > 1)
+const panel = computed(() => colors.value.length > 0 || filterable.value)
 
 // ── Picked colour and category, kept in the address ─────────────────
 const route = useRoute()
@@ -204,9 +208,13 @@ const colorSkill = computed(() => {
     class="craft-table not-prose @container"
     :style="{ '--lit': itemArt.lit }"
   >
-    <div class="grid items-start gap-4 @3xl:grid-cols-[minmax(0,1fr)_14rem]">
+    <div
+      class="grid items-start gap-4"
+      :class="{ '@3xl:grid-cols-[minmax(0,1fr)_14rem]': panel }"
+    >
       <!-- The picker. Beside the table on wide pages, above it on narrow ones; it stays in view. -->
       <aside
+        v-if="panel"
         class="sticky top-[calc(var(--ui-header-height)+0.5rem)] z-10 grid gap-3 rounded-md border border-default bg-default/95 p-3 backdrop-blur @3xl:order-2 @3xl:gap-4"
         :aria-label="`${picker} and category`"
       >
@@ -254,7 +262,10 @@ const colorSkill = computed(() => {
           </p>
         </div>
 
-        <div class="grid gap-1.5">
+        <div
+          v-if="filterable"
+          class="grid gap-1.5"
+        >
           <span class="eyebrow">Category</span>
           <div class="flex flex-wrap gap-1">
             <UButton
@@ -312,7 +323,10 @@ const colorSkill = computed(() => {
                   />
                 </button>
               </th>
-              <th class="px-2 py-2 font-semibold">
+              <th
+                v-if="filterable"
+                class="px-2 py-2 font-semibold"
+              >
                 Category
               </th>
               <th
@@ -362,7 +376,10 @@ const colorSkill = computed(() => {
               <td class="px-2 py-1.5 font-medium text-highlighted">
                 {{ item.name }}
               </td>
-              <td class="px-2 py-1.5 text-muted">
+              <td
+                v-if="filterable"
+                class="px-2 py-1.5 text-muted"
+              >
                 {{ item.category }}
               </td>
               <td class="px-2 py-1.5 text-center tabular-nums">
@@ -398,6 +415,12 @@ const colorSkill = computed(() => {
           </tbody>
         </table>
       </div>
+      <p
+        v-if="!panel && failed"
+        class="text-xs text-muted"
+      >
+        The pictures did not load; reload the page to try again.
+      </p>
     </div>
   </div>
 </template>

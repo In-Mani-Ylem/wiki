@@ -3,7 +3,7 @@ title: "Alchemy & Glassblowing"
 sidebar_position: 1
 ---
 
-- [Taste Identification](taste-identification.md) reduces reagent costs for Alchemy.
+
 
 ## What you can make
 
@@ -12,6 +12,10 @@ sidebar_position: 1
 
 ::tip
 **Tip.** If you have a keg that has at least one potion dose into it, whenever you create a new potion of that same type with that keg in your inventory it will auto fill into it. (Still requires the glass bottle)
+::
+
+::tip
+**Tip.** [Taste Identification](taste-identification.md) reduces reagent costs for Alchemy (~20% change to not consume at GM Taste Identification). Can save you a lot of gold if level that prior to Alchemy!
 ::
 
 ::craft-table{set="alchemy"}
@@ -25,6 +29,7 @@ At 100 Alchemy (GM) you can unlock glassblowing with the glassblowing book. The 
 
 - Sand is aquired from GM miners
 - Glass blowpipes cost 1000 gold from a vendor, or can be made by a master tinker.
+- Requires being near a forge
 
 ::craft-table{set="glassblowing" prefix="glass"}
 ::
