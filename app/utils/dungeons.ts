@@ -1,6 +1,6 @@
-// Dungeon pages: content/gameplay/dungeons/<name>.md, with a `dungeon` block (content.config.ts).
+// Dungeon pages: content/world/dungeons/<name>.md, with a `dungeon` block (content.config.ts).
 
-export const DUNGEONS_PATH = '/gameplay/dungeons'
+export const DUNGEONS_PATH = '/world/dungeons'
 
 export interface DungeonBounds { x: number, y: number, width: number, height: number }
 
@@ -9,7 +9,6 @@ export interface DungeonLevel {
   bounds: DungeonBounds
   /** Parts of `bounds` that belong to another level, darkened on the map. */
   hide?: DungeonBounds[]
-  spawn_source?: 'imy' | 'stratics'
   spawn?: string[]
   description?: string
   points?: { name: string, x: number, y: number }[]
@@ -34,13 +33,13 @@ export const levelParam = (index: number) => String(index + 1)
  * Used by the Bestiary ("Found in") and the dungeon overview's creature search.
  */
 export function spawnIndex(pages: { path: string, title: string, dungeon?: Dungeon | null }[]) {
-  const index = new Map<string, { path: string, dungeon: string, level: string, levelIndex: number, source?: string }[]>()
+  const index = new Map<string, { path: string, dungeon: string, level: string, levelIndex: number }[]>()
   for (const page of pages) {
     page.dungeon?.levels.forEach((level, levelIndex) => {
       for (const name of level.spawn ?? []) {
         const slug = creatureSlug(name)
         const list = index.get(slug) ?? []
-        list.push({ path: page.path, dungeon: page.title, level: level.name, levelIndex, source: level.spawn_source })
+        list.push({ path: page.path, dungeon: page.title, level: level.name, levelIndex })
         index.set(slug, list)
       }
     })

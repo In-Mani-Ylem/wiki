@@ -1,0 +1,37 @@
+---
+# Generated from the game files and ServUO by uo-extract. Notes below are free to edit.
+# To correct the creature values here, edit them and set data_source: edited,
+# so the export keeps your values instead of overwriting them.
+title: Lava Lizard
+navigation: false
+creature:
+  data_source: servuo
+  type: Monster
+  bodies:
+  - 206
+  image: /images/bestiary/lava-lizard.png
+  taming:
+    min_skill: 80.7
+  tags:
+  - Tameable
+  gold:
+    min: 30
+    max: 75
+  drops:
+  - item: Magic item
+    count: 2
+    chance: 1.2
+  - item: Instrument
+    count: 1
+    chance: 0.1
+  carried:
+  - item: Sulfurous ash
+  carving:
+  - item: Spined hides
+    amount: 12
+  servuo_class: LavaLizard
+---
+
+## Notes
+
+_No notes yet. Know something about this creature? [Edit this page on GitHub](https://github.com/In-Mani-Ylem/wiki/edit/main/content/world/bestiary/lava-lizard.md) and add it here._

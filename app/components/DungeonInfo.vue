@@ -27,7 +27,7 @@ const level = computed(() => props.dungeon.levels[levelIndex.value]!)
 // Bestiary pages, to give each creature its sprite and a link.
 const { data: bestiary } = await useAsyncData('bestiary-sprites', () =>
   queryCollection('content')
-    .where('path', 'LIKE', '/tools/bestiary/%')
+    .where('path', 'LIKE', '/world/bestiary/%')
     .select('path', 'title', 'creature')
     .all(),
 )
@@ -145,29 +145,9 @@ const levelOnMap = computed(() => {
 
     <!-- Creatures -->
     <section>
-      <div class="mb-3 flex flex-wrap items-center gap-2">
-        <h2 class="mr-auto text-lg font-bold text-highlighted">
-          Creatures
-        </h2>
-        <UTooltip
-          v-if="level.spawn?.length && level.spawn_source === 'stratics'"
-          text="Copied from UO Stratics, which lists the official servers' Felucca spawn. In Mani Ylem's spawn was redone by hand, so this may be wrong."
-        >
-          <UBadge
-            label="From Stratics, unverified"
-            icon="i-lucide-circle-help"
-            color="warning"
-            variant="subtle"
-          />
-        </UTooltip>
-        <UBadge
-          v-else-if="level.spawn?.length && level.spawn_source === 'imy'"
-          label="In Mani Ylem spawn"
-          icon="i-lucide-badge-check"
-          color="success"
-          variant="subtle"
-        />
-      </div>
+      <h2 class="mb-3 text-lg font-bold text-highlighted">
+        Creatures
+      </h2>
 
       <div
         v-if="creatures.length"
@@ -202,7 +182,7 @@ const levelOnMap = computed(() => {
         </component>
       </div>
       <p
-        v-else-if="level.spawn_source === 'imy'"
+        v-else-if="level.spawn"
         class="text-sm text-muted"
       >
         Nothing spawns here.

@@ -11,7 +11,7 @@ const router = useRouter()
 
 const { data: creatures } = await useAsyncData('bestiary-list', () =>
   queryCollection('content')
-    .where('path', 'LIKE', '/tools/bestiary/%')
+    .where('path', 'LIKE', '/world/bestiary/%')
     .select('path', 'title', 'creature', 'aliases')
     .all(),
 )
@@ -116,7 +116,7 @@ function select(path: string) {
 
 const { data: selected } = useAsyncData(
   () => `bestiary-${selectedSlug.value ?? 'none'}`,
-  () => (selectedSlug.value ? queryCollection('content').path(`/tools/bestiary/${selectedSlug.value}`).first() : Promise.resolve(null)),
+  () => (selectedSlug.value ? queryCollection('content').path(`/world/bestiary/${selectedSlug.value}`).first() : Promise.resolve(null)),
   { watch: [selectedSlug], server: false },
 )
 </script>

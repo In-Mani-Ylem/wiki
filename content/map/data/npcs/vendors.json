@@ -235,6 +235,15 @@
     {"type": "tinker", "name": "Tinker's Paradise", "x": 5723, "y": 3242},
     {"type": "tinker", "name": "Tinker of the Isle", "x": 2937, "y": 3507},
     {"type": "tinker", "name": "Terrible Tools", "x": 2756, "y": 2221},
-    {"type": "tinker", "name": "Carpenter & Tinker", "x": 740, "y": 2347}
+    {"type": "tinker", "name": "Carpenter & Tinker", "x": 740, "y": 2347},
+    {"type": "provisioner", "name": "Mage's Things", "x": 5156, "y": 95},
+    {"type": "mage", "name": "Wind Alchemy", "x": 5149, "y": 60},
+    {"type": "tailor", "name": "Windy Clothes", "x": 5201, "y": 88},
+    {"type": "reagents", "name": "Magical Supplies", "x": 5214, "y": 116, "note": "alchemist"},
+    {"type": "mage", "name": "The Learned Mage", "x": 5237, "y": 145, "note": "inscription"},
+    {"type": "mage", "name": "Seat of Knowledge", "x": 5242, "y": 179, "note": "inscription"},
+    {"type": "healer", "name": "Wind Healer", "x": 5261, "y": 127},
+    {"type": "mage", "name": "The Alchemist of Wind", "x": 5300, "y": 89},
+    {"type": "baker", "name": "Mage's Appetite", "x": 5349, "y": 54}
   ]
 }

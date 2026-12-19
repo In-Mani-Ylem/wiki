@@ -12,7 +12,7 @@ const mapMarker = z.object({
   content: z.string().optional(),
   // Short extra line shown under the name, e.g. "entrance".
   note: z.string().optional(),
-  // A wiki page about the place, e.g. "/gameplay/dungeons/despise", linked from the popup.
+  // A wiki page about the place, e.g. "/world/dungeons/despise", linked from the popup.
   link: z.string().optional(),
 });
 
@@ -35,9 +35,6 @@ const dungeonLevel = z.object({
   // Rectangles inside `bounds` that belong to another level (levels sit close together on the
   // world map), darkened like everything outside the level.
   hide: z.array(z.object({ x: z.number(), y: z.number(), width: z.number(), height: z.number() })).optional(),
-  // Where the spawn list comes from: 'imy' = checked for In Mani Ylem, 'stratics' = copied
-  // from UO Stratics (Felucca on the official servers), which may well differ here.
-  spawn_source: z.enum(["imy", "stratics"]).optional(),
   // Creature names. Names that match a Bestiary page link to it.
   spawn: z.array(z.string()).optional(),
   description: z.string().optional(),
@@ -63,7 +60,7 @@ export default defineContentConfig({
         // game ("Ophidian Justicar" for the Ophidian Archmage). The Bestiary and Dungeons searches
         // match them too.
         aliases: z.array(z.string()).optional(),
-        // Bestiary pages (content/tools/bestiary/*.md).
+        // Bestiary pages (content/world/bestiary/*.md).
         creature: z.object({
           // 'servuo' = values exported from ServUO's defaults (shows a disclaimer).
           // Set to 'edited' once the values are corrected for In Mani Ylem; the
@@ -100,7 +97,7 @@ export default defineContentConfig({
           treasure_map_level: value.optional(),
           servuo_class: z.string().optional(),
         }).optional(),
-        // Dungeon pages (content/gameplay/dungeons/*.md, except the index and spawn info).
+        // Dungeon pages (content/world/dungeons/*.md, except the index and spawn info).
         dungeon: z.object({
           // One line shown on the dungeon's card in the overview.
           summary: z.string().optional(),

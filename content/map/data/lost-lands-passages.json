@@ -11,11 +11,15 @@
     {"type": "lost-lands-passage", "name": "Papua Mage Shop", "x": 5734, "y": 3193, "note": "say \"Recsu\" to go to Moonglow"},
     {"type": "lost-lands-passage", "name": "Delucia Passage", "x": 1628, "y": 3318, "note": "to the Lost Lands"},
     {"type": "lost-lands-passage", "name": "Delucia Passage", "x": 5138, "y": 3665, "note": "to Britannia"},
-    {"type": "lost-lands-passage", "name": "Britain Sewers", "x": 1490, "y": 1639, "note": "through the sewers to the Lost Lands", "link": "/gameplay/dungeons/britain-sewers"},
-    {"type": "lost-lands-passage", "name": "Britain Sewers", "x": 6075, "y": 3330, "note": "through the sewers to Britain", "link": "/gameplay/dungeons/britain-sewers"},
-    {"type": "lost-lands-passage", "name": "Fire Dungeon", "x": 2924, "y": 3406, "note": "through the dungeon to the Lost Lands", "link": "/gameplay/dungeons/fire"},
-    {"type": "lost-lands-passage", "name": "Fire Dungeon", "x": 5757, "y": 2909, "note": "through the dungeon to Britannia", "link": "/gameplay/dungeons/fire"},
-    {"type": "lost-lands-passage", "name": "Ice Dungeon", "x": 1997, "y": 80, "note": "through the dungeon to the Lost Lands", "link": "/gameplay/dungeons/ice"},
-    {"type": "lost-lands-passage", "name": "Ice Dungeon", "x": 5203, "y": 2328, "note": "through the dungeon to Britannia", "link": "/gameplay/dungeons/ice"}
+    {"type": "lost-lands-passage", "name": "Britain Sewers", "x": 1490, "y": 1639, "note": "through the sewers to the Lost Lands", "link": "/world/dungeons/britain-sewers"},
+    {"type": "lost-lands-passage", "name": "Britain Sewers", "x": 6075, "y": 3330, "note": "through the sewers to Britain", "link": "/world/dungeons/britain-sewers"},
+    {"type": "lost-lands-passage", "name": "Fire Dungeon", "x": 2924, "y": 3406, "note": "through the dungeon to the Lost Lands", "link": "/world/dungeons/fire"},
+    {"type": "lost-lands-passage", "name": "Fire Dungeon", "x": 5757, "y": 2909, "note": "through the dungeon to Britannia", "link": "/world/dungeons/fire"},
+    {"type": "lost-lands-passage", "name": "Ice Dungeon", "x": 1997, "y": 80, "note": "through the dungeon to the Lost Lands", "link": "/world/dungeons/ice"},
+    {"type": "lost-lands-passage", "name": "Ice Dungeon", "x": 5203, "y": 2328, "note": "through the dungeon to Britannia", "link": "/world/dungeons/ice"},
+    {"type": "lost-lands-passage", "name": "Serpent Pillar", "x": 425, "y": 3284, "note": "say \"doracron\" to pass to the Lost Lands"},
+    {"type": "lost-lands-passage", "name": "Serpent Pillar", "x": 2985, "y": 2891, "note": "say \"doracron\" to pass to the Lost Lands"},
+    {"type": "lost-lands-passage", "name": "Serpent Pillar", "x": 5267, "y": 2758, "note": "say \"sueacron\" to pass to Britannia"},
+    {"type": "lost-lands-passage", "name": "Serpent Pillar", "x": 5975, "y": 2698, "note": "say \"sueacron\" to pass to Britannia"}
   ]
 }

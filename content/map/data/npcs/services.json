@@ -87,6 +87,10 @@
     {"type": "theater", "name": "First Academy of Music", "x": 3682, "y": 2476},
     {"type": "theater", "name": "Performing Arts Centre", "x": 1419, "y": 4010},
     {"type": "theater", "name": "The King's Men Theater", "x": 1448, "y": 1583},
-    {"type": "theater", "name": "Nujel'm Theater", "x": 3740, "y": 1227}
+    {"type": "theater", "name": "Nujel'm Theater", "x": 3740, "y": 1227},
+    {"type": "inn-keeper", "name": "Seeker's Inn", "x": 5170, "y": 19},
+    {"type": "inn-keeper", "name": "Windy Inn", "x": 5213, "y": 170},
+    {"type": "bank", "name": "Bank", "x": 5345, "y": 77},
+    {"type": "inn-keeper", "name": "Inn", "x": 5311, "y": 34}
   ]
 }

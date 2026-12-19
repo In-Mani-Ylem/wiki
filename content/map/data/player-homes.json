@@ -6,7 +6,8 @@
     {"type": "player-home", "name": "The Final Cut", "x": 1263, "y": 1918},
     {"type": "player-home", "name": "Brit Beach Vendors", "x": 1481, "y": 1883, "note": "Nightingale's Arms & Armor, EXP Guild Vendor Hall, Eunuch's Scrolls"},
     {"type": "player-home", "name": "Myth & Miscellany", "x": 2705, "y": 705},
-    {"type": "player-home", "name": "Greybeard & Silvertongue", "x": 2633, "y": 663}
+    {"type": "player-home", "name": "Greybeard & Silvertongue", "x": 2633, "y": 663},
+    {"type": "player-home", "name": "Blanche Island Hideout", "x": 2199, "y": 1975, "note": "Rune Library for interesting, noteworthy, or unusual places in Britannia"}
   ]
 }
     
