@@ -38,6 +38,6 @@ creature:
 
 ## Notes
 
-On In Mani Ylem this creature has been seen under the names "searing gargoyle" and "scorching gargoyle", both with the fire gargoyle's look, on level 4 of [Hythloth](/world/dungeons/hythloth?level=5). Nobody has reported one called just "fire gargoyle" yet.
+On In Mani Ylem this creature has been seen under the names "searing gargoyle" and "scorching gargoyle", both with the fire gargoyle's look, on level 4 of [Hythloth](/world/dungeons/hythloth?level=4). Nobody has reported one called just "fire gargoyle" yet.
 
 _Know more about this creature? [Edit this page on GitHub](https://github.com/In-Mani-Ylem/wiki/edit/main/content/world/bestiary/fire-gargoyle.md) and add it here._

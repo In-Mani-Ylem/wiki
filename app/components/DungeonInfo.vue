@@ -1,7 +1,7 @@
 <script setup lang="ts">
 // The generated part of a dungeon page: a tab per level with its map and the creatures there.
 // Data comes from the page's `dungeon` front matter (see content.config.ts). The open level is
-// kept in ?level=<n> (from 1), so a link can point at one.
+// kept in ?level= (see levelParam: entrance, 1 for Level 1, underground), so a link can point at one.
 const props = defineProps<{ dungeon: Dungeon, name: string, path: string }>()
 
 const NuxtLink = resolveComponent('NuxtLink')
@@ -12,10 +12,10 @@ const editUrl = computed(() => `https://github.com/In-Mani-Ylem/wiki/edit/main/c
 
 const levelIndex = computed({
   get: () => {
-    const n = Number(route.query.level) - 1
-    return Number.isInteger(n) && n >= 0 && n < props.dungeon.levels.length ? n : firstLevel.value
+    const i = props.dungeon.levels.findIndex(l => levelParam(l.name) === String(route.query.level))
+    return i === -1 ? firstLevel.value : i
   },
-  set: (i: number) => router.replace({ query: { ...route.query, level: levelParam(i) } }),
+  set: (i: number) => router.replace({ query: { ...route.query, level: levelParam(props.dungeon.levels[i]!.name) } }),
 })
 // Open on the first real level rather than the entrance, when there is one.
 const firstLevel = computed(() => {

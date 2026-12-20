@@ -80,7 +80,7 @@ const results = computed(() => dungeons.value.map((d) => {
   return { page: d, nameMatch, levels }
 }).filter(r => r.nameMatch || r.levels.length))
 
-const levelLink = (path: string, index: number) => ({ path, query: { level: levelParam(index) } })
+const levelLink = (path: string, name: string) => ({ path, query: { level: levelParam(name) } })
 </script>
 
 <template>
@@ -143,7 +143,7 @@ const levelLink = (path: string, index: number) => ({ path, query: { level: leve
               :key="m.index"
             >
               <NuxtLink
-                :to="levelLink(page.path, m.index)"
+                :to="levelLink(page.path, m.level.name)"
                 class="flex items-center gap-2 rounded-md bg-primary/10 px-2 py-1 hover:bg-primary/20"
               >
                 <span class="font-semibold text-primary">{{ m.level.name }}</span>

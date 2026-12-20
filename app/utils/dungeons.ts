@@ -25,8 +25,13 @@ export interface Dungeon {
 export const creatureSlug = (name: string) =>
   name.trim().toLowerCase().replace(/['’]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
 
-/** The level's place in the URL: ?level=2 for the second tab. Levels are counted from 1. */
-export const levelParam = (index: number) => String(index + 1)
+/**
+ * The level's name in the URL: ?level=1 for "Level 1" and so on. Other levels go by their
+ * name: ?level=entrance, ?level=lost-lands-entrance, ?level=underground.
+ */
+export function levelParam(name: string) {
+  return name.match(/^level (\d+)$/i)?.[1] ?? creatureSlug(name)
+}
 
 /**
  * Where each creature appears, from every dungeon page: Bestiary page name → the levels.
