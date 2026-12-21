@@ -10,7 +10,7 @@
     {"type": "lost-lands-passage", "name": "Moonglow Mage Shop", "x": 4546, "y": 851, "note": "say \"Recdu\" to go to Papua"},
     {"type": "lost-lands-passage", "name": "Papua Mage Shop", "x": 5734, "y": 3193, "note": "say \"Recsu\" to go to Moonglow"},
     {"type": "lost-lands-passage", "name": "Vesper Graveyard", "x": 2766, "y": 875, "note": "to the Lost Lands"},
-    {"type": "lost-lands-passage", "name": "Vesper Graveyard", "x": 5967, "y": 3660, "note": "to the graveyard in Vesper"},
+    {"type": "lost-lands-passage", "name": "Vesper Graveyard", "x": 5697, "y": 3660, "note": "to the graveyard in Vesper"},
     {"type": "lost-lands-passage", "name": "Delucia Passage", "x": 1628, "y": 3318, "note": "to the Lost Lands"},
     {"type": "lost-lands-passage", "name": "Delucia Passage", "x": 5138, "y": 3665, "note": "to Britannia"},
     {"type": "lost-lands-passage", "name": "Britain Sewers", "x": 1490, "y": 1639, "note": "through the sewers to the Lost Lands", "link": "/world/dungeons/britain-sewers"},
