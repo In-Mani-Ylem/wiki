@@ -63,6 +63,6 @@ Most colours give the dragon's melee attacks (not its breath) a slayer-like bonu
 - **Golden:** Elemental Bane, double damage against elementals.
 - **Blue:** Repond, double damage against humanoid creatures such as orcs and ogres, but not players.
 - **Green:** snake and ophidian slayer, and immune to poison.
-- **Black:** Reptilian Death, double damage against other dragons, drakes and reptiles. Black wyrms have it too.
+- **Black:** Dragon Slaying, double damage against dragons, according to the original server notes. Players have also reported Reptilian Death, which covers drakes and other reptiles as well. Black wyrms have the same bonus.
 
 _Know more about this creature? [Edit this page on GitHub](https://github.com/In-Mani-Ylem/wiki/edit/main/content/world/bestiary/dragon.md) and add it here._

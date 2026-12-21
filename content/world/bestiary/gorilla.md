@@ -26,4 +26,6 @@ creature:
 
 Gorillas are much tougher than on the official servers, roughly equal to a dire wolf. Taming one needs around 70 Animal Taming.
 
+On In Mani Ylem, gorillas sometimes spawn in rare colours, with better stats than the usual ones.
+
 _Know more about this creature? [Edit this page on GitHub](https://github.com/In-Mani-Ylem/wiki/edit/main/content/world/bestiary/gorilla.md) and add it here._

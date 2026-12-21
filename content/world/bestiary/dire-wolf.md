@@ -24,4 +24,6 @@ creature:
 
 ## Notes
 
-_No notes yet. Know something about this creature? [Edit this page on GitHub](https://github.com/In-Mani-Ylem/wiki/edit/main/content/world/bestiary/dire-wolf.md) and add it here._
+On In Mani Ylem, dire wolves sometimes spawn in rare colours, with better stats than the usual ones.
+
+_Know more about this creature? [Edit this page on GitHub](https://github.com/In-Mani-Ylem/wiki/edit/main/content/world/bestiary/dire-wolf.md) and add it here._

@@ -18,4 +18,6 @@ creature:
 
 ## Notes
 
-_No notes yet. Know something about this creature? [Edit this page on GitHub](https://github.com/In-Mani-Ylem/wiki/edit/main/content/world/bestiary/dolphin.md) and add it here._
+On In Mani Ylem, dolphins sometimes spawn in rare colours. The [Silver Dolphin](/world/bestiary/silver-dolphin) is one of them.
+
+_Know more about this creature? [Edit this page on GitHub](https://github.com/In-Mani-Ylem/wiki/edit/main/content/world/bestiary/dolphin.md) and add it here._

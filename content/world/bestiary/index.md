@@ -18,12 +18,16 @@ The bestiary data originally came from RunUO and ServUO defaults, and the slayer
 These creatures are in In Mani Ylem but don't have a page yet. They aren't in the standard game files, so their pages have to be written by hand. If you know one well, [add its page on GitHub](https://github.com/In-Mani-Ylem/wiki/new/main/content/world/bestiary).
 
 - Albino Giant Rat
+- Albino Wyrm
 - Ancient Gorilla
 - Baby Silver Serpent
+- Black Wyrm
+- Crimson Wyrm
+- Frost Wyrm
 - Giant Black Scorpion
+- Silver Wyrm
 - White Hare
 - White Stag
-- Wild Horse
 
 ## In Mani Ylem notes
 
@@ -36,5 +40,6 @@ How creatures in general behave differently on In Mani Ylem, from the original s
 - The time between monsters (and NPCs) rummaging corpses was doubled.
 - Evil mages wear their robes and other clothes, and magic wizard hats, instead of carrying them in a backpack.
 - Silver serpents are as fast as they used to be on the official servers.
+- Some animals sometimes spawn in rare colours: cats, dogs, rats, rabbits, dolphins and tropical birds. Some also get better stats with the rarer colour: scorpions, spiders, dire wolves, white wolves, horses, gorillas, [drakes](/world/bestiary/drake), [dragons](/world/bestiary/dragon) and [white wyrms](/world/bestiary/white-wyrm). Rare drakes and dragons need slightly more Animal Taming, and their colour gives their melee attacks a slayer bonus.
 - Orc camps and rat camps have been removed.
 - A released tame's new home is where you released it, so you can keep sheep, snakes and other animals where you like. Release them with the text command: an animal left to go wild by itself may stay tied to its spawner and be lost when the spawners reset.
