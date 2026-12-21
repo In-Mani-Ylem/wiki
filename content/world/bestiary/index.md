@@ -20,7 +20,6 @@ These creatures are in In Mani Ylem but don't have a page yet. They aren't in th
 - Albino Giant Rat
 - Albino Wyrm
 - Ancient Gorilla
-- Baby Silver Serpent
 - Black Wyrm
 - Crimson Wyrm
 - Frost Wyrm
