@@ -4,7 +4,7 @@
     {"type": "armorer", "name": "The Mighty Axe", "x": 4385, "y": 1114},
     {"type": "armorer", "name": "Gore Galore", "x": 650, "y": 2161},
     {"type": "armorer", "name": "More Than Just Mail", "x": 587, "y": 2165},
-    {"type": "armorer", "name": "Warrior's Battle Gear", "x": 2530, "y": 575},
+    {"type": "blacksmith", "name": "Warrior's Battle Gear", "x": 2530, "y": 575},
     {"type": "armorer", "name": "The Warrior's Supplies", "x": 2213, "y": 1167},
     {"type": "armorer", "name": "Warrior's Companion", "x": 2834, "y": 804},
     {"type": "armorer", "name": "Deadly Intentions", "x": 1356, "y": 3758},
