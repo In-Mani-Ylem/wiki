@@ -28,7 +28,7 @@
     {"type": "baker", "name": "Plenty O' Dough", "x": 2973, "y": 3353},
     {"type": "baker", "name": "Nature's Best Baked Goods", "x": 5746, "y": 3192},
     {"type": "baker", "name": "The Bread Basket", "x": 3683, "y": 2173},
-    {"type": "baker", "name": "Baker's Dozen", "x": 3755, "y": 2228},
+    {"type": "baker", "name": "Baker's Dozen", "x": 3758, "y": 2220},
 
     {"type": "beekeeper", "name": "The Busy Bees", "x": 2953, "y": 705},
 
@@ -105,12 +105,12 @@
     {"type": "healer", "name": "Healer", "x": 5185, "y": 3984},
     {"type": "healer", "name": "The Healing Hand", "x": 5732, "y": 3220},
     {"type": "healer", "name": "Healer of Buccaneer's Den", "x": 2707, "y": 2140},
-    {"type": "healer", "name": "Healer of Magincia", "x": 3688, "y": 2229},
+    {"type": "healer", "name": "Healer of Magincia", "x": 3691, "y": 2220},
     {"type": "healer", "name": "Healer", "x": 788, "y": 2219},
 
     {"type": "real-estate", "name": "Real Estate Office", "x": 4478, "y": 1126},
     {"type": "real-estate", "name": "Real Estate Office", "x": 1849, "y": 2827},
-    {"type": "real-estate", "name": "Merchants' Guild", "note": "Has a real estate vendor", "x": 3712, "y": 2243},
+    {"type": "real-estate", "name": "Merchants' Guild", "x": 3703, "y": 2245},
     {"type": "real-estate", "name": "Real Estate Office", "x": 2424, "y": 527},
 
     {"type": "jeweler", "name": "The Shimmering Jewel", "x": 2873, "y": 719},
@@ -140,7 +140,7 @@
     {"type": "mage", "name": "Hut of Magics", "x": 5290, "y": 3975},
     {"type": "mage", "name": "Tricks of the Trade", "x": 5726, "y": 3192},
     {"type": "mage", "name": "Encyclopedia Magicka", "note": "3 vendors, runes/reagents", "x": 4546, "y": 862},
-    {"type": "mage", "name": "Magincia's Magica", "note": "3 vendors, runes/reagents", "x": 3701, "y": 2219},
+    {"type": "mage", "name": "Magincia's Magicka", "note": "3 vendors, runes/reagents", "x": 3701, "y": 2219},
     {"type": "mage", "name": "Blood Red Reagents", "x": 2748, "y": 2116},
     {"type": "mage", "name": "Skara Brae Sorcerer's Guild", "x": 801, "y": 2268},
 
@@ -192,7 +192,7 @@
     {"type": "shipwright", "name": "Sons of the Sea", "x": 2023, "y": 2840},
     {"type": "shipwright", "name": "The Oaken Oar", "x": 1415, "y": 1751},
     {"type": "shipwright", "name": "Customs", "x": 1474, "y": 1742},
-    {"type": "shipwright", "name": "Fishermen's and Shipwright's Guilds", "x": 3667, "y": 2256},
+    {"type": "shipwright", "name": "The Furled Sail", "x": 3667, "y": 2256},
     {"type": "shipwright", "name": "Pier 39", "x": 5802, "y": 3268},
     {"type": "shipwright", "name": "Seaborne Ships", "x": 3702, "y": 1215},
     {"type": "shipwright", "name": "Great Oak Vessels", "x": 631, "y": 1036},
@@ -213,7 +213,7 @@
     {"type": "tailor", "name": "Delucia Tailor", "x": 5228, "y": 4017},
     {"type": "tailor", "name": "Papua Tailor", "x": 5750, "y": 3270},
     {"type": "tailor", "name": "Tailor of the Isle", "x": 3770, "y": 1258},
-    {"type": "tailor", "name": "Stichin' Time", "x": 3770, "y": 1258},
+    {"type": "tailor", "name": "Stitchin' Time", "x": 3666, "y": 2233},
     {"type": "tailor", "name": "Silver Serpent Tailors", "x": 2879, "y": 3503},
     {"type": "tailor", "name": "Buc's Den Tailor", "x": 2668, "y": 2133},
 
@@ -228,7 +228,7 @@
     {"type": "tinker", "name": "Gears and Gadgets", "x": 2458, "y": 453},
     {"type": "tinker", "name": "The Gadget's Corner", "x": 2897, "y": 790},
     {"type": "tinker", "name": "Gadgets and Things", "x": 1400, "y": 3806},
-    {"type": "tinker", "name": "The Tic-Toc Shop", "x": 3718, "y": 2127},
+    {"type": "tinker", "name": "The Tic - Toc Shop", "x": 3718, "y": 2127},
     {"type": "tinker", "name": "Tinker's Guild", "x": 1846, "y": 2677},
     {"type": "tinker", "name": "Tinker's Guild", "x": 1423, "y": 1654},
     {"type": "tinker", "name": "Tinker's Paradise", "x": 5723, "y": 3242},
