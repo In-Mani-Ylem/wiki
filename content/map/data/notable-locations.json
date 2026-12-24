@@ -28,6 +28,7 @@
     {"type": "notable-location", "name": "Mining Camp", "x": 2590, "y": 532},
     {"type": "notable-location", "name": "Gypsy Camp", "x": 2533, "y": 654},
     {"type": "notable-location", "name": "Trappers' Huts", "x": 3342, "y": 576},
-    {"type": "notable-location", "name": "The Dueling Pit", "x": 1397, "y": 3744}
+    {"type": "notable-location", "name": "The Dueling Pit", "x": 1397, "y": 3744},
+    {"type": "notable-location", "name": "Book of Truth", "x": 3696, "y": 2067}
   ]
 }
