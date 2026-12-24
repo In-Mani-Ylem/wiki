@@ -46,7 +46,7 @@
     {"type": "blacksmith", "name": "Zoot's Hammer", "x": 5222, "y": 4001},
     {"type": "blacksmith", "name": "Cutlass Smithing", "x": 2635, "y": 2082},
     {"type": "blacksmith", "name": "Public Smithing", "x": 3556, "y": 1203},
-    {"type": "blacksmith", "name": "Nujel'm Blacksmith", "x": 3548, "y": 1187},
+    {"type": "blacksmith", "name": "Nujelm Blacksmith", "x": 3548, "y": 1187},
     {"type": "blacksmith", "name": "Blacksmith", "x": 748, "y": 2268},
 
     {"type": "bowyer", "name": "The Sturdy Bow", "x": 565, "y": 966},
@@ -54,7 +54,7 @@
     {"type": "bowyer", "name": "Bloody Bowman", "x": 590, "y": 2205},
     {"type": "bowyer", "name": "Trinsic Fine Skins", "x": 1987, "y": 2865},
     {"type": "bowyer", "name": "Silver Serpent Bows", "x": 3048, "y": 3366},
-    {"type": "bowyer", "name": "Nujel'm Bowyer", "x": 3548, "y": 1194},
+    {"type": "bowyer", "name": "Nujelm Bowry", "x": 3548, "y": 1194},
     {"type": "bowyer", "name": "Not Ragnar's Hideout", "x": 748, "y": 2142},
 
     {"type": "butcher", "name": "The Fatted Calf", "x": 4392, "y": 1132},
@@ -68,7 +68,7 @@
     {"type": "butcher", "name": "Finest Cuts", "x": 1453, "y": 4027},
     {"type": "butcher", "name": "The Cleaver", "x": 1454, "y": 1722},
     {"type": "butcher", "name": "The Southside Butchery", "x": 5694, "y": 3280},
-    {"type": "butcher", "name": "Nujel'm Butcher", "x": 3556, "y": 1171},
+    {"type": "butcher", "name": "Nujelm Butcher", "x": 3556, "y": 1171},
     {"type": "butcher", "name": "Serpent Hold Meats", "x": 2911, "y": 3486},
 
     {"type": "carpenter", "name": "The Mage's Seat", "x": 4413, "y": 1087},
@@ -223,7 +223,7 @@
     {"type": "tanner", "name": "Tanner's Shop", "x": 2857, "y": 999},
     {"type": "tanner", "name": "The Best Hides of Britain", "x": 1429, "y": 1610},
     {"type": "tanner", "name": "Buccaneer's Den Leatherworks", "x": 2707, "y": 2179},
-    {"type": "tanner", "name": "Nujel'm Tannery", "x": 3548, "y": 1179},
+    {"type": "tanner", "name": "Nujelm Tannery", "x": 3548, "y": 1179},
 
     {"type": "tinker", "name": "Gears and Gadgets", "x": 2458, "y": 453},
     {"type": "tinker", "name": "The Gadget's Corner", "x": 2897, "y": 790},
