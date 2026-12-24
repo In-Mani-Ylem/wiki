@@ -184,7 +184,6 @@
     {"type": "reagents", "name": "Empath Abbey Reagents West", "note": "2nd floor for regs/mage. Scribe below on 1st level", "x": 627, "y": 850},
     {"type": "reagents", "name": "Empath Abbey Reagents East", "note": "2nd floor for regs/alchemist. Scribe below on 1st level", "x": 642, "y": 850},
 
-    {"type": "shipwright", "name": "Moonglow Yacht Club", "x": 4557, "y": 1478},
     {"type": "shipwright", "name": "Superior Ships", "x": 600, "y": 2275},
     {"type": "shipwright", "name": "Anchors Aweigh", "x": 3633, "y": 2638},
     {"type": "shipwright", "name": "Vesper Customs", "x": 2940, "y": 933},
