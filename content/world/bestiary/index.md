@@ -22,7 +22,6 @@ These creatures are in In Mani Ylem but don't have a page yet. They aren't in th
 - Ancient Gorilla
 - Black Wyrm
 - Crimson Wyrm
-- Frost Wyrm
 - Giant Black Scorpion
 - Silver Wyrm
 - White Hare
