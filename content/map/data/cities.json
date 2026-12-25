@@ -16,6 +16,7 @@
     {"type": "city", "name": "Delucia", "x": 5225, "y": 3977},
     {"type": "city", "name": "Papua", "x": 5777, "y": 3207},
     {"type": "city", "name": "NuJel'm", "x": 3687, "y": 1206},
-    {"type": "city", "name": "Buccaneer's Den", "x": 2718, "y": 2168}
+    {"type": "city", "name": "Buccaneer's Den", "x": 2718, "y": 2168},
+    {"type": "city", "name": "Wind", "x": 5243, "y": 131, "note": "70 Magery needed to get in", "link": "/world/dungeons/wind"}
   ]
 }
