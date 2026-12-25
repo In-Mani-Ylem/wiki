@@ -19,7 +19,7 @@
     {"type": "sorcerers-guild", "name": "The Sorcerer's Guild", "x": 4681, "y": 1411},
 
     {"type": "warriors-guild", "name": "The Warrior's Guild", "x": 1336, "y": 1730},
-    {"type": "warriors-guild", "name": "Serpent's Warriors", "x": 3026, "y": 3353},
-    {"type": "warriors-guild", "name": "The Warrior's Guild", "x": 3051, "y": 3394}
+    {"type": "warriors-guild", "name": "Warriors' Guild", "note": "no sign", "x": 3031, "y": 3350},
+    {"type": "warriors-guild", "name": "Serpent Warrior's", "x": 3055, "y": 3396}
   ]
 }
