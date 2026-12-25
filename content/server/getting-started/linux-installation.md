@@ -4,6 +4,8 @@ sidebar_position: 3
 description: "How to install and play on Linux with ClassicUO, with optional Razor support."
 ---
 
+This is one method that worked, tested on CachyOS (Arch-based). Other distros may need different steps. If it doesn't work for you, check **#tech-help** in Discord for other approaches.
+
 You only need Wine to install the game files. ClassicUO runs natively on Linux, so don't run it through Wine.
 
 ::steps{level="3"}
@@ -86,5 +88,5 @@ Read the [macroing rules](/server/macroing) before using macros.
 - **"Failed to load ./cuo.dll":** you are running `ClassicUO.exe` through Wine. Run `./ClassicUOLauncher` instead.
 - **The game can't find its files:** check that the UO path points to the folder containing `client.exe`.
 - **Can't connect or log in:** check the server, port and client version, and set encryption to Auto, not None.
-- **No music:** make sure the files in `music/digital` end in lowercase `.mp3`.
+- **No music:** check that music is turned on in the game options, and that the `Music/Digital` folder inside your UO folder contains the MP3 files. You don't need to rename them.
 - **The game crashes when Razor is enabled:** make sure Mono is installed.
