@@ -51,5 +51,6 @@ dungeon:
     - "Corpser"
     - "Acid Elemental"
     - "Water Elemental"
+    - "Lizardman"
     description: "The fourth level of Dungeon Despise is very large compared to the previous ones. Beyond the winding caves it opens up to an immense cavern with a small underwater lake which has an island in it."
 ---
