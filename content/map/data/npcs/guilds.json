@@ -11,6 +11,8 @@
     {"type": "merchants-guild", "name": "The Merchant's Guild", "x": 1471, "y": 1594},
 
 
+    {"type": "miners-guild", "name": "The Matewan", "x": 2455, "y": 487},
+    {"type": "miners-guild", "name": "The Golden Pick Axe", "x": 2503, "y": 429},
     {"type": "miners-guild", "name": "The Ore of Vesper", "x": 2854, "y": 735},
     {"type": "miners-guild", "name": "Magincia Miner's Guild", "x": 3667, "y": 2138},
     {"type": "miners-guild", "name": "The Miner's Guild", "x": 1418, "y": 1577},
@@ -25,6 +27,7 @@
     {"type": "thieves-guild", "name": "Thieves' Guild", "note": "no sign", "x": 2858, "y": 994},
 
     {"type": "warriors-guild", "name": "The Warrior's Guild", "x": 1336, "y": 1730},
+    {"type": "warriors-guild", "name": "The New World Order", "x": 2481, "y": 429},
     {"type": "warriors-guild", "name": "The Champions of Light", "x": 2840, "y": 907},
     {"type": "warriors-guild", "name": "Warriors' Guild", "note": "no sign", "x": 3031, "y": 3350},
     {"type": "warriors-guild", "name": "Serpent Warrior's", "x": 3055, "y": 3396}
