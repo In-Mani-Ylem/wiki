@@ -122,6 +122,7 @@ export const MARKER_ICONS: Record<string, string> = {
   'miners-guild': 'MINERSGUILD.png',
   'merchants-guild': 'MERCHANTSGUILD.png',
   'cavalry-guild': 'CAVALRYGUILD.png',
+  'thieves-guild': 'THIEVESGUILD.png',
 }
 
 /** Icon for marker types not in MARKER_ICONS, such as a new type before it has its own. */
@@ -214,6 +215,7 @@ export const MARKER_CATEGORIES: MarkerCategory[] = [
           'miners-guild': 'Miners',
           'merchants-guild': 'Merchants',
           'cavalry-guild': 'Cavalry',
+          'thieves-guild': 'Thieves',
         },
       },
     ],

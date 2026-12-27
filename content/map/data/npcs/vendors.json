@@ -171,7 +171,7 @@
     {"type": "provisioner", "name": "Supplies", "x": 3007, "y": 3387},
     {"type": "provisioner", "name": "The Supply Depot", "x": 5212, "y": 4008},
     {"type": "provisioner", "name": "Adventure Outfitters", "x": 5733, "y": 3262},
-    {"type": "provisioner", "name": "Pirate's Provisioner", "x": 2733, "y": 2251},
+    {"type": "provisioner", "name": "Pirates Provisioner", "x": 2733, "y": 2251},
     {"type": "provisioner", "name": "Murderer's Provisions", "x": 821, "y": 2195},
 
     {"type": "reagents", "name": "Moonglow's Finest Alchemy", "x": 4453, "y": 1083},
@@ -215,7 +215,8 @@
     {"type": "tailor", "name": "Tailor of the Isle", "x": 3770, "y": 1258},
     {"type": "tailor", "name": "Stitchin' Time", "x": 3666, "y": 2233},
     {"type": "tailor", "name": "Silver Serpent Tailors", "x": 2879, "y": 3503},
-    {"type": "tailor", "name": "Buc's Den Tailor", "x": 2668, "y": 2133},
+    {"type": "fletcher", "name": "Buc's Den Fletcher", "x": 2668, "y": 2133},
+    {"type": "tailor", "name": "Tailors' Guild", "note": "no sign", "x": 2676, "y": 2155},
     {"type": "tailor", "name": "Cove Tailor", "note": "no sign", "x": 2236, "y": 1188},
 
     {"type": "tanner", "name": "The Tanned Hide", "x": 513, "y": 991},

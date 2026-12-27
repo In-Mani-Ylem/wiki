@@ -18,6 +18,9 @@
 
     {"type": "sorcerers-guild", "name": "The Sorcerer's Guild", "x": 4681, "y": 1411},
 
+    {"type": "thieves-guild", "name": "Pirate's Den", "x": 2658, "y": 2194},
+    {"type": "thieves-guild", "name": "Thieves' Guild", "x": 1622, "y": 1586},
+
     {"type": "warriors-guild", "name": "The Warrior's Guild", "x": 1336, "y": 1730},
     {"type": "warriors-guild", "name": "Warriors' Guild", "note": "no sign", "x": 3031, "y": 3350},
     {"type": "warriors-guild", "name": "Serpent Warrior's", "x": 3055, "y": 3396}
