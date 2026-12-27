@@ -1,7 +1,7 @@
 {
   "source": "uomaps.com shops.json (v0.2.11), Felucca entries, 2026-12-01",
   "markers": [
-    {"type": "armorer", "name": "The Mighty Axe", "x": 4385, "y": 1114},
+    {"type": "armorer", "name": "The Mighty Axe", "x": 4388, "y": 1114},
     {"type": "armorer", "name": "Gore Galore", "x": 650, "y": 2161},
     {"type": "armorer", "name": "More Than Just Mail", "x": 587, "y": 2165},
     {"type": "blacksmith", "name": "Warrior's Battle Gear", "x": 2530, "y": 575},
@@ -18,7 +18,7 @@
     {"type": "armorer", "name": "The Revenge Shoppe", "x": 5801, "y": 3298},
     {"type": "armorer", "name": "Serpents Arms", "x": 3015, "y": 3433},
 
-    {"type": "baker", "name": "Mage's Bread", "x": 4387, "y": 1066},
+    {"type": "baker", "name": "Mage's Bread", "x": 4389, "y": 1066},
     {"type": "baker", "name": "The Jolly Baker", "x": 553, "y": 991},
     {"type": "baker", "name": "Now You're Cookin'", "x": 3609, "y": 2572},
     {"type": "baker", "name": "The Twisted Oven", "x": 3000, "y": 763},
@@ -32,7 +32,7 @@
 
     {"type": "beekeeper", "name": "The Busy Bees", "x": 2956, "y": 705},
 
-    {"type": "blacksmith", "name": "Second Defense Armory", "x": 4436, "y": 1162},
+    {"type": "blacksmith", "name": "Second Defense Armory", "x": 4440, "y": 1162},
     {"type": "blacksmith", "name": "On Guard Armory", "x": 624, "y": 2194},
     {"type": "blacksmith", "name": "The Forgery", "x": 2468, "y": 562},
     {"type": "blacksmith", "name": "Hammer & Steel Smithy", "x": 3637, "y": 2595},
@@ -57,7 +57,7 @@
     {"type": "bowyer", "name": "Nujelm Bowry", "x": 3548, "y": 1194},
     {"type": "bowyer", "name": "Not Ragnar's Hideout", "x": 748, "y": 2142},
 
-    {"type": "butcher", "name": "The Fatted Calf", "x": 4392, "y": 1132},
+    {"type": "butcher", "name": "The Fatted Calf", "x": 4394, "y": 1134},
     {"type": "butcher", "name": "Yew's Finest Cuts", "x": 532, "y": 1011},
     {"type": "butcher", "name": "Farmer's Market", "x": 609, "y": 2159},
     {"type": "butcher", "name": "Bountiful Meats", "x": 581, "y": 2187},
@@ -71,7 +71,7 @@
     {"type": "butcher", "name": "Nujelm Butcher", "x": 3556, "y": 1171},
     {"type": "butcher", "name": "Serpent Hold Meats", "x": 2911, "y": 3486},
 
-    {"type": "carpenter", "name": "The Mage's Seat", "x": 4413, "y": 1087},
+    {"type": "carpenter", "name": "The Mage's Seat", "x": 4415, "y": 1087},
     {"type": "carpenter", "name": "Bloody Thumb Woodworks", "x": 565, "y": 1011},
     {"type": "carpenter", "name": "Builder's Delight", "x": 628, "y": 2160},
     {"type": "carpenter", "name": "The Oak Throne", "x": 2511, "y": 477},
@@ -82,7 +82,7 @@
     {"type": "carpenter", "name": "Violente Woodworks", "x": 2626, "y": 2098},
     {"type": "carpenter", "name": "Carpenter & Tinker", "x": 740, "y": 2347},
 
-    {"type": "farmer", "name": "Farmer's Market", "x": 4476, "y": 1082},
+    {"type": "farmer", "name": "Farmer's Market", "x": 4480, "y": 1085},
     {"type": "farmer", "name": "Farmer's Market", "x": 3024, "y": 763},
 
     {"type": "fletcher", "name": "The Ranger's Tool", "x": 2858, "y": 810},
@@ -90,7 +90,7 @@
 
     {"type": "glassblower", "name": "Cove Glass Blower", "note": "no sign. Teaches Glassblowing (GM alchemy required)", "x": 2243, "y": 1203},
 
-    {"type": "healer", "name": "Moonglow Healer", "x": 4386, "y": 1084},
+    {"type": "healer", "name": "Moonglow Healer", "x": 4388, "y": 1084},
     {"type": "healer", "name": "Healer of Yew", "x": 532, "y": 967},
     {"type": "healer", "name": "Deep Forest Healing", "x": 642, "y": 1084},
     {"type": "healer", "name": "Healer of Skara Brae", "x": 620, "y": 2214},
@@ -108,7 +108,7 @@
     {"type": "healer", "name": "Healer of Magincia", "x": 3691, "y": 2220},
     {"type": "healer", "name": "Healer", "x": 788, "y": 2219},
 
-    {"type": "real-estate", "name": "Real Estate Office", "x": 4478, "y": 1126},
+    {"type": "real-estate", "name": "Real Estate Office", "x": 4479, "y": 1126},
     {"type": "real-estate", "name": "Real Estate Office", "x": 1849, "y": 2827},
     {"type": "real-estate", "name": "Merchants' Guild", "x": 3703, "y": 2245},
     {"type": "real-estate", "name": "Real Estate Office", "x": 2428, "y": 528},
@@ -125,8 +125,8 @@
     {"type": "jeweler", "name": "Blood Diamonds", "x": 893, "y": 2393},
 
     {"type": "mage", "name": "The Lycaeum", "note": "6 inscriptionists", "x": 4310, "y": 982},
-    {"type": "mage", "name": "Masters of Illusion", "x": 4623, "y": 1205},
-    {"type": "mage", "name": "Encyclopedia Magicka", "x": 4623, "y": 1205},
+    {"type": "mage", "name": "Sorcerer's Guild", "note": "has a red mage", "x": 4683, "y": 1412},
+    {"type": "mage", "name": "Illusionist's Guild", "note": "has a red mage", "x": 4623, "y": 1205},
     {"type": "mage", "name": "Mages' Menagerie", "x": 602, "y": 2181},
     {"type": "mage", "name": "Mystic Treasures", "x": 664, "y": 2140},
     {"type": "mage", "name": "Sorcerer's Guild", "x": 3625, "y": 2540},
@@ -151,7 +151,7 @@
     {"type": "musical-instrument", "name": "Bardic Guild", "x": 3740, "y": 1194},
     {"type": "musical-instrument", "name": "Roberto", "note": "The one and only", "x": 627, "y": 820},
 
-    {"type": "painter", "name": "Academy of Arts", "x": 4523, "y": 1060},
+    {"type": "painter", "name": "Academy of Arts", "x": 4524, "y": 1061},
     {"type": "painter", "name": "Paint and More", "x": 3641, "y": 2501},
     {"type": "painter", "name": "The Colored Canvas", "x": 2904, "y": 709},
     {"type": "painter", "name": "Artists' Guild", "x": 1444, "y": 1664},
@@ -174,9 +174,9 @@
     {"type": "provisioner", "name": "Pirates Provisioner", "x": 2733, "y": 2251},
     {"type": "provisioner", "name": "Murderer's Provisions", "x": 821, "y": 2195},
 
-    {"type": "reagents", "name": "Moonglow's Finest Alchemy", "x": 4453, "y": 1083},
-    {"type": "reagents", "name": "Moonglow Reagent Shop", "x": 4413, "y": 1111},
-    {"type": "reagents", "name": "Herbal Splendor", "x": 4409, "y": 1130},
+    {"type": "reagents", "name": "Moonglow's Finest Alchemy", "x": 4455, "y": 1083},
+    {"type": "reagents", "name": "Moonglow Reagent Shop", "x": 4415, "y": 1111},
+    {"type": "reagents", "name": "Herbal Splendor", "x": 4411, "y": 1133},
     {"type": "reagents", "name": "The Magician's Friend", "x": 2992, "y": 835},
     {"type": "reagents", "name": "Ethereal Goods", "x": 1496, "y": 1658},
     {"type": "reagents", "name": "Britannian Herbs", "x": 3011, "y": 3355},
@@ -200,7 +200,7 @@
 
     {"type": "stonemason", "name": "Cove Stonemasonry", "note": "no sign. Teaches stonemasonry (GM carpentry required)", "x": 2228, "y": 1215},
 
-    {"type": "tailor", "name": "Scholars Cut", "x": 4453, "y": 1063},
+    {"type": "tailor", "name": "Scholars Cut", "x": 4455, "y": 1063},
     {"type": "tailor", "name": "Shear Pleasure", "x": 647, "y": 2179},
     {"type": "tailor", "name": "A Stitch in Time", "x": 3664, "y": 2587},
     {"type": "tailor", "name": "The Spinning Wheel", "x": 2958, "y": 620},
