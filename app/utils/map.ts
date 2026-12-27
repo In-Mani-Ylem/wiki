@@ -114,6 +114,7 @@ export const MARKER_ICONS: Record<string, string> = {
   'stable': 'STABLE.png',
   'library': 'LIBRARY.png',
   'theater': 'THEATER.png',
+  'veterinarian': 'HEALERSGUILD.png', // no vet icon in the set
   // NPCs: Guilds
   'warriors-guild': 'WARRIORSGUILD.png',
   'rangers-guild': 'ARCHERSGUILD.png',
@@ -121,8 +122,8 @@ export const MARKER_ICONS: Record<string, string> = {
   'sorcerers-guild': 'SORCERERSGUILD.png',
   'miners-guild': 'MINERSGUILD.png',
   'merchants-guild': 'MERCHANTSGUILD.png',
-  'cavalry-guild': 'CAVALRYGUILD.png',
   'thieves-guild': 'THIEVESGUILD.png',
+  'tinkers-guild': 'TINKERSGUILD.png',
 }
 
 /** Icon for marker types not in MARKER_ICONS, such as a new type before it has its own. */
@@ -170,7 +171,6 @@ export const MARKER_CATEGORIES: MarkerCategory[] = [
           'tinker': 'Tinker',
           'carpenter': 'Carpenter',
           'armorer': 'Armorer',
-          'weapons': 'Weapons',
           'blacksmith': 'Blacksmith',
           'mayor': 'Mayor',
           'musical-instrument': 'Musical Instrument',
@@ -203,6 +203,7 @@ export const MARKER_CATEGORIES: MarkerCategory[] = [
           'stable': 'Stable',
           'library': 'Library',
           'theater': 'Theater',
+          'veterinarian': 'Veterinarian',
         },
       },
       {
@@ -214,8 +215,8 @@ export const MARKER_CATEGORIES: MarkerCategory[] = [
           'sorcerers-guild': 'Mages',
           'miners-guild': 'Miners',
           'merchants-guild': 'Merchants',
-          'cavalry-guild': 'Cavalry',
           'thieves-guild': 'Thieves',
+          'tinkers-guild': 'Tinkers',
         },
       },
     ],
