@@ -96,7 +96,7 @@ export const MARKER_ICONS: Record<string, string> = {
   'baker': 'BAKER.png',
   'beekeeper': 'BEEKEEPER.png',
   'bowyer': 'BOWYER.png',
-  'farmer': 'MARKET.png',
+  'farmer': 'FARMER.png',
   'fletcher': 'FLETCHER.png',
   'glassblower': 'MERCHANTSGUILD.png',
   'jeweler': 'JEWELER.png',
@@ -106,7 +106,7 @@ export const MARKER_ICONS: Record<string, string> = {
   'stonemason': 'CARPENTER.png', // Only one is in cove and is also a carpenter
   'tailor': 'TAILOR.png',
   'tanner': 'TANNER.png',
-  'real-estate': 'MARKET.png',
+  'real-estate': 'REALESTATE.png',
   // NPCs: Services
   'bank': 'BANK.png',
   'inn-keeper': 'INN.png',
