@@ -3,25 +3,29 @@
   "markers": [
     {"type": "cavalry-guild", "name": "Cavalry Guild", "x": 1580, "y": 1556},
 
-    {"type": "fishermens-guild", "name": "The Fisherman's Warf", "x": 3012, "y": 779},
-    {"type": "fishermens-guild", "name": "The Fisherman's Guild", "x": 2958, "y": 813},
+    {"type": "fishermens-guild", "name": "Fisherman's Wharf", "x": 3015, "y": 779},
+    {"type": "fishermens-guild", "name": "The Fishermen's Guild", "x": 2959, "y": 814},
     {"type": "fishermens-guild", "name": "Fishermen's Guild & Supplies", "x": 3687, "y": 2250},
     {"type": "fishermens-guild", "name": "Fisherman's Guildmaster", "x": 721, "y": 2235},
 
     {"type": "merchants-guild", "name": "The Merchant's Guild", "x": 1471, "y": 1594},
 
 
+    {"type": "miners-guild", "name": "The Ore of Vesper", "x": 2854, "y": 735},
     {"type": "miners-guild", "name": "Magincia Miner's Guild", "x": 3667, "y": 2138},
     {"type": "miners-guild", "name": "The Miner's Guild", "x": 1418, "y": 1577},
 
     {"type": "rangers-guild", "name": "Ranger's Guild", "x": 557, "y": 2145},
 
     {"type": "sorcerers-guild", "name": "The Sorcerer's Guild", "x": 4681, "y": 1411},
+    {"type": "sorcerers-guild", "name": "The Circles of Magic", "x": 2922, "y": 669},
 
     {"type": "thieves-guild", "name": "Pirate's Den", "x": 2658, "y": 2194},
     {"type": "thieves-guild", "name": "Thieves' Guild", "x": 1622, "y": 1586},
+    {"type": "thieves-guild", "name": "Thieves' Guild", "note": "no sign", "x": 2858, "y": 994},
 
     {"type": "warriors-guild", "name": "The Warrior's Guild", "x": 1336, "y": 1730},
+    {"type": "warriors-guild", "name": "The Champions of Light", "x": 2840, "y": 907},
     {"type": "warriors-guild", "name": "Warriors' Guild", "note": "no sign", "x": 3031, "y": 3350},
     {"type": "warriors-guild", "name": "Serpent Warrior's", "x": 3055, "y": 3396}
   ]

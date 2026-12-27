@@ -211,7 +211,7 @@ export const MARKER_CATEGORIES: MarkerCategory[] = [
           'warriors-guild': 'Warriors',
           'rangers-guild': 'Rangers',
           'fishermens-guild': 'Fishermen',
-          'sorcerers-guild': 'Sorcerers',
+          'sorcerers-guild': 'Mages',
           'miners-guild': 'Miners',
           'merchants-guild': 'Merchants',
           'cavalry-guild': 'Cavalry',
