@@ -14,4 +14,6 @@ creature:
 
 ## Notes
 
-_No notes yet. Know something about this creature? [Edit this page on GitHub](https://github.com/In-Mani-Ylem/wiki/edit/main/content/world/bestiary/silver-dolphin.md) and add it here._
+A rare-coloured [dolphin](/world/bestiary/dolphin). Seen in [Wind](/world/dungeons/wind?level=wind).
+
+_Know more about this creature? [Edit this page on GitHub](https://github.com/In-Mani-Ylem/wiki/edit/main/content/world/bestiary/silver-dolphin.md) and add it here._

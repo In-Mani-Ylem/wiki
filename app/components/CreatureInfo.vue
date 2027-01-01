@@ -193,7 +193,7 @@ const hasLoot = computed(
               <ULink :to="d.path" class="font-semibold hover:text-primary">{{ d.dungeon }}</ULink>
               <template v-for="l in d.levels.filter(l => l.name !== d.dungeon)" :key="l.index">
                 <ULink
-                  :to="{ path: d.path, query: { level: levelParam(l.index) } }"
+                  :to="{ path: d.path, query: { level: levelParam(l.name) } }"
                   class="text-xs text-muted underline underline-offset-2 hover:text-primary"
                 >{{ l.name.replace(/^Level /, "L") }}</ULink>
               </template>

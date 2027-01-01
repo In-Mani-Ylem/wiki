@@ -1,25 +1,43 @@
 {
   "source": "uomaps.com shops.json (v0.2.11), Felucca entries, 2026-12-01",
   "markers": [
-    {"type": "cavalry-guild", "name": "Cavalry Guild", "x": 1580, "y": 1556},
 
-    {"type": "fishermens-guild", "name": "The Fisherman's Warf", "x": 3012, "y": 779},
-    {"type": "fishermens-guild", "name": "The Fisherman's Guild", "x": 2958, "y": 813},
-    {"type": "fishermens-guild", "name": "Fisherman's Guild & Supplies", "x": 3683, "y": 2259},
+    {"type": "fishermens-guild", "name": "Fisherman's Wharf", "x": 3015, "y": 779},
+    {"type": "fishermens-guild", "name": "The Fishermen's Guild", "x": 2959, "y": 814},
+    {"type": "fishermens-guild", "name": "Fishermen's Guild & Supplies", "x": 3687, "y": 2250},
+    {"type": "fishermens-guild", "name": "Ocean's Treasure", "x": 1436, "y": 3748},
     {"type": "fishermens-guild", "name": "Fisherman's Guildmaster", "x": 721, "y": 2235},
 
-    {"type": "merchants-guild", "name": "The Merchant's Guild", "x": 1471, "y": 1594},
+    {"type": "merchants-guild", "name": "The Merchant's Guild", "x": 1476, "y": 1596},
 
 
+    {"type": "miners-guild", "name": "The Matewan", "x": 2455, "y": 487},
+    {"type": "miners-guild", "name": "The Golden Pick Axe", "x": 2503, "y": 429},
+    {"type": "miners-guild", "name": "The Ore of Vesper", "x": 2854, "y": 735},
     {"type": "miners-guild", "name": "Magincia Miner's Guild", "x": 3667, "y": 2138},
-    {"type": "miners-guild", "name": "The Miner's Guild", "x": 1418, "y": 1577},
+    {"type": "miners-guild", "name": "The Miner's Guild", "x": 1423, "y": 1579},
 
-    {"type": "rangers-guild", "name": "Ranger's Guild", "x": 557, "y": 2145},
+    {"type": "rangers-guild", "name": "Ranger's Guild", "x": 560, "y": 2147},
 
-    {"type": "sorcerers-guild", "name": "The Sorcerer's Guild", "x": 4681, "y": 1411},
+    {"type": "sorcerers-guild", "name": "Encyclopedia Magicka", "x": 4546, "y": 859},
+    {"type": "sorcerers-guild", "name": "The Sorcerer's Delight Shop, Library, and Guild", "x": 1491, "y": 1549},
+    {"type": "sorcerers-guild", "name": "The Circles of Magic", "x": 2922, "y": 669},
 
-    {"type": "warriors-guild", "name": "The Warrior's Guild", "x": 1336, "y": 1730},
-    {"type": "warriors-guild", "name": "Serpent's Warriors", "x": 3026, "y": 3353},
-    {"type": "warriors-guild", "name": "The Warrior's Guild", "x": 3051, "y": 3394}
+    {"type": "tinkers-guild", "name": "Tinker's Guild", "x": 1851, "y": 2678},
+    {"type": "tinkers-guild", "name": "The Tinker's Guild", "x": 1427, "y": 1653},
+
+    {"type": "thieves-guild", "name": "Pirate's Den", "x": 2658, "y": 2194},
+    {"type": "thieves-guild", "name": "Thieves' Guild", "note": "no sign; in the basement", "x": 1622, "y": 1586},
+    {"type": "thieves-guild", "name": "Hand of Death", "x": 1436, "y": 3878},
+    {"type": "thieves-guild", "name": "Thieves' Guild", "note": "no sign", "x": 2858, "y": 994},
+
+    {"type": "warriors-guild", "name": "Warriors' Guild", "x": 1343, "y": 1734},
+    {"type": "warriors-guild", "name": "Brothers in Arms", "x": 1363, "y": 3704},
+    {"type": "warriors-guild", "name": "Trinsic Training Hall", "x": 2031, "y": 2743},
+    {"type": "warriors-guild", "name": "Brotherhood of Trinsic", "x": 1938, "y": 2738},
+    {"type": "warriors-guild", "name": "The New World Order", "x": 2481, "y": 429},
+    {"type": "warriors-guild", "name": "The Champions of Light", "x": 2840, "y": 907},
+    {"type": "warriors-guild", "name": "Warriors' Guild", "note": "no sign", "x": 3031, "y": 3350},
+    {"type": "warriors-guild", "name": "Serpent Warrior's", "x": 3055, "y": 3396}
   ]
 }

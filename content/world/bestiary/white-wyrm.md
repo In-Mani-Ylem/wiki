@@ -52,4 +52,14 @@ Taming a white wyrm reportedly needs about 105.3 Animal Taming (not confirmed ye
 
 The original server notes say its taming was raised to 105.1, so that it is out of reach for players who don't complete a bulk order.
 
+White wyrms also, very rarely, spawn as other kinds of wyrm, so rare you may never see one. Each kind's melee attacks get a slayer-like bonus, like the [dragon colours](/world/bestiary/dragon):
+
+- **Black wyrm:** Dragon Slaying
+- **Silver wyrm:** double damage against undead
+- **Crimson wyrm:** Elemental Bane
+- **Frost wyrm:** Repond
+- **Albino wyrm:** Exorcism
+
+White wyrms can also spawn in rare colours with better stats.
+
 _Know more about this creature? [Edit this page on GitHub](https://github.com/In-Mani-Ylem/wiki/edit/main/content/world/bestiary/white-wyrm.md) and add it here._

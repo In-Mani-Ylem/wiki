@@ -35,6 +35,6 @@ creature:
 
 ## Notes
 
-Almongin, an ancient lich with its own name, has been found on level 1 of the [Fire Dungeon](/world/dungeons/fire?level=3).
+Almongin, an ancient lich with its own name, has been found on level 1 of the [Fire Dungeon](/world/dungeons/fire?level=1).
 
 _Know more about this creature? [Edit this page on GitHub](https://github.com/In-Mani-Ylem/wiki/edit/main/content/world/bestiary/ancient-lich.md) and add it here._

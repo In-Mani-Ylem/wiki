@@ -51,6 +51,7 @@ dungeon:
         - "Skeletal Knight"
         - "Zombie"
         - "Lich"
+        - "Lich Lord"
       description: "The third level of Dungeon Covetous looks nothing like the first two. It looks like it was once a small underground castle, complete with a throne room, dining room and temple. The discovery of this place was probably what caused the mines to become abandoned, because it is filled with powerful undead Liches. Ways on: passage to level 2, stairs to level 4, stairs to level 5."
     - name: "Level 4"
       bounds: { x: 5493, y: 1792, width: 69, height: 34 }

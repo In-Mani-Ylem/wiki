@@ -60,7 +60,7 @@ How often each colour spawns, from most to least common. The rarer colours have 
 - Golden and silver: 10%
 - Black: 1%
 
-The Animal Taming needed depends on the colour (first reports, still being confirmed):
+A rare colour raises the Animal Taming needed slightly, the rarer the more. Players' first reports, still being confirmed:
 
 - Red and gray: 84.3
 - Blue and green: 85.3
